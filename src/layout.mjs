@@ -416,3 +416,100 @@ export function eventsGallery({ title = ["Bastidores"], bg = "var(--navy)" } = {
   </div>
 </section>`;
 }
+
+/* ---------- Resultados medidos em sala (relatório do 2º ciclo do MVP) ---------- */
+export function resultsSection({ bg = "var(--white)", title = ["Resultados", "medidos em sala."] } = {}) {
+  const stats = [
+    ["88,8%", "das avaliações com nota de 8 a 10 em entendimento do conteúdo", "var(--orange)"],
+    ["+93%", "de avaliações altas em prazer, motivação e envolvimento dos alunos", "var(--mint)"],
+    ["87,9%", "deram nota máxima em diversão ao aprender", "var(--amber)"],
+    ["93,5%", "de nota 10 na satisfação das professoras com o material", "var(--navy)"],
+  ];
+  return `
+<section class="section results" style="background:${bg}">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="display h2" data-lines>${lines(title)}</h2>
+      <p class="lead" data-reveal>Professoras avaliaram 107 aplicações com alunos da E.E. Eduardo Amaral, em Estiva/MG, com notas de 0 a 10.</p>
+    </div>
+    <div class="results__grid">
+      ${stats.map(([n, t, c], i) => `<div class="stat" style="--sc:${c}" data-reveal="${i}"><span class="stat__n">${n}</span><p>${t}</p></div>`).join("")}
+    </div>
+    <div class="results__more">
+      <div data-reveal>
+        <h3>O que as professoras perceberam</h3>
+        <ul class="checks" style="--c:var(--orange)">
+          <li>Aumento da atenção e do foco dos alunos</li>
+          <li>Mais engajamento e participação ativa</li>
+          <li>Melhora perceptível na assimilação de conteúdos</li>
+          <li>Facilidade para encaixar no planejamento pedagógico</li>
+          <li>Boa aceitação da tecnologia em sala</li>
+        </ul>
+      </div>
+      <div data-reveal="1">
+        <h3>Validação em andamento</h3>
+        <ul class="checks" style="--c:var(--mint)">
+          <li>Duas escolas parceiras em Minas Gerais: E.E. Eduardo Amaral (Estiva) e E.M. Teodomiro Santiago (Itajubá)</li>
+          <li>Plano de aula estruturado validado pelas professoras e alinhado à BNCC</li>
+          <li>Tablets entregues para treinamento e aplicação assistida em sala</li>
+          <li>Conteúdo do 2º ano em produção: 9 novas atividades de Português, Matemática e Ciências</li>
+        </ul>
+      </div>
+    </div>
+    <p class="results__src" data-reveal>Fonte: relatório de avaliação do 2º ciclo do MVP, Campus Mobile 2026 (Claro).</p>
+  </div>
+</section>`;
+}
+
+/* ---------- Modelos de contratação ---------- */
+export function modelsSection({ bg = "var(--paper)" } = {}) {
+  return `
+<section class="section" style="background:${bg}">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="display h2" data-lines>${lines(["Duas formas", "de contratar."])}</h2>
+      <p class="lead" data-reveal>Para caber em diferentes orçamentos e realidades: com ou sem tablets na rede.</p>
+    </div>
+    <div class="models">
+      <article class="model" data-reveal>
+        <span class="model__tag">Para quem ainda não tem equipamentos</span>
+        <h3>Kit completo por matrícula</h3>
+        <p>Tudo o que a escola precisa para começar, com valor por aluno matriculado.</p>
+        <ul class="checks" style="--c:var(--orange)"><li>Materiais físicos: tabuleiro e cartas</li><li>Tablets</li><li>Acesso à plataforma e às atividades</li><li>Manual do professor e plano de aula</li></ul>
+      </article>
+      <article class="model model--alt" data-reveal="1">
+        <span class="model__tag">Para redes que já têm tablets</span>
+        <h3>Licenciamento por tablet</h3>
+        <p>Use os equipamentos que a rede já possui: menor custo de implantação e adoção mais rápida.</p>
+        <ul class="checks" style="--c:var(--amber)"><li>Licença do aplicativo por equipamento</li><li>Acesso à plataforma e às atividades</li><li>Manual do professor e plano de aula</li></ul>
+      </article>
+    </div>
+  </div>
+</section>`;
+}
+
+/* ---------- Galeria de sala de aula ---------- */
+export const CLASS_PHOTOS = [
+  ["sala-menino-sorriso.jpg", "Aluno sorrindo com o tablet sobre o tabuleiro da Trilha do Saber"],
+  ["sala-alunas-tablets.jpg", "Alunas da E.E. Eduardo Amaral usando os tablets"],
+  ["sala-relogio-ra.jpg", "Atividade de horas em Realidade Aumentada: ajustar o relógio de ponteiros"],
+  ["sala-relogio-turma.jpg", "Turma resolvendo a atividade do relógio nos tablets"],
+  ["alunas-tablet.jpg", "Alunas apontando o tablet para o tabuleiro"],
+  ["escola-turma.jpg", "Turma da E.E. Eduardo Amaral com a equipe InterativaMente"],
+];
+export function classroomGallery({ bg = "var(--navy)", title = ["Na sala", "de aula."] } = {}) {
+  return `
+<section class="section events" style="background:${bg};color:var(--white)">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="display h2" data-lines>${lines(title)}</h2>
+      <p class="lead" data-reveal>Crianças de verdade, aprendendo com a Trilha do Saber. Clique para ampliar.</p>
+    </div>
+    <div data-lightbox>
+      <div class="masonry">
+        ${CLASS_PHOTOS.map(([src, cap], i) => `<figure data-reveal="${i % 3}"><button type="button" class="masonry__btn" aria-label="Ampliar: ${cap}"><img src="assets/img/${src}" alt="${cap}" loading="lazy"></button><figcaption>${cap}</figcaption></figure>`).join("")}
+      </div>
+    </div>
+  </div>
+</section>`;
+}

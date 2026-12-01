@@ -1,4 +1,4 @@
-import { page, lines, words, ARROW, cubeSVG, pixels, videoTestimonial, newsSection } from "../layout.mjs";
+import { page, lines, words, ARROW, cubeSVG, pixels, videoTestimonial, newsSection, resultsSection } from "../layout.mjs";
 import { CONTACT, PRODUCTS } from "../config.mjs";
 import { busArt, mathArt } from "../art.mjs";
 
@@ -181,7 +181,7 @@ const body = `
     <div class="kit">
       <div class="kit-item" style="--k:var(--orange)" data-reveal>
         <span class="kit-item__n">1</span>
-        ${boardSVG()}
+        <div class="kit-item__img"><img src="assets/img/produto-tabuleiro.webp" alt="Tabuleiro Trilha do Saber com casas ilustradas dos ODS" loading="lazy"></div>
         <div><h3>Tabuleiro Trilha do Saber</h3><p>O caminho do jogo. Cada casa é um desafio conectado a um tema do mundo real.</p></div>
       </div>
       <div class="kit-item" style="--k:var(--mint)" data-reveal="1">
@@ -191,7 +191,7 @@ const body = `
       </div>
       <div class="kit-item" style="--k:var(--navy)" data-reveal="2">
         <span class="kit-item__n">3</span>
-        ${tabletSVG()}
+        <div class="kit-item__img"><img src="assets/img/produto-tablet-ra.webp" alt="Tablet mostrando uma borboleta em Realidade Aumentada" loading="lazy"></div>
         <div><h3>Tablet + app de RA</h3><p>O aplicativo reconhece as cartas pela câmera, roda sem internet e registra a atividade para gerar relatórios.</p></div>
       </div>
     </div>
@@ -300,16 +300,17 @@ const body = `
   <div class="wrap">
     <div class="section-head">
       <h2 class="display h2" data-lines>${lines(["Testada na", "sala de aula", "de verdade."])}</h2>
-      <p class="lead" data-reveal>Validamos a Trilha com alunos e professores da Escola Eduardo Amaral, em Estiva/MG. Os sorrisos falam por si.</p>
+      <p class="lead" data-reveal>Validamos a Trilha com alunos e professoras de duas escolas de Minas Gerais: a E.E. Eduardo Amaral, em Estiva, e a E.M. Teodomiro Santiago, em Itajubá. Os sorrisos falam por si.</p>
     </div>
     <div class="gallery">
       <figure class="g1" data-reveal><img src="assets/img/escola-turma.jpg" alt="Turma da Escola Eduardo Amaral reunida com a equipe InterativaMente" loading="lazy"><figcaption>Escola Eduardo Amaral · Estiva/MG</figcaption></figure>
-      <figure class="g2" data-reveal="1"><img src="assets/img/evento-criancas-ar.jpg" alt="Crianças explorando a Realidade Aumentada no tablet" loading="lazy"><figcaption>Crianças explorando a RA</figcaption></figure>
-      <figure class="g3" data-reveal><img src="assets/img/alunas-tablet.jpg" alt="Alunas apontando o tablet para o tabuleiro" loading="lazy"><figcaption>Aprender em grupo</figcaption></figure>
-      <figure class="g4" data-reveal="1"><img src="assets/img/tablet-ar-borboleta.jpg" alt="Borboleta em Realidade Aumentada na tela do tablet" loading="lazy"><figcaption>A carta ganha vida</figcaption></figure>
+      <figure class="g2" data-reveal="1"><img src="assets/img/sala-menino-sorriso.jpg" alt="Aluno sorrindo com o tablet sobre o tabuleiro da Trilha do Saber" loading="lazy"><figcaption>Aprender sorrindo</figcaption></figure>
+      <figure class="g3" data-reveal><img src="assets/img/sala-relogio-ra.jpg" alt="Atividade de horas em Realidade Aumentada: ajustar o relógio de ponteiros" loading="lazy"><figcaption>Matemática em RA: as horas</figcaption></figure>
+      <figure class="g4" data-reveal="1"><img src="assets/img/sala-alunas-tablets.jpg" alt="Alunas da E.E. Eduardo Amaral usando os tablets" loading="lazy"><figcaption>Aprender em grupo</figcaption></figure>
     </div>
   </div>
 </section>
+${resultsSection()}
 ${newsSection()}
 ${videoTestimonial("camila")}
 `;

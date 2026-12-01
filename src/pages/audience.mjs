@@ -1,4 +1,4 @@
-import { page, lines, ARROW, pixels, videoTestimonial } from "../layout.mjs";
+import { page, lines, ARROW, pixels, videoTestimonial, resultsSection, modelsSection } from "../layout.mjs";
 import { CONTACT, PRODUCTS, wa } from "../config.mjs";
 import { busArt, mathArt } from "../art.mjs";
 
@@ -135,7 +135,7 @@ export const prefeituras = audiencePage({
     ["Fácil de implantar", "Tabuleiro, cartas e tablet com aplicativo. Sem obra, sem servidor e sem laboratório dedicado."],
     ["Transporte escolar seguro", "Com o GuardaBus, a Secretaria acompanha motoristas, embarques, desembarques e consumo de combustível de toda a frota."],
   ],
-  extra: productBand({
+  extra: resultsSection({ bg: "var(--white)" }) + modelsSection() + productBand({
     c: "var(--mint)", fg: "var(--navy)",
     eyebrow: "GuardaBus · transporte escolar",
     title: ["A segurança", "começa no", "caminho."],
@@ -160,7 +160,7 @@ export const prefeituras = audiencePage({
     ["A solução funciona em escolas sem internet?", "Sim. A Trilha opera de forma offline, garantindo acesso mesmo em locais sem conexão."],
     ["Atende estudantes com deficiência?", "Sim. Há paletas de cores acessíveis para daltônicos, integração para deficientes auditivos e atividades adaptadas às necessidades do espectro autista."],
     ["Para quais anos é indicada?", "Para o Fundamental I — do 1º ao 5º ano —, com uma atividade por bimestre."],
-    ["Como funciona a contratação?", "Comece pedindo um orçamento gratuito e sem compromisso. A proposta é montada conforme o tamanho da rede e o modelo de contratação adequado ao município."],
+    ["Como funciona a contratação?", "A Trilha do Saber tem duas modalidades: kit completo por matrícula, para redes sem equipamentos, ou licenciamento por tablet, para redes que já têm tablets. A proposta é montada conforme o tamanho da rede e o modelo de contratação adequado ao município."],
     ["Dá para contratar a Trilha e o GuardaBus juntos?", "Sim. As soluções podem ser contratadas separadas ou em conjunto: educação em sala de aula e segurança no transporte escolar."],
   ],
   cta: { title: ["Vamos levar", "a trilha para", "toda a rede?"], text: "Fale com a nossa equipe e receba uma proposta sob medida para o seu município." },
@@ -174,7 +174,7 @@ export const escolas = audiencePage({
   metaTitle: "Para escolas",
   description: "Para gestores e coordenação: uma atividade gamificada em Realidade Aumentada por bimestre, que engaja a turma e ainda vira avaliação e relatório.",
   c: "var(--orange)", fg: "var(--white)", ring: "var(--amber)", accent: "var(--orange)", seed: 21,
-  img: "alunos-cartas.jpg", imgAlt: "Alunos usando cartas e tablet na sala de aula",
+  img: "sala-alunas-tablets.jpg", imgAlt: "Alunas da E.E. Eduardo Amaral usando os tablets da Trilha do Saber",
   title: ["Para", "escolas"],
   lead: "Para escolas públicas e privadas: com a Trilha do Saber, uma atividade por bimestre engaja a turma inteira e ainda vira avaliação e relatório para a coordenação.",
   painTitle: ["A gente", "conhece a rotina"],
@@ -200,7 +200,7 @@ export const escolas = audiencePage({
     title: ["Na Escola", "Eduardo Amaral,", "em Estiva/MG."],
     text: "Levamos a Trilha para a sala de aula e testamos com alunos e professores. O resultado: turma envolvida do começo ao fim — e muita vontade de jogar de novo.",
   },
-  extra: videoTestimonial("camila", { title: ["Palavra de", "diretora."] }),
+  extra: resultsSection({ bg: "var(--paper)" }) + videoTestimonial("camila", { title: ["Palavra de", "diretora."] }) + modelsSection(),
   stepsTitle: ["Da caixa", "à sala de aula"],
   stepsLead: "Em quatro passos, a Trilha entra no calendário da sua escola.",
   steps: [
@@ -214,6 +214,7 @@ export const escolas = audiencePage({
     ["Quantas atividades por ano?", "Uma atividade por bimestre, pensada também como avaliação, coleta de dados e geração de relatórios."],
     ["Os professores precisam saber programar ou dominar tecnologia?", "Não. A atividade chega pronta e o aplicativo é simples de usar. Também há manuais e documentação de apoio."],
     ["Escolas particulares também podem contratar?", "Sim. Atendemos escolas públicas e particulares. Peça um orçamento para conhecer as condições."],
+    ["Como é cobrado?", "Há duas modalidades: kit completo por matrícula, para quem ainda não tem equipamentos, ou licenciamento por tablet, para quem já tem."],
   ],
   cta: { title: ["Vamos levar", "a trilha para", "a sua escola?"] },
   next: { href: "professores.html", label: "Para professores", c: "var(--mint)", fg: "var(--navy)" },
@@ -248,7 +249,7 @@ export const professores = audiencePage({
     ["Materiais de apoio", "Manuais e documentação para tirar dúvidas, além do suporte da nossa equipe."],
   ],
   split: {
-    img: "alunas-tablet.jpg", alt: "Alunas usando o tablet na mesa",
+    img: "sala-relogio-turma.jpg", alt: "Turma resolvendo a atividade do relógio nos tablets",
     eyebrow: "O nosso propósito",
     title: ["Educação", "mais tecnológica", "e divertida."],
     quote: "Queremos proporcionar uma educação mais tecnológica e divertida, onde os alunos possam levar seus conhecimentos para fora da sala.",

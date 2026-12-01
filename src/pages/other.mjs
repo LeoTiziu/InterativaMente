@@ -1,4 +1,4 @@
-import { page, lines, words, ARROW, WA_ICON, pixels, cubeSVG, videoTestimonial, newsSection, eventsGallery } from "../layout.mjs";
+import { page, lines, words, ARROW, WA_ICON, pixels, cubeSVG, videoTestimonial, newsSection, eventsGallery, resultsSection, modelsSection, classroomGallery } from "../layout.mjs";
 import { CONTACT, wa } from "../config.mjs";
 
 /* =========================================================
@@ -62,6 +62,25 @@ export const solucao = page({
   </div>
 </section>
 
+<section class="section section--white">
+  <div class="wrap split">
+    <figure data-reveal style="margin:0;display:grid;place-items:center"><img src="assets/img/produto-tablet-ra.webp" alt="Tablet com o aplicativo da Trilha do Saber em Realidade Aumentada" loading="lazy" style="width:100%;height:auto;filter:drop-shadow(0 30px 40px rgba(0,0,60,.2))"></figure>
+    <div>
+      <span class="eyebrow" data-reveal>Dentro do aplicativo</span>
+      <h2 class="display h3" style="margin:18px 0 0" data-lines>${lines(["Feito para a criança", "explorar com autonomia."])}</h2>
+      <ul class="checks" style="--c:var(--orange)" data-reveal>
+        <li>Narrativas educacionais contextualizadas</li>
+        <li>Progressão lógica do aprendizado</li>
+        <li>Pontuação gamificada</li>
+        <li>Feedback imediato de acertos e erros</li>
+        <li>Tutorial inicial que orienta o primeiro uso</li>
+        <li>Estímulo à autonomia e ao engajamento</li>
+      </ul>
+      <p class="lead" style="margin-top:24px" data-reveal>Em produção: o conteúdo do 2º ano, com 9 novas atividades de Português, Matemática e Ciências.</p>
+    </div>
+  </div>
+</section>
+
 <section class="section">
   <div class="wrap">
     <div class="section-head">
@@ -102,6 +121,9 @@ export const solucao = page({
   </div>
 </section>
 
+${resultsSection()}
+${classroomGallery()}
+${modelsSection()}
 ${newsSection({ title: ["Reconhecida", "dentro e fora", "da sala de aula."] })}
 
 ${videoTestimonial("camila", { bg: "var(--orange)", fg: "var(--white)", title: ["Quem levou", "a Trilha", "para a escola."] })}
@@ -117,7 +139,7 @@ ${videoTestimonial("camila", { bg: "var(--orange)", fg: "var(--white)", title: [
       <details><summary>O que é Realidade Aumentada?</summary><p>É a tecnologia que sobrepõe elementos digitais (como animais, plantas e objetos em 3D) ao mundo real, vistos pela câmera do tablet. Na Trilha, as cartas funcionam como gatilho para esses conteúdos.</p></details>
       <details><summary>O que são os ODS?</summary><p>Os Objetivos de Desenvolvimento Sustentável são 17 metas globais da ONU — como educação de qualidade, água potável e ação climática. Cada atividade da Trilha se relaciona às métricas de um ODS no Brasil.</p></details>
       <details><summary>Atende escolas particulares?</summary><p>Sim. A Trilha do Saber atende escolas públicas e privadas.</p></details>
-      <details><summary>Como compro?</summary><p>Peça um orçamento gratuito e sem compromisso. Atendemos prefeituras, redes de ensino e escolas.</p></details>
+      <details><summary>Como compro?</summary><p>Há duas modalidades: kit completo por matrícula (com tabuleiro, cartas, tablets e plataforma) ou licenciamento por tablet, para redes que já têm equipamentos. Peça um orçamento gratuito e sem compromisso.</p></details>
     </div>
   </div>
 </section>`,
@@ -175,6 +197,8 @@ export const sobre = page({
       <div class="tl" data-reveal><b>2024</b><h3>Hardtech Innovation</h3><p>Presença no evento que reúne o ecossistema de hardtech de Itajubá.</p></div>
       <div class="tl" data-reveal="1"><b>2024</b><h3>INCIT</h3><p>Startup incubada na INCIT, a incubadora de empresas de base tecnológica de Itajubá.</p></div>
       <div class="tl" data-reveal="2"><b>2026</b><h3>Campus Mobile · Claro</h3><p>Trilha do Saber entre os 3 melhores projetos educacionais do país, entre 447 inscritos.</p></div>
+      <div class="tl" data-reveal><b>2026</b><h3>Delta Fórum · Sebrae</h3><p>Participação no Delta Fórum 2026, com aproximação de gestores públicos do Alto de Minas.</p></div>
+      <div class="tl" data-reveal="1"><b>2026</b><h3>Segunda escola parceira</h3><p>E.M. Teodomiro Santiago, em Itajubá: tablets entregues às professoras e plano de aula validado.</p></div>
       <div class="tl" data-reveal="3"><b>2026</b><h3>Web Summit Rio</h3><p>Stand no Riocentro e selo Summit Impact, de 8 a 11 de junho.</p></div>
     </div>
   </div>
