@@ -187,12 +187,12 @@ export const escolas = audiencePage({
   benefitsTitle: ["O que sua", "escola ganha"],
   benefitsLead: "Engajamento para os alunos, praticidade para os professores e dados para a coordenação.",
   benefits: [
-    ["Pronta para aplicar", "Tabuleiro, cartas e tablet com o aplicativo. A atividade chega pronta para o professor conduzir."],
+    ["Pronta para aplicar", "Tabuleiro, cartas, tablet com o aplicativo, manual do professor e guias alinhados à BNCC. A atividade chega pronta para o professor conduzir."],
     ["Avaliação embutida", "Cada atividade bimestral também é instrumento de avaliação, coleta de dados e geração de relatórios."],
     ["Engajamento de verdade", "Gamificação e Realidade Aumentada transformam a aula em desafio coletivo — os alunos aprendem brincando."],
     ["Ninguém fica de fora", "Recursos de acessibilidade para daltonismo, deficiência auditiva e espectro autista."],
     ["Sem infraestrutura complexa", "Funciona offline. Não precisa de laboratório, rede ou servidor."],
-    ["ODS no currículo", "Temas ligados aos 17 Objetivos de Desenvolvimento Sustentável estimulam o pensamento crítico sobre o mundo."],
+    ["Português, matemática e ciências", "Conteúdos das disciplinas com Realidade Aumentada e temas ligados aos 17 Objetivos de Desenvolvimento Sustentável."],
   ],
   split: {
     img: "escola-turma.jpg", alt: "Turma da Escola Eduardo Amaral com a equipe",

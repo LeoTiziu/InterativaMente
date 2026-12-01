@@ -1,4 +1,4 @@
-import { page, lines, words, ARROW, WA_ICON, pixels, cubeSVG, videoTestimonial } from "../layout.mjs";
+import { page, lines, words, ARROW, WA_ICON, pixels, cubeSVG, videoTestimonial, newsSection } from "../layout.mjs";
 import { CONTACT, wa } from "../config.mjs";
 
 /* =========================================================
@@ -17,7 +17,7 @@ export const solucao = page({
   <figure class="p-hero__img" style="--ring:var(--orange)" data-hero-fade><img src="assets/img/tablet-ar-borboleta.jpg" alt="Tablet exibindo uma borboleta em Realidade Aumentada"></figure>
   <h1 class="display p-hero__title" data-hero>${lines(["A Trilha", "do <span class='hl-a'>Saber</span>"])}</h1>
   <div class="p-hero__bottom">
-    <p class="lead" data-hero-fade>Para escolas públicas e privadas: um jogo de tabuleiro que ganha uma nova camada com Realidade Aumentada. Cada partida é uma aula, e cada aula se conecta a um Objetivo de Desenvolvimento Sustentável.</p>
+    <p class="lead" data-hero-fade>Finalista do Campus Mobile 2026 (Claro) em Educação. Para escolas públicas e privadas: um jogo de tabuleiro que ganha uma nova camada com Realidade Aumentada. Cada partida é uma aula, e cada aula se conecta a um Objetivo de Desenvolvimento Sustentável.</p>
     <a class="btn btn--orange" href="${wa()}" target="_blank" rel="noopener" data-hero-fade data-magnetic>Pedir orçamento no WhatsApp ${ARROW}</a>
   </div>
 </section>
@@ -42,7 +42,7 @@ export const solucao = page({
       <article class="benefit" style="background:var(--paper)" data-reveal><span class="benefit__n">01</span><h3>Tabuleiro Trilha do Saber</h3><p>O percurso do jogo. As casas trazem desafios conectados a temas do mundo real e aos ODS.</p></article>
       <article class="benefit" style="background:var(--paper)" data-reveal="1"><span class="benefit__n">02</span><h3>Cartas-gatilho</h3><p>Ao serem apontadas pela câmera, as cartas revelam conteúdos em Realidade Aumentada.</p></article>
       <article class="benefit" style="background:var(--paper)" data-reveal><span class="benefit__n">03</span><h3>Tablet + aplicativo</h3><p>O app reconhece as cartas, roda sem internet e registra a atividade para gerar relatórios.</p></article>
-      <article class="benefit" style="background:var(--paper)" data-reveal="1"><span class="benefit__n">04</span><h3>Materiais de apoio</h3><p>Manuais e documentação para a equipe aplicar com segurança, além do suporte da nossa equipe.</p></article>
+      <article class="benefit" style="background:var(--paper)" data-reveal="1"><span class="benefit__n">04</span><h3>Materiais de apoio</h3><p>Manual do professor e guias de aplicação alinhados à BNCC, além do suporte da nossa equipe.</p></article>
     </div>
   </div>
 </section>
@@ -102,6 +102,8 @@ export const solucao = page({
   </div>
 </section>
 
+${newsSection({ title: ["Reconhecida", "dentro e fora", "da sala de aula."] })}
+
 ${videoTestimonial("camila", { bg: "var(--orange)", fg: "var(--white)", title: ["Quem levou", "a Trilha", "para a escola."] })}
 
 <section class="section section--white">
@@ -109,6 +111,8 @@ ${videoTestimonial("camila", { bg: "var(--orange)", fg: "var(--white)", title: [
     <div><span class="eyebrow">Dúvidas frequentes</span><h2 class="display h3" style="margin-top:18px" data-lines>${lines(["Sobre a", "Trilha"])}</h2></div>
     <div class="faq" data-reveal>
       <details><summary>Precisa de internet?</summary><p>Não. O aplicativo funciona offline.</p></details>
+      <details><summary>Quais disciplinas a Trilha trabalha?</summary><p>Português, matemática e ciências, com Realidade Aumentada e temas ligados aos ODS.</p></details>
+      <details><summary>É alinhada à BNCC?</summary><p>Sim. O kit traz manual do professor e guias de aplicação alinhados à BNCC.</p></details>
       <details><summary>Para qual faixa etária?</summary><p>Para o Ensino Fundamental I, do 1º ao 5º ano.</p></details>
       <details><summary>O que é Realidade Aumentada?</summary><p>É a tecnologia que sobrepõe elementos digitais (como animais, plantas e objetos em 3D) ao mundo real, vistos pela câmera do tablet. Na Trilha, as cartas funcionam como gatilho para esses conteúdos.</p></details>
       <details><summary>O que são os ODS?</summary><p>Os Objetivos de Desenvolvimento Sustentável são 17 metas globais da ONU — como educação de qualidade, água potável e ação climática. Cada atividade da Trilha se relaciona às métricas de um ODS no Brasil.</p></details>
@@ -169,10 +173,14 @@ export const sobre = page({
       <div class="tl" data-reveal="2"><b>2024</b><h3>Validação em sala</h3><p>Testes com alunos e professores da Escola Eduardo Amaral, em Estiva/MG.</p></div>
       <div class="tl" data-reveal="3"><b>2024</b><h3>InovAtiva de Impacto</h3><p>Startup graduada no programa InovAtiva de Impacto, ciclo 2024.1.</p></div>
       <div class="tl" data-reveal><b>2024</b><h3>Hardtech Innovation</h3><p>Presença no evento que reúne o ecossistema de hardtech de Itajubá.</p></div>
-      <div class="tl" data-reveal="1"><b>2024</b><h3>Incit</h3><p>Passagem pela incubadora de empresas de base tecnológica de Itajubá.</p></div>
+      <div class="tl" data-reveal="1"><b>2024</b><h3>INCIT</h3><p>Startup incubada na INCIT, a incubadora de empresas de base tecnológica de Itajubá.</p></div>
+      <div class="tl" data-reveal="2"><b>2026</b><h3>Campus Mobile · Claro</h3><p>Trilha do Saber entre os 3 melhores projetos do Brasil na categoria Educação, entre 447 inscritos.</p></div>
+      <div class="tl" data-reveal="3"><b>2026</b><h3>Web Summit Rio</h3><p>Stand no Riocentro e selo Summit Impact, de 8 a 11 de junho.</p></div>
     </div>
   </div>
 </section>
+
+${newsSection({ bg: "var(--paper-2)" })}
 
 <section class="section section--white">
   <div class="wrap split">

@@ -1,4 +1,4 @@
-import { page, lines, words, ARROW, cubeSVG, pixels, videoTestimonial } from "../layout.mjs";
+import { page, lines, words, ARROW, cubeSVG, pixels, videoTestimonial, newsSection } from "../layout.mjs";
 import { CONTACT, PRODUCTS } from "../config.mjs";
 import { busArt, mathArt } from "../art.mjs";
 
@@ -84,6 +84,7 @@ const body = `
     ${heroFoot(true)}
   </div>
   <div class="lens" aria-hidden="true"><span class="lens__tag">RA</span></div>
+  <a class="hero__seal" href="#na-midia" title="Selo Summit Impact — Web Summit Rio 2026" data-cursor="Ver"><img src="assets/img/selo-summit-impact.png" alt="Selo Web Summit Impact — Rio 2026" width="120" height="120"></a>
 </section>
 
 <!-- Manifesto -->
@@ -286,7 +287,7 @@ const body = `
 <section aria-label="Por onde passamos" class="section--navy">
   <div class="marquee">
     <div class="marquee__inner" style="color:var(--white)">
-      <span>Startup graduada InovAtiva de Impacto</span><i></i><span>Incit</span><i></i><span>Nexus Hub de Inovação</span><i></i><span>Hardtech Innovation</span><i></i><span>Nascida na UNIFEI</span><i></i>
+      <span>Selo Summit Impact · Web Summit Rio 2026</span><i></i><span>Finalista Campus Mobile 2026</span><i></i><span>Startup graduada InovAtiva de Impacto</span><i></i><span>Incubada na INCIT</span><i></i><span>Nexus Hub de Inovação</span><i></i><span>Hardtech Innovation</span><i></i><span>Nascida na UNIFEI</span><i></i>
     </div>
   </div>
 </section>
@@ -306,6 +307,7 @@ const body = `
     </div>
   </div>
 </section>
+${newsSection()}
 ${videoTestimonial("camila")}
 `;
 

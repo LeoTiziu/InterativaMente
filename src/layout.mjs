@@ -316,3 +316,49 @@ export function videoTestimonial(key = "camila", { bg = "var(--mint)", fg = "var
   </div>
 </section>`;
 }
+
+/* ---------- Na mídia / reconhecimentos ---------- */
+export const NEWS = [
+  {
+    date: "Jun 2026", tag: "Web Summit Rio 2026",
+    title: "InterativaMente leva a Trilha do Saber ao Web Summit Rio e recebe o selo Summit Impact",
+    text: "Stand no Riocentro, de 8 a 11 de junho, apresentando a Trilha do Saber a investidores, educadores e gestores públicos no maior palco da inovação mundial.",
+    img: "websummit-rio-2026.jpg", alt: "Leonardo Pereira no stand da InterativaMente no Web Summit Rio 2026",
+    url: "https://inovai.org.br/interativamente-startup-incubada-na-incit-presente-no-web-summit-rio-2026-educacao-tecnologia-e-impacto-no-maior-palco-da-inovacao-mundial/",
+  },
+  {
+    date: "Fev 2026", tag: "Campus Mobile 2026 · Claro",
+    title: "Trilha do Saber é finalista do Campus Mobile 2026 na categoria Educação",
+    text: "Entre os 3 melhores projetos de Educação do Brasil na 14ª edição do concurso da Claro, que teve 447 projetos inscritos.",
+    img: "campus-mobile-2026.jpg", alt: "Leonardo Pereira na premiação do Campus Mobile 2026 com o cheque do projeto Trilha do Saber",
+    url: "https://inovai.org.br/projeto-trilha-do-saber-da-interativamente-e-finalista-do-campus-mobile-2026-na-categoria-educacao/",
+  },
+];
+
+export function newsSection({ title = ["De Itajubá", "para o mundo."], bg = "var(--paper)" } = {}) {
+  return `
+<section class="section" id="na-midia" style="background:${bg}">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="display h2" data-lines>${lines(title)}</h2>
+      <p class="lead" data-reveal>Reconhecimentos recentes e a InterativaMente na mídia.</p>
+    </div>
+    <div class="news">
+      <div class="news__seal" data-reveal>
+        <img src="assets/img/selo-summit-impact.png" alt="Selo Web Summit Impact — Rio, 8 a 11 de junho de 2026" loading="lazy">
+        <div><span class="eyebrow">Selo Summit Impact</span><h3>Web Summit Rio 2026</h3><p>Reconhecimento dado a startups que usam a tecnologia para gerar impacto positivo nas comunidades, nos setores e no planeta.</p></div>
+      </div>
+      ${NEWS.map((n, i) => `
+      <a class="news__card" href="${n.url}" target="_blank" rel="noopener" data-reveal="${i + 1}" data-cursor="Ler">
+        <figure><img src="assets/img/${n.img}" alt="${n.alt}" loading="lazy"></figure>
+        <div class="news__body">
+          <span class="news__meta"><b>${n.tag}</b> · ${n.date}</span>
+          <h3>${n.title}</h3>
+          <p>${n.text}</p>
+          <span class="news__src">Ler no INOVAI ↗</span>
+        </div>
+      </a>`).join("")}
+    </div>
+  </div>
+</section>`;
+}
