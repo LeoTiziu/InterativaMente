@@ -1,0 +1,235 @@
+import { SITE_URL, BRAND, LEGAL, CONTACT, wa } from "./config.mjs";
+
+export const ARROW = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>`;
+export const WA_ICON = `<svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C9.4 3 4 8.36 4 14.97c0 2.11.56 4.17 1.62 5.99L4 29l8.25-1.6a12.1 12.1 0 0 0 3.79.6C22.68 28 28 22.64 28 16.03 28 9.42 22.68 3 16.04 3Zm0 22.9c-1.2 0-2.4-.2-3.53-.6l-.25-.09-4.9.95.97-4.77-.16-.26a9.86 9.86 0 0 1-1.52-5.2c0-5.46 4.45-9.9 9.4-9.9 5.47 0 9.9 4.44 9.9 9.9 0 5.47-4.43 9.97-9.9 9.97Zm5.42-7.4c-.3-.15-1.76-.86-2.03-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.57-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.48.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg>`;
+
+/** Quebra um título em linhas com máscara para animação. */
+export const lines = (arr) => arr.map((l) => `<span class="line"><span>${l}</span></span>`).join("");
+
+/** Divide um texto em palavras (para o efeito de leitura no scroll). Aceita *destaque* com classe. */
+export const words = (text) =>
+  text.replace(/\{(\w[\w-]*)\|([^}]+)\}|(\S+)/g, (m, cls, inner, w) => {
+    if (cls) return inner.split(" ").map((x) => `<span class="w ${cls}">${x}</span>`).join(" ");
+    return `<span class="w">${w}</span>`;
+  });
+
+export const NAV = [
+  { href: "solucao.html", label: "A Trilha", key: "solucao" },
+  { href: "prefeituras.html", label: "Prefeituras", key: "prefeituras" },
+  { href: "escolas.html", label: "Escolas", key: "escolas" },
+  { href: "professores.html", label: "Professores", key: "professores" },
+  { href: "familias.html", label: "Famílias", key: "familias" },
+  { href: "sobre.html", label: "Sobre", key: "sobre" },
+];
+
+const MENU = [
+  { href: "index.html", label: "Início", c: "var(--amber)" },
+  { href: "solucao.html", label: "A Trilha do Saber", c: "var(--orange)" },
+  { href: "prefeituras.html", label: "Para prefeituras", c: "var(--amber)" },
+  { href: "escolas.html", label: "Para escolas", c: "var(--orange)" },
+  { href: "professores.html", label: "Para professores", c: "var(--mint)" },
+  { href: "familias.html", label: "Para famílias", c: "var(--amber)" },
+  { href: "sobre.html", label: "Sobre nós", c: "var(--mint)" },
+  { href: "contato.html", label: "Contato", c: "var(--orange)" },
+];
+
+export function head({ title, description, file, image = "assets/img/og-image.jpg", theme = "#000086" }) {
+  const url = SITE_URL + (file === "index.html" ? "" : file);
+  const fullTitle = file === "index.html" ? `${BRAND} — Educação e Tecnologia` : `${title} — ${BRAND}`;
+  return `<!doctype html>
+<html lang="pt-BR" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${fullTitle}</title>
+<meta name="description" content="${description}">
+<meta name="theme-color" content="${theme}">
+<link rel="canonical" href="${url}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="${BRAND}">
+<meta property="og:title" content="${fullTitle}">
+<meta property="og:description" content="${description}">
+<meta property="og:url" content="${url}">
+<meta property="og:image" content="${SITE_URL}${image}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">${JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: BRAND,
+    legalName: LEGAL,
+    url: SITE_URL,
+    logo: SITE_URL + "assets/img/logo-mark.png",
+    email: CONTACT.email,
+    telephone: CONTACT.phone,
+    address: { "@type": "PostalAddress", streetAddress: "Av. BPS, 1303 — Campus UNIFEI, Prédio J3, sala 37", addressLocality: "Itajubá", addressRegion: "MG", postalCode: "37500-903", addressCountry: "BR" },
+    sameAs: [CONTACT.linkedin, CONTACT.instagram],
+  })}</script>
+</head>`;
+}
+
+export function header({ current, light = false }) {
+  return `
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="cursor" aria-hidden="true"><span></span></div>
+<div class="curtain" aria-hidden="true"></div>
+
+<header class="header${light ? " header--light" : ""}">
+  <a href="index.html" class="logo" aria-label="${BRAND} — início">
+    <img src="assets/img/logo-mark.png" alt="" width="42" height="42">
+    <span>interativa<b>Mente</b></span>
+  </a>
+  <nav class="nav" aria-label="Principal">
+    <div class="nav__links">
+      ${NAV.map((n) => `<a class="link-u" href="${n.href}"${n.key === current ? ' aria-current="page"' : ""}>${n.label}</a>`).join("\n      ")}
+    </div>
+    <a href="contato.html" class="btn btn--orange" data-magnetic>Pedir orçamento ${ARROW}</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu"><span class="menu-btn__icon"></span><span class="menu-btn__label">Menu</span></button>
+  </nav>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <ul class="menu__list">
+    ${MENU.map((m, i) => `<li><a href="${m.href}" style="--hc:${m.c}"><small>0${i + 1}</small>${m.label}</a></li>`).join("\n    ")}
+  </ul>
+  <div class="menu__side">
+    <div><h4>Fale com a gente</h4><a href="${wa()}" target="_blank" rel="noopener">${CONTACT.phone}</a><br><a href="mailto:${CONTACT.email}">${CONTACT.email}</a></div>
+    <div><h4>Onde estamos</h4>${CONTACT.address}</div>
+    <div><h4>Redes</h4><a href="${CONTACT.linkedin}" target="_blank" rel="noopener">LinkedIn</a> · <a href="${CONTACT.instagram}" target="_blank" rel="noopener">Instagram</a></div>
+  </div>
+</div>`;
+}
+
+export function cta({ title = ["Vamos levar", "a trilha para", "a sua escola?"], text = "Orçamento gratuito e sem compromisso. Atendemos prefeituras, redes de ensino e escolas." } = {}) {
+  return `
+<section class="section cta" id="contato">
+  <div class="cta__lens" aria-hidden="true" data-spin>${cubeSVG()}</div>
+  <div class="wrap">
+    <span class="eyebrow">Próximo passo</span>
+    <h2 class="display cta__title" data-lines>${lines(title)}</h2>
+    <div class="cta__grid">
+      <p class="lead" data-reveal>${text}</p>
+      <div class="cta__actions" data-reveal="1">
+        <a class="btn btn--light" href="${CONTACT.form}" target="_blank" rel="noopener" data-magnetic>Pedir orçamento ${ARROW}</a>
+        <a class="btn btn--wa" href="${wa()}" target="_blank" rel="noopener" data-magnetic>Falar no WhatsApp ${ARROW}</a>
+      </div>
+    </div>
+  </div>
+</section>`;
+}
+
+export function footer() {
+  return `
+<footer class="footer">
+  <div class="footer__top">
+    <div>
+      <a href="index.html" class="logo"><img src="assets/img/logo-mark.png" alt="" width="42" height="42"><span>interativa<b>Mente</b></span></a>
+      <p style="max-width:38ch;color:#d6d7ff;margin-top:18px">Realidade Aumentada, jogo e os Objetivos de Desenvolvimento Sustentável numa trilha que transforma a sala de aula do Fundamental I.</p>
+    </div>
+    <div>
+      <h4>Soluções</h4>
+      <ul>
+        <li><a class="link-u" href="solucao.html">A Trilha do Saber</a></li>
+        <li><a class="link-u" href="prefeituras.html">Para prefeituras</a></li>
+        <li><a class="link-u" href="escolas.html">Para escolas</a></li>
+        <li><a class="link-u" href="professores.html">Para professores</a></li>
+        <li><a class="link-u" href="familias.html">Para famílias</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Institucional</h4>
+      <ul>
+        <li><a class="link-u" href="sobre.html">Sobre nós</a></li>
+        <li><a class="link-u" href="sobre.html#equipe">Equipe</a></li>
+        <li><a class="link-u" href="contato.html">Contato</a></li>
+        <li><a class="link-u" href="${CONTACT.linkedin}" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a class="link-u" href="${CONTACT.instagram}" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contato</h4>
+      <ul>
+        <li><a class="link-u" href="${wa()}" target="_blank" rel="noopener">${CONTACT.phone}</a></li>
+        <li><a class="link-u" href="mailto:${CONTACT.email}">${CONTACT.email}</a></li>
+        <li>Suporte: <a class="link-u" href="mailto:${CONTACT.support}">${CONTACT.support}</a></li>
+        <li><address>${CONTACT.address}</address></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__big" aria-hidden="true">interativa<b>Mente</b></div>
+  <div class="footer__bottom">
+    <span>© <span data-year>2025</span> ${LEGAL}®</span>
+    <span>Feito com propósito em Itajubá/MG</span>
+  </div>
+</footer>
+
+<a class="wa" href="${wa()}" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">${WA_ICON}</a>`;
+}
+
+export function scripts(extra = []) {
+  return `
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+${extra.map((s) => `<script src="assets/js/${s}" defer></script>`).join("\n")}`;
+}
+
+export function loader() {
+  return `
+<div class="loader" aria-hidden="true">
+  <div class="loader__inner">
+    <img class="loader__logo" src="assets/img/logo-mark.png" alt="">
+    <div class="loader__word">${lines(["Aprender", "ganha vida."])}</div>
+  </div>
+  <span class="loader__count">000</span>
+  <span class="loader__bar"></span>
+</div>`;
+}
+
+/** Página completa */
+export function page({ file, title, description, current, light = false, body, extraScripts = [], withLoader = false, ctaOpts, next }) {
+  return `${head({ title, description, file })}
+<body${withLoader ? ' class="is-loading"' : ""}>
+${withLoader ? loader() : ""}
+${header({ current, light })}
+<main id="conteudo">
+${body}
+${ctaOpts === false ? "" : cta(ctaOpts)}
+${next ? nextBlock(next) : ""}
+</main>
+${footer()}
+${scripts(extraScripts)}
+</body>
+</html>
+`;
+}
+
+export function nextBlock({ href, label, c = "var(--navy)", fg = "var(--white)" }) {
+  return `
+<a class="next" href="${href}" style="--nc:${c};--nfg:${fg}" data-cursor="Ir">
+  <small>Próxima página</small>
+  <div class="display">${label} →</div>
+</a>`;
+}
+
+/* ---------- Ilustrações ---------- */
+export function cubeSVG(size = "") {
+  return `<svg viewBox="0 0 100 100" ${size} aria-hidden="true"><polygon points="50,10 88,31 50,52 12,31" fill="#66cd8f"/><polygon points="12,31 50,52 50,94 12,73" fill="#ffffff"/><polygon points="88,31 50,52 50,94 88,73" fill="#f25108"/></svg>`;
+}
+
+/** Bloco de pixels decorativos (motivo da marca) */
+export function pixels({ cols = 6, rows = 5, px = 14, style = "", seed = 1, density = 0.45 }) {
+  const C = ["#f25108", "#f5a40a", "#66cd8f", "#000086", "#26BDE2", "#DD1367"];
+  let s = seed;
+  const rnd = () => ((s = (s * 9301 + 49297) % 233280) / 233280);
+  let cells = "";
+  for (let i = 0; i < cols * rows; i++) cells += rnd() < density ? `<i style="background:${C[Math.floor(rnd() * C.length)]}"></i>` : "<i></i>";
+  return `<div class="pixels" aria-hidden="true" style="--cols:${cols};--px:${px}px;${style}">${cells}</div>`;
+}
