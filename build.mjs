@@ -5,7 +5,7 @@ import { CUSTOM_DOMAIN } from "./src/config.mjs";
 import home from "./src/pages/home.mjs";
 import { prefeituras, escolas, professores, familias } from "./src/pages/audience.mjs";
 import { solucao, sobre, contato, notFound } from "./src/pages/other.mjs";
-import { smartbus, matematica } from "./src/pages/products.mjs";
+import { guardabus, matematica } from "./src/pages/products.mjs";
 import { solucoes } from "./src/pages/solucoes.mjs";
 import { LANGS, loadDict, translate, localize, extract, sitemap } from "./src/i18n.mjs";
 
@@ -14,7 +14,7 @@ const pages = {
   "solucoes.html": solucoes,
   "solucao.html": solucao,
   "matematica-estrelar.html": matematica,
-  "guardabus.html": smartbus,
+  "guardabus.html": guardabus,
   "prefeituras.html": prefeituras,
   "escolas.html": escolas,
   "professores.html": professores,

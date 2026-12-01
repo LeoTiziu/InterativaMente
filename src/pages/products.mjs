@@ -4,9 +4,9 @@ import { lines } from "../layout.mjs";
 import { CONTACT, PRODUCTS, wa } from "../config.mjs";
 
 /* =========================================================
-   SMARTBUS — segurança nas frotas de ônibus escolares
+   GUARDABUS — segurança nas frotas de ônibus escolares
    ========================================================= */
-export const smartbus = audiencePage({
+export const guardabus = audiencePage({
   file: "guardabus.html",
   key: "bus",
   crumb: "GuardaBus",
