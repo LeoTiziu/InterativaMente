@@ -17,7 +17,7 @@ export const solucao = page({
   <figure class="p-hero__img" style="--ring:var(--orange)" data-hero-fade><img src="assets/img/tablet-ar-borboleta.jpg" alt="Tablet exibindo uma borboleta em Realidade Aumentada"></figure>
   <h1 class="display p-hero__title" data-hero>${lines(["A Trilha", "do <span class='hl-a'>Saber</span>"])}</h1>
   <div class="p-hero__bottom">
-    <p class="lead" data-hero-fade>Finalista do Campus Mobile 2026 (Claro) em Educação. Para escolas públicas e privadas: um jogo de tabuleiro que ganha uma nova camada com Realidade Aumentada. Cada partida é uma aula, e cada aula se conecta a um Objetivo de Desenvolvimento Sustentável.</p>
+    <p class="lead" data-hero-fade>Um dos 3 melhores projetos educacionais do país no Campus Mobile 2026 (Claro). Para escolas públicas e privadas: um jogo de tabuleiro que ganha uma nova camada com Realidade Aumentada. Cada partida é uma aula, e cada aula se conecta a um Objetivo de Desenvolvimento Sustentável.</p>
     <a class="btn btn--orange" href="${wa()}" target="_blank" rel="noopener" data-hero-fade data-magnetic>Pedir orçamento no WhatsApp ${ARROW}</a>
   </div>
 </section>
@@ -174,7 +174,7 @@ export const sobre = page({
       <div class="tl" data-reveal="3"><b>2024</b><h3>InovAtiva de Impacto</h3><p>Startup graduada no programa InovAtiva de Impacto, ciclo 2024.1.</p></div>
       <div class="tl" data-reveal><b>2024</b><h3>Hardtech Innovation</h3><p>Presença no evento que reúne o ecossistema de hardtech de Itajubá.</p></div>
       <div class="tl" data-reveal="1"><b>2024</b><h3>INCIT</h3><p>Startup incubada na INCIT, a incubadora de empresas de base tecnológica de Itajubá.</p></div>
-      <div class="tl" data-reveal="2"><b>2026</b><h3>Campus Mobile · Claro</h3><p>Trilha do Saber entre os 3 melhores projetos do Brasil na categoria Educação, entre 447 inscritos.</p></div>
+      <div class="tl" data-reveal="2"><b>2026</b><h3>Campus Mobile · Claro</h3><p>Trilha do Saber entre os 3 melhores projetos educacionais do país, entre 447 inscritos.</p></div>
       <div class="tl" data-reveal="3"><b>2026</b><h3>Web Summit Rio</h3><p>Stand no Riocentro e selo Summit Impact, de 8 a 11 de junho.</p></div>
     </div>
   </div>

@@ -287,7 +287,7 @@ const body = `
 <section aria-label="Por onde passamos" class="section--navy">
   <div class="marquee">
     <div class="marquee__inner" style="color:var(--white)">
-      <span>Selo Summit Impact · Web Summit Rio 2026</span><i></i><span>Finalista Campus Mobile 2026</span><i></i><span>Startup graduada InovAtiva de Impacto</span><i></i><span>Incubada na INCIT</span><i></i><span>Nexus Hub de Inovação</span><i></i><span>Hardtech Innovation</span><i></i><span>Nascida na UNIFEI</span><i></i>
+      <span>Selo Summit Impact · Web Summit Rio 2026</span><i></i><span>Top 3 projetos educacionais do país · Campus Mobile 2026</span><i></i><span>Startup graduada InovAtiva de Impacto</span><i></i><span>Incubada na INCIT</span><i></i><span>Nexus Hub de Inovação</span><i></i><span>Hardtech Innovation</span><i></i><span>Nascida na UNIFEI</span><i></i>
     </div>
   </div>
 </section>

@@ -328,8 +328,8 @@ export const NEWS = [
   },
   {
     date: "Fev 2026", tag: "Campus Mobile 2026 · Claro",
-    title: "Trilha do Saber é finalista do Campus Mobile 2026 na categoria Educação",
-    text: "Entre os 3 melhores projetos de Educação do Brasil na 14ª edição do concurso da Claro, que teve 447 projetos inscritos.",
+    title: "Trilha do Saber está entre os 3 melhores projetos educacionais do país no Campus Mobile 2026",
+    text: "Top 3 na categoria Educação da 14ª edição do concurso nacional da Claro, entre 447 projetos inscritos de todo o Brasil.",
     img: "campus-mobile-2026.jpg", alt: "Leonardo Pereira na premiação do Campus Mobile 2026 com o cheque do projeto Trilha do Saber",
     url: "https://inovai.org.br/projeto-trilha-do-saber-da-interativamente-e-finalista-do-campus-mobile-2026-na-categoria-educacao/",
   },
