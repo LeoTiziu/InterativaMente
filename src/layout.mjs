@@ -76,13 +76,13 @@ export function head({ title, description, file, image = "assets/img/og-image.jp
 </head>`;
 }
 
-export function header({ current, light = false }) {
+export function header({ current, light = false, solid = false }) {
   return `
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <div class="cursor" aria-hidden="true"><span></span></div>
 <div class="curtain" aria-hidden="true"></div>
 
-<header class="header${light ? " header--light" : ""}">
+<header class="header${light ? " header--light" : ""}${solid ? " header--solid" : ""}">
   <a href="index.html" class="logo" aria-label="${BRAND} — início">
     <img src="assets/img/logo-mark.png" alt="" width="42" height="42">
     <span>interativa<b>Mente</b></span>
@@ -201,11 +201,11 @@ export function loader() {
 }
 
 /** Página completa */
-export function page({ file, title, description, current, light = false, body, extraScripts = [], withLoader = false, ctaOpts, next }) {
+export function page({ file, title, description, current, light = false, body, extraScripts = [], withLoader = false, solidHeader = false, ctaOpts, next }) {
   return `${head({ title, description, file })}
 <body${withLoader ? ' class="is-loading"' : ""}>
 ${withLoader ? loader() : ""}
-${header({ current, light })}
+${header({ current, light, solid: solidHeader })}
 <main id="conteudo">
 ${body}
 ${ctaOpts === false ? "" : cta(ctaOpts)}

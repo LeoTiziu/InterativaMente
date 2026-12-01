@@ -570,3 +570,11 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .shots figure:nth-child(odd) { rotate: -2deg; }
 .shots figure:nth-child(even) { rotate: 2deg; margin-top: 40px; }
 .shots figcaption { margin-top: 26px; font-weight: 700; font-size: 15px; text-align: center; }
+
+/* Cabeçalho sempre visível na home (fundo sólido desde o topo) */
+.header--solid { background: color-mix(in srgb, var(--paper) 90%, transparent); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: 0 1px 0 rgba(0,0,134,.08); }
+/* Com a RA em tela cheia, o cabeçalho acompanha o azul */
+.ar-full.at-top .header { background: color-mix(in srgb, var(--navy) 88%, transparent); color: var(--white); box-shadow: 0 1px 0 rgba(255,255,255,.12); }
+.ar-full.at-top .header .logo b { color: var(--amber); }
+.ar-full.at-top .header .menu-btn { background: var(--white); color: var(--navy); }
+.header { transition: transform .6s var(--ease), background .5s, color .5s, box-shadow .4s; }

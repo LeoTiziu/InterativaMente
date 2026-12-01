@@ -46,6 +46,7 @@
     if (e.target.closest("a, button")) return;
     full = !full;
     hero.classList.toggle("is-full", full);
+    document.documentElement.classList.toggle("ar-full", full);
   });
 
   new IntersectionObserver(([en]) => (visible = en.isIntersecting)).observe(hero);

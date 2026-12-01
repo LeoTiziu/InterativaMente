@@ -323,6 +323,7 @@ export default page({
   description: "InterativaMente: Trilha do Saber (Realidade Aumentada e ODS para escolas públicas e privadas), Matemática Estrelar (app para famílias) e SmartBus (segurança em ônibus escolares com visão computacional e LoRaWAN).",
   current: "home",
   withLoader: true,
+  solidHeader: true,
   body,
   extraScripts: ["hero.js", "ods.js"],
 });
