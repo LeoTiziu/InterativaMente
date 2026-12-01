@@ -1,4 +1,4 @@
-import { page, lines, words, ARROW, WA_ICON, pixels, cubeSVG, videoTestimonial, newsSection } from "../layout.mjs";
+import { page, lines, words, ARROW, WA_ICON, pixels, cubeSVG, videoTestimonial, newsSection, eventsGallery } from "../layout.mjs";
 import { CONTACT, wa } from "../config.mjs";
 
 /* =========================================================
@@ -181,6 +181,7 @@ export const sobre = page({
 </section>
 
 ${newsSection({ bg: "var(--paper-2)" })}
+${eventsGallery()}
 
 <section class="section section--white">
   <div class="wrap split">

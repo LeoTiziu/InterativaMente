@@ -332,3 +332,42 @@ document.addEventListener("click", (e) => {
   document.body.appendChild(t);
   setTimeout(() => t.classList.add("is-on"), 2500);
 })();
+
+/* ---------- Lightbox das galerias ---------- */
+(() => {
+  const groups = document.querySelectorAll("[data-lightbox]");
+  if (!groups.length) return;
+  const lb = document.createElement("div");
+  lb.className = "lb";
+  lb.setAttribute("role", "dialog");
+  lb.setAttribute("aria-modal", "true");
+  const T = { pt: ["Fechar", "Anterior", "Próxima"], en: ["Close", "Previous", "Next"], es: ["Cerrar", "Anterior", "Siguiente"] }[(document.documentElement.lang || "pt").slice(0, 2)] || ["Fechar", "Anterior", "Próxima"];
+  lb.innerHTML = `<figure class="lb__fig"><img alt=""></figure><p class="lb__cap"></p><button class="lb__close" type="button" aria-label="${T[0]}">×</button><button class="lb__prev" type="button" aria-label="${T[1]}">‹</button><button class="lb__next" type="button" aria-label="${T[2]}">›</button>`;
+  document.body.appendChild(lb);
+  const img = lb.querySelector("img"), cap = lb.querySelector(".lb__cap");
+  let list = [], idx = 0, opener = null;
+  const show = (i) => {
+    idx = (i + list.length) % list.length;
+    const f = list[idx];
+    img.src = f.querySelector("img").src;
+    img.alt = f.querySelector("img").alt;
+    cap.textContent = f.querySelector("figcaption")?.textContent || "";
+  };
+  const close = () => { lb.classList.remove("is-on"); opener && opener.focus(); };
+  groups.forEach((g) => g.querySelectorAll("figure").forEach((f, i, all) => {
+    f.querySelector("button").addEventListener("click", (e) => {
+      opener = e.currentTarget; list = [...all]; show(i);
+      lb.classList.add("is-on"); lb.querySelector(".lb__close").focus();
+    });
+  }));
+  lb.querySelector(".lb__close").addEventListener("click", close);
+  lb.querySelector(".lb__prev").addEventListener("click", () => show(idx - 1));
+  lb.querySelector(".lb__next").addEventListener("click", () => show(idx + 1));
+  lb.addEventListener("click", (e) => { if (e.target === lb || e.target.classList.contains("lb__fig")) close(); });
+  document.addEventListener("keydown", (e) => {
+    if (!lb.classList.contains("is-on")) return;
+    if (e.key === "Escape") close();
+    if (e.key === "ArrowLeft") show(idx - 1);
+    if (e.key === "ArrowRight") show(idx + 1);
+  });
+})();

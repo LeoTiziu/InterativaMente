@@ -729,3 +729,30 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .news__seal img { animation: sealfloat 5s ease-in-out infinite; }
 @keyframes sealfloat { 50% { transform: translateY(-10px) rotate(-3deg); } }
 .news__card figure { display: block; } .news__card figure img { display: block; height: 100% !important; }
+
+/* Bastidores (galeria de eventos) */
+.events__group + .events__group { margin-top: clamp(60px, 8vw, 110px); }
+.events__head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px 18px; margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1.5px solid rgba(255,255,255,.3); }
+.events__head h3 { margin: 0; font-family: var(--f-display); font-size: clamp(30px, 3.4vw, 56px); letter-spacing: -.04em; line-height: 1; }
+.events__head span:last-child { opacity: .75; font-weight: 600; }
+.events__dot { width: 16px; height: 16px; align-self: center; }
+.masonry { columns: 3 280px; column-gap: 16px; }
+.masonry figure { break-inside: avoid; margin: 0 0 16px; }
+.masonry__btn { display: block; width: 100%; padding: 0; border-radius: 20px; overflow: hidden; cursor: zoom-in; background: #0b0b55; }
+.masonry__btn img { width: 100%; height: auto; transition: transform 1s var(--ease), filter .5s; }
+.masonry__btn:hover img { transform: scale(1.03); }
+.masonry figcaption { font-size: 14px; opacity: .8; margin-top: 10px; padding-inline: 4px; }
+
+/* Lightbox */
+.lb { position: fixed; inset: 0; z-index: 9990; background: rgba(0,0,40,.94); display: grid; grid-template-rows: 1fr auto; padding: 60px 70px 24px; opacity: 0; visibility: hidden; transition: opacity .35s, visibility 0s .35s; }
+.lb.is-on { opacity: 1; visibility: visible; transition: opacity .35s; }
+.lb img { max-width: 100%; max-height: 100%; width: auto; height: auto; margin: auto; border-radius: 14px; object-fit: contain; min-height: 0; }
+.lb__fig { display: grid; min-height: 0; place-items: center; margin: 0; }
+.lb__cap { color: #fff; text-align: center; margin-top: 16px; font-weight: 600; }
+.lb button { position: absolute; color: #fff; width: 52px; height: 52px; border-radius: 50%; background: rgba(255,255,255,.12); font-size: 24px; display: grid; place-items: center; transition: background .3s; }
+.lb button:hover { background: var(--orange); }
+.lb__close { top: 16px; right: 16px; }
+.lb__prev { left: 12px; top: 50%; transform: translateY(-50%); }
+.lb__next { right: 12px; top: 50%; transform: translateY(-50%); }
+@media (max-width: 640px) { .lb { padding: 64px 12px 20px; } .lb__prev, .lb__next { top: auto; bottom: 14px; transform: none; } }
+.masonry figure.is-wide { column-span: all; margin-bottom: 16px; }

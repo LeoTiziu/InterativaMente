@@ -323,7 +323,7 @@ export const NEWS = [
     date: "Jun 2026", tag: "Web Summit Rio 2026",
     title: "InterativaMente leva a Trilha do Saber ao Web Summit Rio e recebe o selo Summit Impact",
     text: "Stand no Riocentro, de 8 a 11 de junho, apresentando a Trilha do Saber a investidores, educadores e gestores públicos no maior palco da inovação mundial.",
-    img: "websummit-rio-2026.jpg", alt: "Leonardo Pereira no stand da InterativaMente no Web Summit Rio 2026",
+    img: "ws-stand-a4-02.jpg", alt: "Stand A4-02 da InterativaMente no Web Summit Rio 2026, com a Trilha do Saber em demonstração",
     url: "https://inovai.org.br/interativamente-startup-incubada-na-incit-presente-no-web-summit-rio-2026-educacao-tecnologia-e-impacto-no-maior-palco-da-inovacao-mundial/",
   },
   {
@@ -341,7 +341,7 @@ export function newsSection({ title = ["De Itajubá", "para o mundo."], bg = "va
   <div class="wrap">
     <div class="section-head">
       <h2 class="display h2" data-lines>${lines(title)}</h2>
-      <p class="lead" data-reveal>Reconhecimentos recentes e a InterativaMente na mídia.</p>
+      <p class="lead" data-reveal>Reconhecimentos recentes e a InterativaMente na mídia. <a class="link-u" href="sobre.html#bastidores" style="font-weight:700;color:var(--orange)">Ver os bastidores →</a></p>
     </div>
     <div class="news">
       <div class="news__seal" data-reveal>
@@ -359,6 +359,48 @@ export function newsSection({ title = ["De Itajubá", "para o mundo."], bg = "va
         </div>
       </a>`).join("")}
     </div>
+  </div>
+</section>`;
+}
+
+/* ---------- Bastidores: galeria dos eventos (fotos inteiras + ampliação) ---------- */
+export const EVENT_GALLERIES = [
+  {
+    key: "websummit", title: "Web Summit Rio 2026", meta: "Riocentro · 8 a 11 de junho", c: "var(--orange)",
+    photos: [
+      ["ws-stand-a4-02.jpg", "Stand A4-02 da InterativaMente, com a Trilha do Saber em demonstração"],
+      ["ws-palco-principal.jpg", "No palco principal do Web Summit Rio 2026"],
+      ["ws-demonstracao.jpg", "Demonstração da Trilha do Saber no stand"],
+      ["ws-campus-mobile-grupo.jpg", "Com os projetos do Campus Mobile no palco do Web Summit Rio"],
+      ["ws-visitantes.jpg", "Conversas com visitantes e investidores"],
+      ["ws-leonardo.jpg", "Leonardo Pereira, CEO, no Web Summit Rio 2026"],
+    ],
+  },
+  {
+    key: "campusmobile", title: "Campus Mobile 2026 · Claro", meta: "Top 3 projetos educacionais do país", c: "var(--mint)", cols: 2, wide: ["cm-finalistas.jpg"],
+    photos: [
+      ["cm-finalistas.jpg", "Finalistas da 14ª edição do Campus Mobile"],
+      ["cm-premiacao-leonardo.jpg", "Leonardo Pereira na premiação do Campus Mobile 2026"],
+      ["campus-mobile-2026.jpg", "Entrevista no dia da premiação"],
+    ],
+  },
+];
+
+export function eventsGallery({ title = ["Bastidores"], bg = "var(--navy)" } = {}) {
+  return `
+<section class="section events" id="bastidores" style="background:${bg};color:var(--white)">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="display h2" data-lines>${lines(title)}</h2>
+      <p class="lead" data-reveal>Registros dos dias em que levamos a InterativaMente aos maiores palcos de inovação do país. Clique para ampliar.</p>
+    </div>
+    ${EVENT_GALLERIES.map((g) => `
+    <div class="events__group" data-lightbox>
+      <div class="events__head" data-reveal><span class="events__dot" style="background:${g.c}"></span><h3>${g.title}</h3><span>${g.meta}</span></div>
+      <div class="masonry"${g.cols ? ` style="columns:${g.cols} 260px"` : ""}>
+        ${g.photos.map(([src, cap], i) => `<figure data-reveal="${i % 3}"${(g.wide || []).includes(src) ? ' class="is-wide"' : ""}><button type="button" class="masonry__btn" aria-label="Ampliar: ${cap}"><img src="assets/img/${src}" alt="${cap}" loading="lazy"></button><figcaption>${cap}</figcaption></figure>`).join("")}
+      </div>
+    </div>`).join("")}
   </div>
 </section>`;
 }
