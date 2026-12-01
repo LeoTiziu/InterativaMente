@@ -1,5 +1,6 @@
 import { audiencePage } from "./audience.mjs";
-import { busArt, mathArt } from "../art.mjs";
+import { busArt } from "../art.mjs";
+import { lines } from "../layout.mjs";
 import { CONTACT, PRODUCTS, wa } from "../config.mjs";
 
 /* =========================================================
@@ -63,55 +64,86 @@ export const smartbus = audiencePage({
 });
 
 /* =========================================================
-   MATEMÁTICA ESTRELAR — app para pais e famílias
+   MATEMÁTICA ESTRELAR: jogo de tabuleiro de matemática (app)
    ========================================================= */
+export const phone = (src, alt, ring = "var(--amber)") =>
+  `<div class="phone" style="--ring:${ring}"><img src="assets/img/${src}" alt="${alt}" loading="lazy"></div>`;
+
+const SHOTS = [
+  ["mat-inicio-chegada.jpg", "Tabuleiro do Matemática Estrelar, do Início à Chegada", "Do início à chegada"],
+  ["mat-roleta.jpg", "Roleta de operações com soma, subtração, multiplicação e divisão", "Roleta de operações"],
+  ["mat-desafie-amigos.jpg", "Tela Desafie seus amigos: 2 a 4 jogadores", "Desafie seus amigos"],
+  ["mat-tabuleiro-dado.jpg", "Botão Gira Dado no tabuleiro", "Gira o dado!"],
+  ["mat-corra-contra-o-tempo.jpg", "Tela Corra contra o tempo: diversão em grupo", "Buraco Negro: corra contra o tempo"],
+  ["mat-se-desafie.jpg", "Tela Se desafie: treine suas habilidades matemáticas", "Desafio Quádruplo"],
+  ["mat-jogadores.jpg", "Seleção de jogadores no tabuleiro", "Escolha os jogadores"],
+];
+
+const shotsSection = `
+<section class="section section--navy" style="overflow:hidden">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="display h2" data-lines>${lines(["Por dentro", "do jogo"])}</h2>
+      <p class="lead" data-reveal>Um tabuleiro 3D cheio de surpresas: a cada jogada, um desafio diferente. Arraste para o lado para ver mais.</p>
+    </div>
+  </div>
+  <div class="shots" data-reveal>
+    ${SHOTS.map(([src, alt, cap], i) => `<figure>${phone(src, alt, ["var(--amber)", "var(--orange)", "var(--mint)"][i % 3])}<figcaption>${cap}</figcaption></figure>`).join("")}
+  </div>
+</section>`;
+
 export const matematica = audiencePage({
   file: "matematica-estrelar.html",
   key: "mat",
   crumb: "Matemática Estrelar",
-  metaTitle: "Matemática Estrelar: app para famílias",
-  description: "Matemática Estrelar: o app da InterativaMente para as crianças praticarem matemática brincando, com a família por perto. Disponível no Google Play.",
+  metaTitle: "Matemática Estrelar: jogo de tabuleiro de matemática",
+  description: "Matemática Estrelar: jogo de tabuleiro para celular em que vence quem resolve desafios matemáticos. Duelos, minigames e multijogador local de 2 a 4 jogadores. Disponível no Google Play.",
   c: "var(--navy)", fg: "var(--white)", accent: "var(--amber)", seed: 61,
-  art: mathArt({ bg: "#ffffff" }).replace(/fill="#0b0b9e"/, 'fill="#000086"'),
-  artStyle: "width:min(30vw,440px);right:calc(var(--gutter) + 40px)",
+  art: phone("mat-inicio-chegada.jpg", "Tabuleiro do jogo Matemática Estrelar", "var(--amber)"),
+  artClass: "phone-hero",
   title: ["Matemática", "<span class='hl-a'>Estrelar</span>"],
-  lead: "A matemática vira uma aventura entre as estrelas. Um app para a criança praticar brincando, com a família por perto.",
+  lead: "O jogo de tabuleiro em que vence quem resolve os desafios matemáticos. Inteligência, um pouco de sorte nos dados e muita diversão com amigos e família.",
   heroCta: { href: PRODUCTS.mat.play, label: "Baixar no Google Play" },
-  painTitle: ["Matemática", "não precisa", "dar medo"],
-  painLead: "Muita criança cria trauma com números cedo. E muita família quer ajudar, mas não sabe por onde começar.",
+  painTitle: ["Jogue, aprenda", "e divirta-se"],
+  painLead: "Gire o dado, avance pelas casas e enfrente o que aparecer no caminho. Cada partida é uma corrida rumo à chegada.",
   pains: [
-    ["“Eu não sou bom em matemática”", "A frase aparece cedo e acompanha a criança por anos. Ela nasce da frustração, não da falta de capacidade."],
-    ["Lição de casa vira briga", "Sem um jeito leve de praticar, o momento de estudar em casa vira tensão para todo mundo."],
-    ["Tela sem propósito", "O celular já está na mão da criança. Melhor que ele ensine alguma coisa."],
+    ["Gira o dado!", "A sorte decide quantas casas você anda. A sua inteligência decide se você chega primeiro."],
+    ["Cada casa, uma surpresa", "Operações rápidas, duelos, armadilhas e bônus: o tabuleiro nunca joga igual duas vezes."],
+    ["Até a última casa", "O ranking final disputa posição a posição, até o último jogador cruzar a linha de chegada."],
   ],
-  benefitsTitle: ["Praticar vira", "brincadeira"],
-  benefitsLead: "Do mesmo time que criou a Trilha do Saber, agora no bolso da família.",
+  benefitsTitle: ["Destaques", "do jogo"],
+  benefitsLead: "Tudo o que faz do Matemática Estrelar um jogo tão divertido quanto um tabuleiro de verdade, e tão útil quanto uma aula.",
   benefits: [
-    ["Desafios em forma de jogo", "Contas e problemas viram missões. A cada acerto, a criança avança e ganha estrelas."],
-    ["No ritmo de cada criança", "Prática curta, frequente e sem pressão: errar faz parte da aventura."],
-    ["Para jogar junto", "Um momento de diversão em família que também é aprendizado."],
-    ["Feito por educadores", "Criado pela InterativaMente, com pedagogia e tecnologia lado a lado."],
+    ["Tabuleiros dinâmicos", "Cada casa reserva uma surpresa diferente, de operações matemáticas rápidas a desafios eletrizantes."],
+    ["Duelos e desafios (PvP)", "Caiu na casa de desafio? Escolha um oponente e dispute em tempo real quem sabe mais."],
+    ["Minigames especiais", "Enfrente o Buraco Negro ou encare o Desafio Quádruplo para testar sua agilidade mental."],
+    ["Punições e bônus", "Cuidado com as armadilhas: você pode voltar algumas casas ou ficar uma rodada sem jogar."],
+    ["Multijogador local", "De 2 a 4 jogadores no mesmo dispositivo, cada um com seu personagem favorito."],
+    ["Roleta de operações", "Soma, subtração, multiplicação e divisão: a roleta escolhe o desafio, e você resolve."],
   ],
+  extra: shotsSection,
   split: {
-    img: "alunas-tablet.jpg", alt: "Crianças aprendendo com tecnologia",
+    img: "alunas-tablet.jpg", alt: "Crianças aprendendo juntas com tecnologia",
     eyebrow: "Da escola para casa",
     title: ["A mesma magia", "da sala de aula,", "agora em casa."],
-    text: "Na escola, a Trilha do Saber leva Realidade Aumentada e os ODS para a turma. Em casa, o Matemática Estrelar mantém a curiosidade acesa.",
+    text: "Na escola, a Trilha do Saber leva Realidade Aumentada e os ODS para a turma. Em casa, o Matemática Estrelar transforma a prática das quatro operações em uma disputa divertida entre amigos e família.",
   },
-  stepsTitle: ["Em três", "passos"],
-  stepsLead: "Leva menos de um minuto para começar.",
+  stepsTitle: ["Como se", "joga"],
+  stepsLead: "Simples de aprender, difícil de parar.",
   stepColor: "var(--amber)", stepFg: "var(--navy)",
   steps: [
-    ["Baixe", "Instale o Matemática Estrelar pelo Google Play."],
-    ["Jogue", "A criança escolhe o desafio e começa a aventura."],
-    ["Comemore", "Acompanhe as estrelas conquistadas e celebre cada avanço."],
+    ["Escolha os jogadores", "De 2 a 4 pessoas, cada uma com seu personagem."],
+    ["Gire o dado", "Avance pelas casas do tabuleiro."],
+    ["Resolva o desafio", "Operações, duelos, Buraco Negro, Desafio Quádruplo e mais."],
+    ["Cruze a chegada", "Quem resolve melhor chega primeiro. O ranking mostra todas as posições."],
   ],
   faq: [
-    ["Onde baixo o app?", `No Google Play, buscando por “Matemática Estrelar” ou pelo <a class="link-u" href="${PRODUCTS.mat.play}" target="_blank" rel="noopener" style="font-weight:700">link direto</a>.`],
-    ["Para qual idade é indicado?", "Para crianças em fase de alfabetização matemática, no Ensino Fundamental I."],
-    ["Tem versão para iPhone?", "No momento, o app está disponível para Android. Fale com a gente para saber das novidades."],
+    ["Onde baixo o jogo?", `No Google Play, buscando por “Matemática Estrelar” ou pelo <a class="link-u" href="${PRODUCTS.mat.play}" target="_blank" rel="noopener" style="font-weight:700">link direto</a>.`],
+    ["Quantas pessoas podem jogar?", "De 2 a 4 jogadores, no mesmo dispositivo (multijogador local)."],
+    ["Que matemática o jogo trabalha?", "As quatro operações (soma, subtração, multiplicação e divisão) em desafios rápidos, duelos e minigames."],
+    ["Cada jogador precisa de um celular?", "Não. O multijogador é local: todos jogam no mesmo dispositivo, passando a vez."],
     ["A escola do meu filho pode usar também?", "Sim! Conheça a Trilha do Saber, a nossa solução para escolas públicas e privadas."],
   ],
-  cta: { primary: { href: PRODUCTS.mat.play, label: "Baixar no Google Play" }, title: ["Leve a", "matemática", "às estrelas."], text: "Baixe o app ou fale com a gente para saber mais." },
+  cta: { primary: { href: PRODUCTS.mat.play, label: "Baixar no Google Play" }, title: ["Quem é o", "mestre do", "tabuleiro?"], text: "Baixe agora, desafie seu cérebro e descubra quem chega primeiro." },
   next: { href: "smartbus.html", label: "SmartBus", c: "var(--mint)", fg: "var(--navy)" },
 });

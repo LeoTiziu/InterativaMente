@@ -122,8 +122,8 @@ const body = `
       </a>
       <a class="prod-card" href="matematica-estrelar.html" style="--pc:var(--navy)" data-reveal="2" data-cursor="Ver">
         <div class="prod-card__top"><span class="prod-card__when">03 · Em casa</span><span class="prod-card__for">Pais e famílias</span></div>
-        <div class="prod-card__art" style="max-width:300px;margin-inline:auto;width:100%">${mathArt({ bg: "#ffffff" }).replace(/fill="#0b0b9e"/, 'fill="#000086"')}</div>
-        <div><h3>Matemática Estrelar</h3><p>O app para a criança praticar matemática brincando, com a família por perto. Disponível no Google Play.</p></div>
+        <div class="prod-card__art" style="max-width:210px;margin-inline:auto;width:100%;rotate:4deg"><div class="phone" style="--ring:var(--amber)"><img src="assets/img/mat-inicio-chegada.jpg" alt="Tabuleiro do Matemática Estrelar" loading="lazy"></div></div>
+        <div><h3>Matemática Estrelar</h3><p>Jogo de tabuleiro para celular em que vence quem resolve os desafios matemáticos. Duelos, minigames e de 2 a 4 jogadores.</p></div>
         <span class="prod-card__go">Conhecer o app ${ARROW}</span>
       </a>
     </div>

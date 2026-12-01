@@ -557,3 +557,16 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .prod-card__go svg { width: 18px; height: 18px; transition: transform .5s var(--ease); }
 .prod-card:hover .prod-card__go svg { transform: translateX(6px); }
 @media (max-width: 1000px) { .prods { grid-template-columns: 1fr; } .prod-card { min-height: 0; } }
+
+/* moldura de celular (prints do app, sem corte) */
+.phone { position: relative; border-radius: 38px; padding: 10px; background: #0d0d2b; box-shadow: 16px 16px 0 var(--ring, var(--amber)), 0 30px 60px rgba(0,0,40,.35); width: 100%; }
+.phone img { display: block; width: 100%; height: auto; border-radius: 28px; }
+.phone::before { content: ""; position: absolute; top: 18px; left: 50%; width: 22%; height: 6px; border-radius: 6px; background: rgba(255,255,255,.18); transform: translateX(-50%); z-index: 1; }
+.p-hero__img--art.phone-hero { width: min(19vw, 280px); right: calc(var(--gutter) + 70px); top: 140px; rotate: 5deg; }
+@media (max-width: 900px) { .p-hero__img--art.phone-hero { width: min(62vw, 280px); right: auto; top: auto; rotate: 3deg; margin-left: 8px; } }
+
+.shots { display: flex; gap: clamp(20px, 2.4vw, 36px); overflow-x: auto; padding: 10px var(--gutter) 40px; scroll-snap-type: x mandatory; scrollbar-width: thin; }
+.shots figure { flex: none; width: clamp(220px, 19vw, 290px); margin: 0; scroll-snap-align: center; }
+.shots figure:nth-child(odd) { rotate: -2deg; }
+.shots figure:nth-child(even) { rotate: 2deg; margin-top: 40px; }
+.shots figcaption { margin-top: 26px; font-weight: 700; font-size: 15px; text-align: center; }

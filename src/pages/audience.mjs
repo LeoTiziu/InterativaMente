@@ -22,7 +22,7 @@ export function audiencePage(o) {
 <section class="p-hero" style="--c:${o.c};--c-fg:${o.fg}">
   <div class="crumbs" data-hero-fade><a href="index.html" class="link-u">Início</a> <span>/</span> <span>${o.crumb}</span></div>
   ${pixels({ cols: 8, rows: 4, px: 18, style: "right:var(--gutter);bottom:30%;opacity:.95", seed: o.seed || 5, density: 0.35 })}
-  ${o.art ? `<figure class="p-hero__img p-hero__img--art" style="${o.artStyle || ""}" data-hero-fade>${o.art}</figure>` : `<figure class="p-hero__img" style="--ring:${o.ring || "var(--white)"}" data-hero-fade><img src="assets/img/${o.img}" alt="${o.imgAlt}"></figure>`}
+  ${o.art ? `<figure class="p-hero__img p-hero__img--art ${o.artClass || ""}" style="${o.artStyle || ""}" data-hero-fade>${o.art}</figure>` : `<figure class="p-hero__img" style="--ring:${o.ring || "var(--white)"}" data-hero-fade><img src="assets/img/${o.img}" alt="${o.imgAlt}"></figure>`}
   <h1 class="display p-hero__title" data-hero>${lines(o.title)}</h1>
   <div class="p-hero__bottom">
     <p class="lead" data-hero-fade>${o.lead}</p>
@@ -302,8 +302,8 @@ export const familias = audiencePage({
     c: "var(--navy)", fg: "var(--white)",
     eyebrow: "App para a família",
     title: ["Matemática", "<span class='hl-a'>Estrelar</span>"],
-    text: "Contas e desafios viram uma aventura entre as estrelas. Prática curta, no ritmo da criança, para jogar junto em casa.",
-    href: PRODUCTS.mat.play, label: "Baixar no Google Play", art: mathArt({ bg: "#ffffff" }).replace(/fill="#0b0b9e"/, 'fill="#000086"'), external: true,
+    text: "Um jogo de tabuleiro em que vence quem resolve os desafios matemáticos. Duelos, minigames e de 2 a 4 jogadores no mesmo celular: diversão para a família toda.",
+    href: PRODUCTS.mat.play, label: "Baixar no Google Play", art: "<div style=\"max-width:300px;margin-inline:auto;rotate:4deg\"><div class=\"phone\" style=\"--ring:var(--amber)\"><img src=\"assets/img/mat-inicio-chegada.jpg\" alt=\"Tabuleiro do Matemática Estrelar\" loading=\"lazy\"></div></div>", external: true,
   }),
   split: {
     img: "alunas-tablet.jpg", alt: "Duas alunas usando o tablet juntas",
@@ -321,7 +321,7 @@ export const familias = audiencePage({
   faq: [
     ["Para qual idade é indicada?", "Para crianças do 1º ao 5º ano do Ensino Fundamental."],
     ["Meu filho vai ficar mais tempo na tela?", "A atividade acontece no tabuleiro, em grupo. O tablet entra como ferramenta para revelar o conteúdo em Realidade Aumentada, com a mediação do professor."],
-    ["Tem algo para usar em casa?", "Sim! O Matemática Estrelar é o nosso app para as crianças praticarem matemática brincando, disponível no Google Play."],
+    ["Tem algo para usar em casa?", "Sim! O Matemática Estrelar é o nosso jogo de tabuleiro de matemática para celular, de 2 a 4 jogadores, disponível no Google Play."],
     ["E se meu filho tiver alguma necessidade específica?", "A solução conta com cores acessíveis para daltônicos, integração para deficientes auditivos e atividades adaptadas ao espectro autista."],
   ],
   cta: { title: ["Indique a", "escola do", "seu filho."], text: "Mande uma mensagem com o nome da escola. A gente conversa com a equipe." },
