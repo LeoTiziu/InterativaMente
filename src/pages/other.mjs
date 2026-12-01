@@ -188,6 +188,7 @@ ${eventsGallery()}
     <figure data-reveal style="background:var(--paper)"><img src="assets/img/certificado-inovativa.jpg" alt="Certificado de startup graduada pelo programa InovAtiva de Impacto, ciclo 2024.1" loading="lazy"></figure>
     <div>
       <span class="eyebrow" data-reveal>Reconhecimento</span>
+      <img src="assets/img/selo-inovativa-graduada.png" alt="Selo InovAtiva de Impacto — Graduada, ciclo 2024.1" loading="lazy" style="width:140px;height:auto;margin:22px 0 4px" data-reveal>
       <h2 class="display h3" style="margin:18px 0 0" data-lines>${lines(["Startup graduada", "InovAtiva", "de Impacto."])}</h2>
       <p class="lead" style="margin-top:22px" data-reveal>Fomos certificados como startup graduada pelo programa InovAtiva de Impacto no ciclo 2024.1 — um dos principais programas de aceleração do país.</p>
     </div>

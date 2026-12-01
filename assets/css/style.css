@@ -756,3 +756,25 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .lb__next { right: 12px; top: 50%; transform: translateY(-50%); }
 @media (max-width: 640px) { .lb { padding: 64px 12px 20px; } .lb__prev, .lb__next { top: auto; bottom: 14px; transform: none; } }
 .masonry figure.is-wide { column-span: all; margin-bottom: 16px; }
+
+/* Selos */
+.news__seal { gap: 20px; align-content: start; }
+.seal-item { display: grid; grid-template-columns: 110px 1fr; gap: 18px; align-items: center; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.2); }
+.seal-item img { width: 110px !important; animation: none !important; margin: 0 !important; }
+.seal-item--sq { background: #fff; border-radius: 12px; padding: 6px; }
+.seal-item h3 { font-size: clamp(24px, 2vw, 32px) !important; margin: 0 0 6px !important; }
+.seal-item p { font-size: 14px; }
+@media (max-width: 1000px) { .news__seal { grid-template-columns: 1fr 1fr !important; } .news__seal .eyebrow { grid-column: 1 / -1; } }
+@media (max-width: 640px) { .news__seal { grid-template-columns: 1fr !important; } }
+
+.hero__seals { position: absolute; z-index: 6; right: var(--gutter); top: 112px; display: grid; gap: 12px; justify-items: center; }
+.hero__seals .hero__seal { position: static; width: clamp(80px, 7.4vw, 112px); }
+.hero__seal--sq { border-radius: 14px; background: #fff; padding: 4px; }
+.hero__seal--sq img { border-radius: 10px; }
+@media (max-width: 900px) { .hero__seals { top: auto; bottom: 46%; right: 16px; grid-auto-flow: row; } .hero__seals .hero__seal { width: 64px; } }
+
+.footer__seals { display: flex; align-items: center; gap: 16px; margin-top: 48px; flex-wrap: wrap; }
+.footer__seals span { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--amber); font-weight: 700; margin-right: 6px; }
+.footer__seals img { width: 72px; height: 72px; object-fit: contain; border-radius: 12px; transition: transform .5s var(--ease); }
+.footer__seals a:last-child img { background: #fff; padding: 4px; }
+.footer__seals a:hover img { transform: scale(1.08) rotate(-4deg); }

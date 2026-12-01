@@ -211,6 +211,11 @@ export function footer() {
       </ul>
     </div>
   </div>
+  <div class="footer__seals">
+    <span>Reconhecimentos</span>
+    <a href="sobre.html#na-midia"><img src="assets/img/selo-summit-impact.png" alt="Selo Web Summit Impact — Rio 2026" loading="lazy" width="72" height="72"></a>
+    <a href="sobre.html#na-midia"><img src="assets/img/selo-inovativa-graduada.png" alt="Selo InovAtiva de Impacto — Graduada, ciclo 2024.1" loading="lazy" width="72" height="72"></a>
+  </div>
   <div class="footer__big" aria-hidden="true">interativa<b>Mente</b></div>
   <div class="footer__bottom">
     <span>© <span data-year>2025</span> ${LEGAL}®</span>
@@ -345,8 +350,15 @@ export function newsSection({ title = ["De Itajubá", "para o mundo."], bg = "va
     </div>
     <div class="news">
       <div class="news__seal" data-reveal>
-        <img src="assets/img/selo-summit-impact.png" alt="Selo Web Summit Impact — Rio, 8 a 11 de junho de 2026" loading="lazy">
-        <div><span class="eyebrow">Selo Summit Impact</span><h3>Web Summit Rio 2026</h3><p>Reconhecimento dado a startups que usam a tecnologia para gerar impacto positivo nas comunidades, nos setores e no planeta.</p></div>
+        <span class="eyebrow">Selos</span>
+        <div class="seal-item">
+          <img src="assets/img/selo-summit-impact.png" alt="Selo Web Summit Impact — Rio, 8 a 11 de junho de 2026" loading="lazy">
+          <div><h3>Summit Impact</h3><p>Web Summit Rio 2026. Reconhecimento dado a startups que usam a tecnologia para gerar impacto positivo nas comunidades, nos setores e no planeta.</p></div>
+        </div>
+        <div class="seal-item">
+          <img class="seal-item--sq" src="assets/img/selo-inovativa-graduada.png" alt="Selo InovAtiva de Impacto — Graduada, ciclo 2024.1" loading="lazy">
+          <div><h3>InovAtiva de Impacto</h3><p>Startup graduada no ciclo 2024.1 do programa nacional de aceleração de negócios de impacto.</p></div>
+        </div>
       </div>
       ${NEWS.map((n, i) => `
       <a class="news__card" href="${n.url}" target="_blank" rel="noopener" data-reveal="${i + 1}" data-cursor="Ler">

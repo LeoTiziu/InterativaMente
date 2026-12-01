@@ -84,7 +84,10 @@ const body = `
     ${heroFoot(true)}
   </div>
   <div class="lens" aria-hidden="true"><span class="lens__tag">RA</span></div>
-  <a class="hero__seal" href="#na-midia" title="Selo Summit Impact — Web Summit Rio 2026" data-cursor="Ver"><img src="assets/img/selo-summit-impact.png" alt="Selo Web Summit Impact — Rio 2026" width="120" height="120"></a>
+  <div class="hero__seals">
+    <a class="hero__seal" href="#na-midia" title="Selo Summit Impact — Web Summit Rio 2026" data-cursor="Ver"><img src="assets/img/selo-summit-impact.png" alt="Selo Web Summit Impact — Rio 2026" width="120" height="120"></a>
+    <a class="hero__seal hero__seal--sq" href="#na-midia" title="InovAtiva de Impacto — Graduada, ciclo 2024.1" data-cursor="Ver"><img src="assets/img/selo-inovativa-graduada.png" alt="Selo InovAtiva de Impacto — Graduada, ciclo 2024.1" width="120" height="120"></a>
+  </div>
 </section>
 
 <!-- Manifesto -->
