@@ -513,3 +513,24 @@ export function classroomGallery({ bg = "var(--navy)", title = ["Na sala", "de a
   </div>
 </section>`;
 }
+
+/* ---------- Vídeo horizontal (YouTube, carregado só no clique) ---------- */
+export function videoFeature({ id, poster, title, eyebrow, text, label = "Assistir ao vídeo (30 s)", bg = "var(--white)" }) {
+  return `
+<section class="section section--tight" id="video" style="background:${bg}">
+  <div class="wrap video-feature">
+    <div>
+      <span class="eyebrow" data-reveal>${eyebrow}</span>
+      <h2 class="display h3" style="margin:18px 0 0" data-lines>${lines(title)}</h2>
+      <p class="lead" style="margin-top:22px" data-reveal>${text}</p>
+    </div>
+    <div class="yt yt--wide" data-reveal="1">
+      <a class="yt__btn" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener" data-yt="${id}" data-yt-title="${title.join(" ")}" aria-label="${label}" data-cursor="Play">
+        <img src="assets/img/${poster}" alt="${title.join(" ")}" loading="lazy">
+        <span class="yt__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg></span>
+        <span class="yt__label">${label}</span>
+      </a>
+    </div>
+  </div>
+</section>`;
+}

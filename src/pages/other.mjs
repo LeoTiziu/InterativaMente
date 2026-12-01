@@ -1,4 +1,4 @@
-import { page, lines, words, ARROW, WA_ICON, pixels, cubeSVG, videoTestimonial, newsSection, eventsGallery, resultsSection, modelsSection, classroomGallery } from "../layout.mjs";
+import { page, lines, words, ARROW, WA_ICON, pixels, cubeSVG, videoTestimonial, newsSection, eventsGallery, resultsSection, modelsSection, classroomGallery, videoFeature } from "../layout.mjs";
 import { CONTACT, wa } from "../config.mjs";
 
 /* =========================================================
@@ -9,18 +9,24 @@ export const solucao = page({
   title: "A Trilha do Saber",
   description: "Conheça a Trilha do Saber: tabuleiro, cartas e tablet com aplicativo de Realidade Aumentada. Atividades gamificadas ligadas aos ODS, offline e acessíveis, para o Fundamental I.",
   current: "solucao",
-  light: true,
   body: `
-<section class="p-hero" style="--c:var(--navy);--c-fg:var(--white)">
-  <div class="crumbs" data-hero-fade><a href="index.html" class="link-u">Início</a> <span>/</span> <span>A solução</span></div>
+<section class="p-hero" style="--c:var(--paper);--c-fg:var(--navy)">
+  <div class="crumbs" data-hero-fade><a href="index.html" class="link-u">Início</a> <span>/</span> <span>Trilha do Saber</span></div>
   ${pixels({ cols: 8, rows: 4, px: 18, style: "right:var(--gutter);bottom:30%", seed: 7, density: 0.35 })}
   <figure class="p-hero__img" style="--ring:var(--orange)" data-hero-fade><img src="assets/img/tablet-ar-borboleta.jpg" alt="Tablet exibindo uma borboleta em Realidade Aumentada"></figure>
-  <h1 class="display p-hero__title" data-hero>${lines(["A Trilha", "do <span class='hl-a'>Saber</span>"])}</h1>
+  <h1 class="p-hero__logo" data-hero-fade><img src="assets/img/logo-trilha-do-saber.webp" alt="Trilha do Saber" width="900" height="222"><span>Educação interativa em Realidade Aumentada</span></h1>
   <div class="p-hero__bottom">
     <p class="lead" data-hero-fade>Um dos 3 melhores projetos educacionais do país no Campus Mobile 2026 (Claro). Para escolas públicas e privadas: um jogo de tabuleiro que ganha uma nova camada com Realidade Aumentada. Cada partida é uma aula, e cada aula se conecta a um Objetivo de Desenvolvimento Sustentável.</p>
     <a class="btn btn--orange" href="${wa()}" target="_blank" rel="noopener" data-hero-fade data-magnetic>Pedir orçamento no WhatsApp ${ARROW}</a>
   </div>
 </section>
+
+${videoFeature({
+  id: "urUNmNt0cu0", poster: "video-trilha-capa.jpg",
+  eyebrow: "Vídeo · 30 segundos",
+  title: ["Conheça a Trilha", "em 30 segundos."],
+  text: "Uma apresentação rápida do kit: tabuleiro, cartas e tablet transformando a sala de aula em uma experiência mais mágica e divertida.",
+})}
 
 <section class="section">
   <div class="wrap">

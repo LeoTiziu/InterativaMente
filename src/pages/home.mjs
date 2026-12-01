@@ -139,7 +139,11 @@ const body = `
 <section class="section" style="padding-top:0">
   <div class="wrap">
     <div class="section-head">
-      <h2 class="display h2" data-lines>${lines(["Trilha do Saber:", "o ensino do jeito", "que deveria ser."])}</h2>
+      <div>
+        <img class="trilha-logo" src="assets/img/logo-trilha-do-saber.webp" alt="Trilha do Saber" width="900" height="222" loading="lazy" data-reveal>
+        <h2 class="display h2" data-lines>${lines(["O ensino do jeito", "que deveria ser."])}</h2>
+        <a class="link-u" href="solucao.html#video" style="display:inline-block;margin-top:22px;font-weight:800;color:var(--orange)" data-reveal>▶ Assista em 30 segundos</a>
+      </div>
       <p class="lead" data-reveal>Nossa solução para escolas públicas e privadas. Três palavras guiam tudo, do tabuleiro ao relatório que chega à coordenação.</p>
     </div>
     <div class="stack">

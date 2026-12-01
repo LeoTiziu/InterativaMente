@@ -16,7 +16,7 @@ const PRODS = [
     art: `<div class="art-float" style="max-width:520px;margin-inline:auto">${busArt()}</div>`,
   },
   {
-    n: "02", when: "Na sala de aula", name: "Trilha do Saber", href: "solucao.html", c: "var(--orange)", fg: "var(--white)",
+    n: "02", when: "Na sala de aula", name: "Trilha do Saber", logo: "logo-trilha-do-saber.webp", href: "solucao.html", c: "var(--orange)", fg: "var(--white)",
     for: "Escolas públicas e privadas · Fundamental I",
     lead: "Tabuleiro, cartas e tablet com Realidade Aumentada, ligados aos ODS da ONU.",
     items: ["Atividades gamificadas em grupo", "Funciona 100% offline", "Uma atividade por bimestre, com relatório", "Acessível: daltonismo, deficiência auditiva e TEA"],
@@ -64,7 +64,7 @@ ${PRODS.map((p, i) => `
   <div class="wrap split">
     <div>
       <span class="eyebrow" data-reveal>${p.n} · ${p.when}</span>
-      <h2 class="display h2" style="margin-top:18px" data-lines>${lines([p.name])}</h2>
+      ${p.logo ? `<h2 style="margin:18px 0 0"><img class="trilha-logo" src="assets/img/${p.logo}" alt="${p.name}" width="900" height="222" loading="lazy" data-reveal></h2>` : `<h2 class="display h2" style="margin-top:18px" data-lines>${lines([p.name])}</h2>`}
       <p class="sol-for" data-reveal style="--pc:${p.c}">${p.for}</p>
       <p class="lead" style="margin-top:22px" data-reveal>${p.lead}</p>
       <ul class="checks" style="--c:${p.c === "var(--navy)" ? "var(--amber)" : p.c}" data-reveal>${p.items.map((x) => `<li>${x}</li>`).join("")}</ul>
