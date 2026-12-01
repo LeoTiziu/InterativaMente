@@ -578,3 +578,6 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .ar-full.at-top .header .logo b { color: var(--amber); }
 .ar-full.at-top .header .menu-btn { background: var(--white); color: var(--navy); }
 .header { transition: transform .6s var(--ease), background .5s, color .5s, box-shadow .4s; }
+
+.team-quote { margin: clamp(48px, 6vw, 90px) auto 0; max-width: 30ch; text-align: center; font-family: var(--f-display); font-weight: 700; letter-spacing: -.03em; font-size: clamp(26px, 3vw, 48px); line-height: 1.1; }
+.team-quote footer { font-family: var(--f-body); font-weight: 700; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: var(--orange); margin-top: 22px; }

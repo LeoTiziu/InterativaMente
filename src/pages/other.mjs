@@ -123,9 +123,6 @@ export const solucao = page({
    ========================================================= */
 const TEAM = [
   ["leonardo", "Leonardo Pereira", "CEO · Engenheiro de Produção (UNIFEI)", "https://www.linkedin.com/in/leonardoeliaspereira/"],
-  ["valter", "Valter Junior", "CTO · Engenheiro Eletrônico (UNIFEI)", "https://www.linkedin.com/in/valter-nilo-junior/"],
-  ["camila", "Camila Borges", "Pedagoga", "", "Queremos proporcionar uma educação mais tecnológica e divertida, onde os alunos possam levar seus conhecimentos para fora da sala."],
-  ["byanca", "Byanca Guedes", "Qualidade"],
   ["daniel", "Daniel Pessoa", "Desenvolvedor Full Stack"],
   ["thais", "Thais Oliveira", "Modeladora 3D"],
 ];
@@ -142,7 +139,7 @@ export const sobre = page({
   <figure class="p-hero__img" style="--ring:var(--orange)" data-hero-fade><img src="assets/img/hardtech-innovation.jpg" alt="Equipe InterativaMente no evento Hardtech Innovation" style="object-position:50% 40%"></figure>
   <h1 class="display p-hero__title" style="font-size:clamp(54px,9.2vw,180px)" data-hero>${lines(["Educação", "<span class='hl-o'>+</span> tecnologia", "<span class='hl-o'>+</span> impacto"])}</h1>
   <div class="p-hero__bottom">
-    <p class="lead" data-hero-fade>Somos uma startup de impacto nascida na UNIFEI, em Itajubá/MG. Engenharia, pedagogia e design criando tecnologia para o caminho, a sala de aula e a casa de cada criança.</p>
+    <p class="lead" data-hero-fade>Somos uma startup de impacto nascida na UNIFEI, em Itajubá/MG. Engenharia, desenvolvimento e design criando tecnologia para o caminho, a sala de aula e a casa de cada criança.</p>
   </div>
 </section>
 
@@ -190,7 +187,7 @@ export const sobre = page({
   <div class="wrap">
     <div class="section-head">
       <h2 class="display h2" data-lines>${lines(["Quem faz", "acontecer"])}</h2>
-      <p class="lead" data-reveal>Uma equipe multidisciplinar: engenharia, desenvolvimento, modelagem 3D, qualidade e pedagogia.</p>
+      <p class="lead" data-reveal>Uma equipe multidisciplinar: engenharia, desenvolvimento e modelagem 3D a serviço da educação.</p>
     </div>
     <div class="team">
       ${TEAM.map(([k, n, r, li, q], i) => `
@@ -199,6 +196,7 @@ export const sobre = page({
         <div class="member__info"><strong>${n}</strong><span>${r}</span>${q ? `<q>${q}</q>` : ""}${li ? `<a href="${li}" target="_blank" rel="noopener" class="link-u">LinkedIn ↗</a>` : ""}</div>
       </article>`).join("")}
     </div>
+    <blockquote class="team-quote" data-reveal>“Queremos proporcionar uma educação mais tecnológica e divertida, onde os alunos possam levar seus conhecimentos para fora da sala.”<footer>Equipe InterativaMente</footer></blockquote>
   </div>
 </section>
 

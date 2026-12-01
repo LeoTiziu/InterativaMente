@@ -248,10 +248,10 @@ export const professores = audiencePage({
   ],
   split: {
     img: "alunas-tablet.jpg", alt: "Alunas usando o tablet na mesa",
-    eyebrow: "De pedagoga para professores",
+    eyebrow: "O nosso propósito",
     title: ["Educação", "mais tecnológica", "e divertida."],
     quote: "Queremos proporcionar uma educação mais tecnológica e divertida, onde os alunos possam levar seus conhecimentos para fora da sala.",
-    quoteBy: "Camila Borges, pedagoga da InterativaMente",
+    quoteBy: "Equipe InterativaMente",
   },
   stepsTitle: ["Uma aula", "com a Trilha"],
   stepsLead: "Do tabuleiro à roda de conversa, em quatro momentos.",
