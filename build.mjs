@@ -4,10 +4,13 @@ import { SITE_URL, CUSTOM_DOMAIN } from "./src/config.mjs";
 import home from "./src/pages/home.mjs";
 import { prefeituras, escolas, professores, familias } from "./src/pages/audience.mjs";
 import { solucao, sobre, contato, notFound } from "./src/pages/other.mjs";
+import { smartbus, matematica } from "./src/pages/products.mjs";
 
 const pages = {
   "index.html": home,
   "solucao.html": solucao,
+  "matematica-estrelar.html": matematica,
+  "smartbus.html": smartbus,
   "prefeituras.html": prefeituras,
   "escolas.html": escolas,
   "professores.html": professores,

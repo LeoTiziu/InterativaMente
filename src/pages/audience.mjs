@@ -1,5 +1,19 @@
 import { page, lines, ARROW, pixels } from "../layout.mjs";
-import { CONTACT, wa } from "../config.mjs";
+import { CONTACT, PRODUCTS, wa } from "../config.mjs";
+import { busArt, mathArt } from "../art.mjs";
+
+const productBand = ({ c, fg, eyebrow, title, text, href, label, art, external }) => `
+<section class="section" style="background:${c};color:${fg}">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow" data-reveal>${eyebrow}</span>
+      <h2 class="display h3" style="margin:18px 0 0" data-lines>${lines(title)}</h2>
+      <p class="lead" style="margin-top:22px" data-reveal>${text}</p>
+      <p style="margin-top:32px" data-reveal><a class="btn ${fg === "var(--white)" ? "btn--light" : ""}" href="${href}" ${external ? 'target="_blank" rel="noopener"' : ""} data-magnetic>${label} ${ARROW}</a></p>
+    </div>
+    <div class="art-float" data-reveal="1" style="max-width:560px;justify-self:center;width:100%">${art}</div>
+  </div>
+</section>`;
 
 /** Template das páginas de solução por público */
 export function audiencePage(o) {
@@ -8,7 +22,7 @@ export function audiencePage(o) {
 <section class="p-hero" style="--c:${o.c};--c-fg:${o.fg}">
   <div class="crumbs" data-hero-fade><a href="index.html" class="link-u">Início</a> <span>/</span> <span>${o.crumb}</span></div>
   ${pixels({ cols: 8, rows: 4, px: 18, style: "right:var(--gutter);bottom:30%;opacity:.95", seed: o.seed || 5, density: 0.35 })}
-  <figure class="p-hero__img" style="--ring:${o.ring || "var(--white)"}" data-hero-fade><img src="assets/img/${o.img}" alt="${o.imgAlt}" data-speed="-0.12"></figure>
+  ${o.art ? `<figure class="p-hero__img p-hero__img--art" style="${o.artStyle || ""}" data-hero-fade>${o.art}</figure>` : `<figure class="p-hero__img" style="--ring:${o.ring || "var(--white)"}" data-hero-fade><img src="assets/img/${o.img}" alt="${o.imgAlt}"></figure>`}
   <h1 class="display p-hero__title" data-hero>${lines(o.title)}</h1>
   <div class="p-hero__bottom">
     <p class="lead" data-hero-fade>${o.lead}</p>
@@ -43,7 +57,8 @@ export function audiencePage(o) {
 ${o.split ? `
 <section class="section" style="--c:${o.accent || o.c}">
   <div class="wrap split">
-    <figure data-reveal><img src="assets/img/${o.split.img}" alt="${o.split.alt}" loading="lazy"></figure>
+    ${o.split.art ? `<figure data-reveal style="margin:0">${o.split.art}</figure>` : `<figure data-reveal><img src="assets/img/${o.split.img}" alt="${o.split.alt}" loading="lazy"></figure>`}
+    ${o.split.extra || ""}
     <div>
       <span class="eyebrow" data-reveal>${o.split.eyebrow}</span>
       <h2 class="display h3" style="margin:18px 0 0" data-lines>${lines(o.split.title)}</h2>
@@ -53,6 +68,8 @@ ${o.split ? `
     </div>
   </div>
 </section>` : ""}
+
+${o.extra || ""}
 
 <section class="section section--navy" style="--c:${o.stepColor || "var(--orange)"};--c-fg:${o.stepFg || "var(--white)"}">
   <div class="wrap">
@@ -96,11 +113,11 @@ export const prefeituras = audiencePage({
   key: "prefeituras",
   crumb: "Para prefeituras",
   metaTitle: "Para prefeituras",
-  description: "Tecnologia educacional para redes municipais: Realidade Aumentada que funciona offline, inclusiva, alinhada aos ODS da Agenda 2030 e com dados de aprendizagem por bimestre.",
+  description: "Soluções para redes municipais: Trilha do Saber (Realidade Aumentada offline, inclusiva e alinhada aos ODS) nas escolas e SmartBus para a segurança do transporte escolar.",
   c: "var(--amber)", fg: "var(--navy)", ring: "var(--navy)", seed: 11,
   img: "escola-turma.jpg", imgAlt: "Turma de escola pública com a equipe InterativaMente",
   title: ["Para", "prefeituras"],
-  lead: "Tecnologia educacional que chega igual a todas as escolas da rede — da escola do centro à da zona rural, com ou sem internet.",
+  lead: "Da sala de aula ao transporte escolar: tecnologia que chega igual a toda a rede, da escola do centro à da zona rural, com ou sem internet.",
   painTitle: ["O desafio", "da rede"],
   painLead: "Inovar em uma escola é fácil. Difícil é chegar a todas, medir resultado e manter o padrão.",
   pains: [
@@ -116,8 +133,15 @@ export const prefeituras = audiencePage({
     ["Inclusão desde o projeto", "Paletas acessíveis para daltônicos, integração para estudantes com deficiência auditiva e atividades adaptadas ao espectro autista."],
     ["Agenda 2030 na prática", "Cada atividade se conecta a um ODS da ONU, com métricas do Brasil — um jeito concreto de levar a sustentabilidade ao currículo."],
     ["Fácil de implantar", "Tabuleiro, cartas e tablet com aplicativo. Sem obra, sem servidor e sem laboratório dedicado."],
-    ["Startup de impacto validada", "Graduada no programa InovAtiva de Impacto e nascida no ecossistema de inovação da UNIFEI."],
+    ["Transporte escolar seguro", "Com o SmartBus, a Secretaria acompanha motoristas, embarques, desembarques e consumo de combustível de toda a frota."],
   ],
+  extra: productBand({
+    c: "var(--mint)", fg: "var(--navy)",
+    eyebrow: "SmartBus · transporte escolar",
+    title: ["A segurança", "começa no", "caminho."],
+    text: "Visão computacional que reconhece o motorista e detecta celular ao volante, registro georreferenciado de embarque e desembarque via LoRaWAN e controle de combustível. Tudo isso para a frota da sua rede.",
+    href: "smartbus.html", label: "Conhecer o SmartBus", art: busArt(),
+  }),
   split: {
     img: "alunos-cartas.jpg", alt: "Alunos jogando com cartas e tablet",
     eyebrow: "Por que agora",
@@ -137,6 +161,7 @@ export const prefeituras = audiencePage({
     ["Atende estudantes com deficiência?", "Sim. Há paletas de cores acessíveis para daltônicos, integração para deficientes auditivos e atividades adaptadas às necessidades do espectro autista."],
     ["Para quais anos é indicada?", "Para o Fundamental I — do 1º ao 5º ano —, com uma atividade por bimestre."],
     ["Como funciona a contratação?", "Comece pedindo um orçamento gratuito e sem compromisso. A proposta é montada conforme o tamanho da rede e o modelo de contratação adequado ao município."],
+    ["Dá para contratar a Trilha e o SmartBus juntos?", "Sim. As soluções podem ser contratadas separadas ou em conjunto: educação em sala de aula e segurança no transporte escolar."],
   ],
   cta: { title: ["Vamos levar", "a trilha para", "toda a rede?"], text: "Fale com a nossa equipe e receba uma proposta sob medida para o seu município." },
   next: { href: "escolas.html", label: "Para escolas", c: "var(--orange)" },
@@ -151,7 +176,7 @@ export const escolas = audiencePage({
   c: "var(--orange)", fg: "var(--white)", ring: "var(--amber)", accent: "var(--orange)", seed: 21,
   img: "alunos-cartas.jpg", imgAlt: "Alunos usando cartas e tablet na sala de aula",
   title: ["Para", "escolas"],
-  lead: "Uma atividade por bimestre que engaja a turma inteira — e ainda vira avaliação e relatório para a coordenação.",
+  lead: "Para escolas públicas e privadas: com a Trilha do Saber, uma atividade por bimestre engaja a turma inteira e ainda vira avaliação e relatório para a coordenação.",
   painTitle: ["A gente", "conhece a rotina"],
   painLead: "Calendário apertado, turmas cheias e pouca estrutura. A inovação precisa caber nisso.",
   pains: [
@@ -252,12 +277,12 @@ export const familias = audiencePage({
   key: "familias",
   crumb: "Para famílias",
   metaTitle: "Para famílias",
-  description: "Seu filho aprende brincando com Realidade Aumentada e leva para casa conversas sobre o planeta. Saiba como levar a InterativaMente para a escola dele.",
+  description: "Para famílias: o app Matemática Estrelar para praticar matemática brincando em casa, e a Trilha do Saber com Realidade Aumentada na escola do seu filho.",
   c: "var(--navy-2)", fg: "var(--white)", ring: "var(--orange)", accent: "var(--orange)", seed: 41,
   img: "evento-criancas-ar.jpg", imgAlt: "Crianças em volta de um tablet explorando a Realidade Aumentada",
   title: ["Para", "famílias"],
-  lead: "Seu filho aprende brincando — e leva para casa conversas sobre o planeta.",
-  heroCta: { href: wa("Olá! Quero levar a InterativaMente para a escola do meu filho."), label: "Indicar a escola do meu filho" },
+  lead: "Em casa, a matemática vira jogo com o Matemática Estrelar. Na escola, o conteúdo ganha vida com a Trilha do Saber.",
+  heroCta: { href: PRODUCTS.mat.play, label: "Baixar o Matemática Estrelar" },
   painTitle: ["Tela, sim.", "Mas com propósito."],
   painLead: "A gente sabe: toda família se pergunta quanto de tecnologia é bom para as crianças.",
   pains: [
@@ -273,6 +298,13 @@ export const familias = audiencePage({
     ["Aprender a conviver", "Trabalho em equipe, escuta e respeito a cada rodada."],
     ["Aprender a ser", "Pensamento crítico e responsabilidade com o futuro do planeta, a partir dos ODS."],
   ],
+  extra: productBand({
+    c: "var(--navy)", fg: "var(--white)",
+    eyebrow: "App para a família",
+    title: ["Matemática", "<span class='hl-a'>Estrelar</span>"],
+    text: "Contas e desafios viram uma aventura entre as estrelas. Prática curta, no ritmo da criança, para jogar junto em casa.",
+    href: PRODUCTS.mat.play, label: "Baixar no Google Play", art: mathArt({ bg: "#ffffff" }).replace(/fill="#0b0b9e"/, 'fill="#000086"'), external: true,
+  }),
   split: {
     img: "alunas-tablet.jpg", alt: "Duas alunas usando o tablet juntas",
     eyebrow: "Tecnologia com propósito",
@@ -289,7 +321,7 @@ export const familias = audiencePage({
   faq: [
     ["Para qual idade é indicada?", "Para crianças do 1º ao 5º ano do Ensino Fundamental."],
     ["Meu filho vai ficar mais tempo na tela?", "A atividade acontece no tabuleiro, em grupo. O tablet entra como ferramenta para revelar o conteúdo em Realidade Aumentada, com a mediação do professor."],
-    ["Posso comprar para usar em casa?", "Hoje a InterativaMente foi pensada para a sala de aula. Fale com a gente para saber das novidades."],
+    ["Tem algo para usar em casa?", "Sim! O Matemática Estrelar é o nosso app para as crianças praticarem matemática brincando, disponível no Google Play."],
     ["E se meu filho tiver alguma necessidade específica?", "A solução conta com cores acessíveis para daltônicos, integração para deficientes auditivos e atividades adaptadas ao espectro autista."],
   ],
   cta: { title: ["Indique a", "escola do", "seu filho."], text: "Mande uma mensagem com o nome da escola. A gente conversa com a equipe." },

@@ -27,5 +27,16 @@ export const CONTACT = {
   instagram: "https://www.instagram.com/interativamente.tecnologia/",
 };
 
-export const wa = (msg = "Olá! Vim pelo site da InterativaMente e quero saber mais.") =>
+// Produtos
+export const PRODUCTS = {
+  trilha: { name: "Trilha do Saber", href: "solucao.html" },
+  mat: {
+    name: "Matemática Estrelar",
+    href: "matematica-estrelar.html",
+    play: "https://play.google.com/store/apps/details?id=com.interativamente.matematicaestrelar",
+  },
+  bus: { name: "SmartBus", href: "smartbus.html" },
+};
+
+export const wa =(msg = "Olá! Vim pelo site da InterativaMente e quero saber mais.") =>
   `https://wa.me/${CONTACT.phoneRaw}?text=${encodeURIComponent(msg)}`;

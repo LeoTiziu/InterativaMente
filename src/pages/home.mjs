@@ -1,5 +1,6 @@
 import { page, lines, words, ARROW, cubeSVG, pixels } from "../layout.mjs";
-import { CONTACT } from "../config.mjs";
+import { CONTACT, PRODUCTS } from "../config.mjs";
+import { busArt, mathArt } from "../art.mjs";
 
 /* ---------- Ilustração do hero: tabuleiro (plano) x Realidade Aumentada ---------- */
 const SEGS = [
@@ -55,15 +56,15 @@ const heroTitle = (ar) => `
 
 const heroFoot = (ar) => `
     <div class="hero__foot"${ar ? ' aria-hidden="true"' : ""}>
-      <p class="lead"${ar ? "" : " data-hero-fade"}>Realidade Aumentada, jogo e os Objetivos de Desenvolvimento Sustentável numa trilha que cabe em qualquer sala do Fundamental I — e funciona até sem internet.</p>
+      <p class="lead"${ar ? "" : " data-hero-fade"}>Tecnologia para cada parte do dia da criança: ônibus escolares mais seguros, Realidade Aumentada na sala de aula e matemática que vira jogo em casa.</p>
       <div class="hero__badges"${ar ? "" : " data-hero-fade"}>
-        <span class="chip"><i></i>Realidade Aumentada</span>
-        <span class="chip"><i></i>17 ODS da ONU</span>
-        <span class="chip"><i></i>Funciona offline</span>
-        <span class="chip"><i></i>1º ao 5º ano</span>
+        <span class="chip"><i></i>Trilha do Saber</span>
+        <span class="chip"><i></i>Matemática Estrelar</span>
+        <span class="chip"><i></i>SmartBus</span>
+        <span class="chip"><i></i>Startup de impacto</span>
       </div>
       <div${ar ? "" : " data-hero-fade"} style="display:grid;gap:14px;justify-items:start">
-        <a class="btn btn--orange" href="solucao.html"${ar ? ' tabindex="-1"' : ""} data-magnetic>Conheça a Trilha ${ARROW}</a>
+        <a class="btn btn--orange" href="#solucoes"${ar ? ' tabindex="-1"' : ""} data-magnetic>Conheça as soluções ${ARROW}</a>
         <span class="hero__hint"><b>◎</b><span class="hint-desk">Mexa o mouse · clique para ligar a RA</span><span class="hint-touch">Toque e arraste · a lente é sua câmera</span></span>
       </div>
     </div>`;
@@ -91,10 +92,41 @@ const body = `
     <div>
       <span class="eyebrow" data-reveal>Por que existimos</span>
       <p class="statement" data-words style="margin-top:28px">${words(
-        "Nascemos de uma dor real da escola pública: pouca tecnologia, pouco espaço para brincar e um ensino distante do mundo lá fora. Por isso criamos uma trilha onde a criança aprende fazendo o que faz de melhor: {hl-o|brincando.}"
+        "Nascemos de uma dor real da escola pública: pouca tecnologia, pouco espaço para brincar e um ensino distante do mundo lá fora. Por isso criamos tecnologia que acompanha a criança {hl-o|no caminho,} {hl-o|na sala de aula} e {hl-o|em casa.}"
       )}</p>
     </div>
-    <figure data-reveal><img src="assets/img/alunas-tablet.jpg" alt="Duas alunas usando o tablet para ver conteúdo em Realidade Aumentada sobre o tabuleiro" loading="lazy" data-speed="-0.08"></figure>
+    <figure data-reveal><img src="assets/img/alunas-tablet.jpg" alt="Duas alunas usando o tablet para ver conteúdo em Realidade Aumentada sobre o tabuleiro" loading="lazy"></figure>
+  </div>
+</section>
+
+
+<!-- Produtos -->
+<section class="section" style="padding-top:0" id="solucoes">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="display h2" data-lines>${lines(["Do portão", "de casa à", "sala de aula."])}</h2>
+      <p class="lead" data-reveal>Três soluções, um propósito: uma infância mais segura, curiosa e conectada com o mundo.</p>
+    </div>
+    <div class="prods">
+      <a class="prod-card" href="smartbus.html" style="--pc:var(--mint);--pfg:var(--navy)" data-reveal data-cursor="Ver">
+        <div class="prod-card__top"><span class="prod-card__when">01 · No caminho</span><span class="prod-card__for">Prefeituras e frotas</span></div>
+        <div class="prod-card__art">${busArt()}</div>
+        <div><h3>SmartBus</h3><p>Visão computacional e IoT nos ônibus escolares: reconhecimento do motorista, alerta de celular ao volante, embarque georreferenciado e controle de combustível.</p></div>
+        <span class="prod-card__go">Conhecer o SmartBus ${ARROW}</span>
+      </a>
+      <a class="prod-card" href="solucao.html" style="--pc:var(--orange)" data-reveal="1" data-cursor="Ver">
+        <div class="prod-card__top"><span class="prod-card__when">02 · Na sala</span><span class="prod-card__for">Escolas públicas e privadas</span></div>
+        <div class="prod-card__art"><img src="assets/img/tablet-ar-borboleta.jpg" alt="Tablet mostrando uma borboleta em Realidade Aumentada" loading="lazy"></div>
+        <div><h3>Trilha do Saber</h3><p>Tabuleiro, cartas e tablet com Realidade Aumentada. Atividades gamificadas ligadas aos ODS, offline e acessíveis, para o Fundamental I.</p></div>
+        <span class="prod-card__go">Conhecer a Trilha ${ARROW}</span>
+      </a>
+      <a class="prod-card" href="matematica-estrelar.html" style="--pc:var(--navy)" data-reveal="2" data-cursor="Ver">
+        <div class="prod-card__top"><span class="prod-card__when">03 · Em casa</span><span class="prod-card__for">Pais e famílias</span></div>
+        <div class="prod-card__art" style="max-width:300px;margin-inline:auto;width:100%">${mathArt({ bg: "#ffffff" }).replace(/fill="#0b0b9e"/, 'fill="#000086"')}</div>
+        <div><h3>Matemática Estrelar</h3><p>O app para a criança praticar matemática brincando, com a família por perto. Disponível no Google Play.</p></div>
+        <span class="prod-card__go">Conhecer o app ${ARROW}</span>
+      </a>
+    </div>
   </div>
 </section>
 
@@ -102,8 +134,8 @@ const body = `
 <section class="section" style="padding-top:0">
   <div class="wrap">
     <div class="section-head">
-      <h2 class="display h2" data-lines>${lines(["O ensino,", "do jeito que", "deveria ser."])}</h2>
-      <p class="lead" data-reveal>Três palavras guiam tudo o que fazemos — do tabuleiro ao relatório que chega na coordenação.</p>
+      <h2 class="display h2" data-lines>${lines(["Trilha do Saber:", "o ensino do jeito", "que deveria ser."])}</h2>
+      <p class="lead" data-reveal>Nossa solução para escolas públicas e privadas. Três palavras guiam tudo, do tabuleiro ao relatório que chega à coordenação.</p>
     </div>
     <div class="stack">
       <article class="stack-card" style="--bg:var(--navy)">
@@ -163,18 +195,18 @@ const body = `
 </section>
 
 <!-- Soluções por público -->
-<section class="section section--navy" id="solucoes">
+<section class="section section--navy" id="publicos">
   <div class="wrap">
     <div class="section-head">
-      <h2 class="display h2" data-lines>${lines(["Uma trilha.", "Quatro jeitos", "de chegar."])}</h2>
-      <p class="lead" data-reveal>Escolha o seu caminho: mostramos o que a InterativaMente resolve para cada pessoa que faz a educação acontecer.</p>
+      <h2 class="display h2" data-lines>${lines(["Para quem faz", "a educação", "acontecer."])}</h2>
+      <p class="lead" data-reveal>Escolha o seu caminho: mostramos o que cada solução da InterativaMente resolve para você.</p>
     </div>
     <ul class="sol-list">
       ${[
-        ["prefeituras", "Prefeituras", "Para redes municipais", "Tecnologia que chega igual a todas as escolas da rede — inclusive às sem internet — com dados por bimestre para a gestão.", "var(--amber)", "var(--navy)"],
+        ["prefeituras", "Prefeituras", "Para redes municipais", "Trilha do Saber em toda a rede, mesmo sem internet, e SmartBus para um transporte escolar mais seguro.", "var(--amber)", "var(--navy)"],
         ["escolas", "Escolas", "Para gestão e coordenação", "Uma atividade por bimestre, pronta para aplicar, que também vira avaliação e relatório.", "var(--orange)", "var(--white)"],
         ["professores", "Professores", "Para quem está na sala", "Aula pronta, guiada e gamificada. Você conduz; a trilha cuida do encantamento.", "var(--mint)", "var(--navy)"],
-        ["familias", "Famílias", "Para pais e responsáveis", "Entenda o que seu filho aprende — e como levar a InterativaMente para a escola dele.", "var(--white)", "var(--navy)"],
+        ["familias", "Famílias", "Para pais e responsáveis", "Matemática Estrelar em casa e a Trilha do Saber na escola do seu filho.", "var(--white)", "var(--navy)"],
       ]
         .map(
           ([k, name, sm, desc, c, fg], i) => `
@@ -288,7 +320,7 @@ function tabletSVG() {
 export default page({
   file: "index.html",
   title: "Início",
-  description: "InterativaMente: Realidade Aumentada, jogo e os Objetivos de Desenvolvimento Sustentável numa trilha para o Fundamental I. Funciona offline e é acessível. Para prefeituras, escolas, professores e famílias.",
+  description: "InterativaMente: Trilha do Saber (Realidade Aumentada e ODS para escolas públicas e privadas), Matemática Estrelar (app para famílias) e SmartBus (segurança em ônibus escolares com visão computacional e LoRaWAN).",
   current: "home",
   withLoader: true,
   body,

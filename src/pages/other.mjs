@@ -14,10 +14,10 @@ export const solucao = page({
 <section class="p-hero" style="--c:var(--navy);--c-fg:var(--white)">
   <div class="crumbs" data-hero-fade><a href="index.html" class="link-u">Início</a> <span>/</span> <span>A solução</span></div>
   ${pixels({ cols: 8, rows: 4, px: 18, style: "right:var(--gutter);bottom:30%", seed: 7, density: 0.35 })}
-  <figure class="p-hero__img" style="--ring:var(--orange)" data-hero-fade><img src="assets/img/tablet-ar-borboleta.jpg" alt="Tablet exibindo uma borboleta em Realidade Aumentada" data-speed="-0.12"></figure>
+  <figure class="p-hero__img" style="--ring:var(--orange)" data-hero-fade><img src="assets/img/tablet-ar-borboleta.jpg" alt="Tablet exibindo uma borboleta em Realidade Aumentada"></figure>
   <h1 class="display p-hero__title" data-hero>${lines(["A Trilha", "do <span class='hl-a'>Saber</span>"])}</h1>
   <div class="p-hero__bottom">
-    <p class="lead" data-hero-fade>Um jogo de tabuleiro que ganha uma nova camada com Realidade Aumentada. Cada partida é uma aula, e cada aula se conecta a um Objetivo de Desenvolvimento Sustentável.</p>
+    <p class="lead" data-hero-fade>Para escolas públicas e privadas: um jogo de tabuleiro que ganha uma nova camada com Realidade Aumentada. Cada partida é uma aula, e cada aula se conecta a um Objetivo de Desenvolvimento Sustentável.</p>
     <a class="btn btn--orange" href="${CONTACT.form}" target="_blank" rel="noopener" data-hero-fade data-magnetic>Pedir orçamento ${ARROW}</a>
   </div>
 </section>
@@ -110,11 +110,12 @@ export const solucao = page({
       <details><summary>Para qual faixa etária?</summary><p>Para o Ensino Fundamental I, do 1º ao 5º ano.</p></details>
       <details><summary>O que é Realidade Aumentada?</summary><p>É a tecnologia que sobrepõe elementos digitais (como animais, plantas e objetos em 3D) ao mundo real, vistos pela câmera do tablet. Na Trilha, as cartas funcionam como gatilho para esses conteúdos.</p></details>
       <details><summary>O que são os ODS?</summary><p>Os Objetivos de Desenvolvimento Sustentável são 17 metas globais da ONU — como educação de qualidade, água potável e ação climática. Cada atividade da Trilha se relaciona às métricas de um ODS no Brasil.</p></details>
+      <details><summary>Atende escolas particulares?</summary><p>Sim. A Trilha do Saber atende escolas públicas e privadas.</p></details>
       <details><summary>Como compro?</summary><p>Peça um orçamento gratuito e sem compromisso. Atendemos prefeituras, redes de ensino e escolas.</p></details>
     </div>
   </div>
 </section>`,
-  next: { href: "prefeituras.html", label: "Para prefeituras", c: "var(--amber)", fg: "var(--navy)" },
+  next: { href: "matematica-estrelar.html", label: "Matemática Estrelar", c: "var(--navy-2)" },
 });
 
 /* =========================================================
@@ -138,10 +139,10 @@ export const sobre = page({
 <section class="p-hero" style="--c:var(--paper);--c-fg:var(--navy)">
   <div class="crumbs" data-hero-fade><a href="index.html" class="link-u">Início</a> <span>/</span> <span>Sobre nós</span></div>
   ${pixels({ cols: 8, rows: 4, px: 18, style: "right:var(--gutter);bottom:30%", seed: 9, density: 0.35 })}
-  <figure class="p-hero__img" style="--ring:var(--orange)" data-hero-fade><img src="assets/img/hardtech-innovation.jpg" alt="Equipe InterativaMente no evento Hardtech Innovation" data-speed="-0.12" style="object-position:50% 40%"></figure>
+  <figure class="p-hero__img" style="--ring:var(--orange)" data-hero-fade><img src="assets/img/hardtech-innovation.jpg" alt="Equipe InterativaMente no evento Hardtech Innovation" style="object-position:50% 40%"></figure>
   <h1 class="display p-hero__title" style="font-size:clamp(54px,9.2vw,180px)" data-hero>${lines(["Educação", "<span class='hl-o'>+</span> tecnologia", "<span class='hl-o'>+</span> impacto"])}</h1>
   <div class="p-hero__bottom">
-    <p class="lead" data-hero-fade>Somos uma startup de impacto nascida na UNIFEI, em Itajubá/MG. Engenharia, pedagogia e design trabalhando juntos por uma escola mais interativa.</p>
+    <p class="lead" data-hero-fade>Somos uma startup de impacto nascida na UNIFEI, em Itajubá/MG. Engenharia, pedagogia e design criando tecnologia para o caminho, a sala de aula e a casa de cada criança.</p>
   </div>
 </section>
 
@@ -153,7 +154,7 @@ export const sobre = page({
         "A InterativaMente surgiu de uma dor latente na educação pública: a falta de tecnologia nas escolas, de formas interativas de ensino e de conexão com o contexto {hl-a|social e ambiental} do mundo. Queremos ser a ponte entre a {hl-a|pedagogia ativa,} a {hl-a|Realidade Aumentada} e o {hl-a|ensino sustentável.}"
       )}</p>
     </div>
-    <figure data-reveal><img src="assets/img/escola-turma.jpg" alt="Alunos da Escola Eduardo Amaral com a equipe InterativaMente" loading="lazy" data-speed="-0.08"></figure>
+    <figure data-reveal><img src="assets/img/escola-turma.jpg" alt="Alunos da Escola Eduardo Amaral com a equipe InterativaMente" loading="lazy"></figure>
   </div>
 </section>
 

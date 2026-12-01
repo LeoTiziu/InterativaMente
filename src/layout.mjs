@@ -14,17 +14,19 @@ export const words = (text) =>
   });
 
 export const NAV = [
-  { href: "solucao.html", label: "A Trilha", key: "solucao" },
+  { href: "solucao.html", label: "Trilha do Saber", key: "solucao" },
+  { href: "matematica-estrelar.html", label: "Matemática Estrelar", key: "mat" },
+  { href: "smartbus.html", label: "SmartBus", key: "bus" },
   { href: "prefeituras.html", label: "Prefeituras", key: "prefeituras" },
   { href: "escolas.html", label: "Escolas", key: "escolas" },
-  { href: "professores.html", label: "Professores", key: "professores" },
-  { href: "familias.html", label: "Famílias", key: "familias" },
   { href: "sobre.html", label: "Sobre", key: "sobre" },
 ];
 
 const MENU = [
   { href: "index.html", label: "Início", c: "var(--amber)" },
-  { href: "solucao.html", label: "A Trilha do Saber", c: "var(--orange)" },
+  { href: "solucao.html", label: "Trilha do Saber", c: "var(--orange)" },
+  { href: "matematica-estrelar.html", label: "Matemática Estrelar", c: "var(--amber)" },
+  { href: "smartbus.html", label: "SmartBus", c: "var(--mint)" },
   { href: "prefeituras.html", label: "Para prefeituras", c: "var(--amber)" },
   { href: "escolas.html", label: "Para escolas", c: "var(--orange)" },
   { href: "professores.html", label: "Para professores", c: "var(--mint)" },
@@ -96,7 +98,7 @@ export function header({ current, light = false }) {
 
 <div class="menu" id="menu" aria-hidden="true">
   <ul class="menu__list">
-    ${MENU.map((m, i) => `<li><a href="${m.href}" style="--hc:${m.c}"><small>0${i + 1}</small>${m.label}</a></li>`).join("\n    ")}
+    ${MENU.map((m, i) => `<li><a href="${m.href}" style="--hc:${m.c}"><small>${String(i + 1).padStart(2, "0")}</small>${m.label}</a></li>`).join("\n    ")}
   </ul>
   <div class="menu__side">
     <div><h4>Fale com a gente</h4><a href="${wa()}" target="_blank" rel="noopener">${CONTACT.phone}</a><br><a href="mailto:${CONTACT.email}">${CONTACT.email}</a></div>
@@ -106,7 +108,7 @@ export function header({ current, light = false }) {
 </div>`;
 }
 
-export function cta({ title = ["Vamos levar", "a trilha para", "a sua escola?"], text = "Orçamento gratuito e sem compromisso. Atendemos prefeituras, redes de ensino e escolas." } = {}) {
+export function cta({ primary, title = ["Vamos levar", "a trilha para", "a sua escola?"], text = "Orçamento gratuito e sem compromisso. Atendemos prefeituras, redes de ensino, escolas e frotas de transporte escolar." } = {}) {
   return `
 <section class="section cta" id="contato">
   <div class="cta__lens" aria-hidden="true" data-spin>${cubeSVG()}</div>
@@ -116,7 +118,7 @@ export function cta({ title = ["Vamos levar", "a trilha para", "a sua escola?"],
     <div class="cta__grid">
       <p class="lead" data-reveal>${text}</p>
       <div class="cta__actions" data-reveal="1">
-        <a class="btn btn--light" href="${CONTACT.form}" target="_blank" rel="noopener" data-magnetic>Pedir orçamento ${ARROW}</a>
+        <a class="btn btn--light" href="${primary?.href || CONTACT.form}" target="_blank" rel="noopener" data-magnetic>${primary?.label || "Pedir orçamento"} ${ARROW}</a>
         <a class="btn btn--wa" href="${wa()}" target="_blank" rel="noopener" data-magnetic>Falar no WhatsApp ${ARROW}</a>
       </div>
     </div>
@@ -130,12 +132,17 @@ export function footer() {
   <div class="footer__top">
     <div>
       <a href="index.html" class="logo"><img src="assets/img/logo-mark.png" alt="" width="42" height="42"><span>interativa<b>Mente</b></span></a>
-      <p style="max-width:38ch;color:#d6d7ff;margin-top:18px">Realidade Aumentada, jogo e os Objetivos de Desenvolvimento Sustentável numa trilha que transforma a sala de aula do Fundamental I.</p>
+      <p style="max-width:38ch;color:#d6d7ff;margin-top:18px">Tecnologia para cada parte do dia da criança: no caminho para a escola, na sala de aula e em casa.</p>
     </div>
     <div>
       <h4>Soluções</h4>
       <ul>
-        <li><a class="link-u" href="solucao.html">A Trilha do Saber</a></li>
+        <li><a class="link-u" href="solucao.html">Trilha do Saber</a></li>
+        <li><a class="link-u" href="matematica-estrelar.html">Matemática Estrelar</a></li>
+        <li><a class="link-u" href="smartbus.html">SmartBus</a></li>
+      </ul>
+      <h4 style="margin-top:28px">Para quem</h4>
+      <ul>
         <li><a class="link-u" href="prefeituras.html">Para prefeituras</a></li>
         <li><a class="link-u" href="escolas.html">Para escolas</a></li>
         <li><a class="link-u" href="professores.html">Para professores</a></li>

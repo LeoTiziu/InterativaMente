@@ -9,7 +9,9 @@ Site institucional da **InterativaMente — Educação e Tecnologia**: estático
 | Arquivo | Conteúdo |
 |---|---|
 | `index.html` | Home: lente de Realidade Aumentada no hero, pilares, kit, soluções por público, diferenciais, playground dos 17 ODS e validação em sala |
-| `solucao.html` | A Trilha do Saber: kit, como funciona uma aula, ciclo bimestral, pilares da educação e FAQ |
+| `solucao.html` | Trilha do Saber (escolas públicas e privadas): kit, como funciona uma aula, ciclo bimestral, pilares da educação e FAQ |
+| `matematica-estrelar.html` | Matemática Estrelar: app para pais e famílias (Google Play) |
+| `smartbus.html` | SmartBus: segurança em frotas de ônibus escolares (visão computacional, LoRaWAN, combustível) |
 | `prefeituras.html` | Solução para redes municipais |
 | `escolas.html` | Solução para gestão e coordenação |
 | `professores.html` | Solução para professores |
@@ -27,6 +29,9 @@ src/layout.mjs          ← cabeçalho, menu, rodapé e CTA comuns
 src/pages/home.mjs      ← home
 src/pages/audience.mjs  ← prefeituras, escolas, professores, famílias
 src/pages/other.mjs     ← a Trilha, sobre, contato, 404
+src/pages/products.mjs  ← Matemática Estrelar e SmartBus
+src/art.mjs             ← ilustrações SVG dos produtos
+conteudo/               ← depoimentos, vídeos e notícias para atualizar o site
 assets/css/style.css    ← design system (cores, tipografia, componentes)
 assets/js/main.js       ← scroll suave, cursor, menu, animações, transição de pixels
 assets/js/hero.js       ← lente de Realidade Aumentada do hero
@@ -48,9 +53,11 @@ python -m http.server 8000   # depois abra http://localhost:8000
 
 ## Publicar no GitHub Pages
 
-1. Faça o push para a branch `main`.
-2. No GitHub, vá em **Settings → Pages → Build and deployment**, escolha **Deploy from a branch**, depois **main** e **/(root)**.
-3. Em 1 ou 2 minutos, o site aparece em `https://leotiziu.github.io/InterativaMente/`.
+A publicação é automática via **GitHub Actions** (`.github/workflows/pages.yml`): a cada push na `main`, o workflow roda `node build.mjs` e publica o site.
+
+Configuração (uma vez só): **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+
+Acompanhe em **Actions → Publicar site**. Quando ficar verde, o site estará em `https://leotiziu.github.io/InterativaMente/`.
 
 ## Trocar para o domínio www.interativamente.com
 
