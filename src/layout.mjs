@@ -1,4 +1,10 @@
 import { SITE_URL, BRAND, LEGAL, CONTACT, wa } from "./config.mjs";
+import { readFileSync } from "node:fs";
+import { createHash } from "node:crypto";
+
+/** Versão do arquivo (hash do conteúdo) para o navegador sempre baixar a versão nova */
+const v = (file) => { try { return createHash("md5").update(readFileSync(file)).digest("hex").slice(0, 8); } catch { return "1"; } };
+const asset = (file) => `${file}?v=${v(file)}`;
 
 export const ARROW = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>`;
 export const WA_ICON = `<svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C9.4 3 4 8.36 4 14.97c0 2.11.56 4.17 1.62 5.99L4 29l8.25-1.6a12.1 12.1 0 0 0 3.79.6C22.68 28 28 22.64 28 16.03 28 9.42 22.68 3 16.04 3Zm0 22.9c-1.2 0-2.4-.2-3.53-.6l-.25-.09-4.9.95.97-4.77-.16-.26a9.86 9.86 0 0 1-1.52-5.2c0-5.46 4.45-9.9 9.4-9.9 5.47 0 9.9 4.44 9.9 9.9 0 5.47-4.43 9.97-9.9 9.97Zm5.42-7.4c-.3-.15-1.76-.86-2.03-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.57-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.48.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg>`;
@@ -60,7 +66,7 @@ export function head({ title, description, file, image = "assets/img/og-image.jp
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="${asset("assets/css/style.css")}">
 <script type="application/ld+json">${JSON.stringify({
     "@context": "https://schema.org",
     "@type": "Organization",
@@ -184,8 +190,8 @@ export function scripts(extra = []) {
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
-<script src="assets/js/main.js" defer></script>
-${extra.map((s) => `<script src="assets/js/${s}" defer></script>`).join("\n")}`;
+<script src="${asset("assets/js/main.js")}" defer></script>
+${extra.map((s) => `<script src="${asset("assets/js/" + s)}" defer></script>`).join("\n")}`;
 }
 
 export function loader() {
@@ -265,11 +271,11 @@ export function videoTestimonial(key = "camila", { bg = "var(--mint)", fg = "var
       <p class="testimonial__who" data-reveal><strong>${t.name}</strong><span>${t.role}</span></p>
     </div>
     <div class="yt" data-reveal="1" style="--yring:${bg.includes("orange") ? "var(--navy)" : "var(--orange)"}">
-      <button class="yt__btn" type="button" data-yt="${t.id}" data-yt-title="Depoimento de ${t.name}" aria-label="Assistir ao depoimento de ${t.name}" data-cursor="Play">
+      <a class="yt__btn" href="https://www.youtube.com/shorts/${t.id}" target="_blank" rel="noopener" data-yt="${t.id}" data-yt-title="Depoimento de ${t.name}" aria-label="Assistir ao depoimento de ${t.name}" data-cursor="Play">
         <img src="assets/img/${t.poster}" alt="${t.name}" loading="lazy">
         <span class="yt__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg></span>
         <span class="yt__label">Assistir ao depoimento</span>
-      </button>
+      </a>
     </div>
   </div>
 </section>`;
