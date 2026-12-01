@@ -53,11 +53,11 @@ python -m http.server 8000   # depois abra http://localhost:8000
 
 ## Publicar no GitHub Pages
 
-A publicação é automática via **GitHub Actions** (`.github/workflows/pages.yml`): a cada push na `main`, o workflow roda `node build.mjs` e publica o site.
+O Pages publica direto da branch `main` (**Settings → Pages → Deploy from a branch → main / root**, já configurado). Os `.html` gerados ficam no repositório, então:
 
-Configuração (uma vez só): **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-
-Acompanhe em **Actions → Publicar site**. Quando ficar verde, o site estará em `https://leotiziu.github.io/InterativaMente/`.
+1. Edite em `src/` e rode `node build.mjs`.
+2. Faça commit e push.
+3. Em 1 ou 2 minutos, o site é atualizado em `https://leotiziu.github.io/InterativaMente/`. Dá para acompanhar em **Actions → pages build and deployment**.
 
 ## Trocar para o domínio www.interativamente.com
 
