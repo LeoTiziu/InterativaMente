@@ -22,7 +22,6 @@ export const CONTACT = {
   address: "Av. BPS, 1303 — Campus UNIFEI, Prédio J3, sala 37 — Pinheirinho, Itajubá/MG — 37500-903",
   addressShort: "Campus UNIFEI · Itajubá/MG",
   maps: "https://maps.app.goo.gl/uyMAdTFdnBfdmJX36",
-  form: "https://docs.google.com/forms/d/e/1FAIpQLScNHTngjDZCaRWuL8fNk-1Z-q2YDic3bZKX0__02C7u1oVZ7g/viewform",
   linkedin: "https://www.linkedin.com/company/interativamente-edtech",
   instagram: "https://www.instagram.com/interativamente.tecnologia/",
 };

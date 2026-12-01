@@ -18,7 +18,7 @@ export const solucao = page({
   <h1 class="display p-hero__title" data-hero>${lines(["A Trilha", "do <span class='hl-a'>Saber</span>"])}</h1>
   <div class="p-hero__bottom">
     <p class="lead" data-hero-fade>Para escolas públicas e privadas: um jogo de tabuleiro que ganha uma nova camada com Realidade Aumentada. Cada partida é uma aula, e cada aula se conecta a um Objetivo de Desenvolvimento Sustentável.</p>
-    <a class="btn btn--orange" href="${CONTACT.form}" target="_blank" rel="noopener" data-hero-fade data-magnetic>Pedir orçamento ${ARROW}</a>
+    <a class="btn btn--orange" href="${wa()}" target="_blank" rel="noopener" data-hero-fade data-magnetic>Pedir orçamento no WhatsApp ${ARROW}</a>
   </div>
 </section>
 
@@ -236,18 +236,13 @@ export const contato = page({
 
 <section class="section">
   <div class="wrap">
-    <div class="contact-grid">
-      <a class="contact-card" href="${CONTACT.form}" target="_blank" rel="noopener" data-reveal data-cursor="Abrir">
-        <span class="eyebrow">Mais rápido</span>
-        <div><h3>Pedir orçamento</h3><p>Preencha o formulário em 2 minutos e receba uma proposta sob medida.</p></div>
-        <b>Abrir formulário ↗</b>
-      </a>
-      <a class="contact-card" href="${wa()}" target="_blank" rel="noopener" data-reveal="1" data-cursor="Abrir">
-        <span class="eyebrow">WhatsApp</span>
-        <div><h3>${CONTACT.phone}</h3><p>Fale direto com o Leonardo, nosso CEO.</p></div>
+    <div class="contact-grid contact-grid--2">
+      <a class="contact-card" href="${wa()}" target="_blank" rel="noopener" data-reveal data-cursor="Abrir">
+        <span class="eyebrow">WhatsApp · mais rápido</span>
+        <div><h3>${CONTACT.phone}</h3><p>Fale direto com o Leonardo, nosso CEO. Orçamentos, dúvidas e demonstrações.</p></div>
         <b>Iniciar conversa ↗</b>
       </a>
-      <a class="contact-card" href="mailto:${CONTACT.email}" data-reveal="2" data-cursor="Escrever">
+      <a class="contact-card" href="mailto:${CONTACT.email}" data-reveal="1" data-cursor="Escrever">
         <span class="eyebrow">E-mail</span>
         <div><h3>${CONTACT.email}</h3><p>Para propostas, parcerias e imprensa.</p></div>
         <b>Escrever ↗</b>

@@ -621,3 +621,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .lang-toast { flex-wrap: wrap; }
 .lang-toast span { flex: 1 1 180px; }
 @media (max-width: 640px) { .lang-toast { left: 12px; right: 84px; max-width: none; } }
+
+.contact-grid--2 { grid-template-columns: repeat(2, 1fr); }
+.contact-grid--2 .contact-card { min-height: 300px; }
+.contact-grid--2 .contact-card h3 { font-size: clamp(26px, 2.6vw, 44px); }
+@media (max-width: 900px) { .contact-grid--2 { grid-template-columns: 1fr; } }

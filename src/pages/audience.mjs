@@ -26,7 +26,7 @@ export function audiencePage(o) {
   <h1 class="display p-hero__title" data-hero>${lines(o.title)}</h1>
   <div class="p-hero__bottom">
     <p class="lead" data-hero-fade>${o.lead}</p>
-    <a class="btn ${light ? "btn--light" : ""}" href="${o.heroCta?.href || CONTACT.form}" ${o.heroCta?.href?.startsWith("http") || !o.heroCta ? 'target="_blank" rel="noopener"' : ""} data-hero-fade data-magnetic>${o.heroCta?.label || "Pedir orçamento"} ${ARROW}</a>
+    <a class="btn ${light ? "btn--light" : ""}" href="${o.heroCta?.href || wa()}" ${o.heroCta?.href?.startsWith("http") || !o.heroCta ? 'target="_blank" rel="noopener"' : ""} data-hero-fade data-magnetic>${o.heroCta?.label || "Pedir orçamento no WhatsApp"} ${ARROW}</a>
   </div>
 </section>
 

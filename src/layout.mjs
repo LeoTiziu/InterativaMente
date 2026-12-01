@@ -129,8 +129,9 @@ export function cta({ primary, title = ["Vamos levar", "a trilha para", "a sua e
     <div class="cta__grid">
       <p class="lead" data-reveal>${text}</p>
       <div class="cta__actions" data-reveal="1">
-        <a class="btn btn--light" href="${primary?.href || CONTACT.form}" target="_blank" rel="noopener" data-magnetic>${primary?.label || "Pedir orçamento"} ${ARROW}</a>
+        ${primary ? `<a class="btn btn--light" href="${primary.href}" target="_blank" rel="noopener" data-magnetic>${primary.label} ${ARROW}</a>` : ""}
         <a class="btn btn--wa" href="${wa()}" target="_blank" rel="noopener" data-magnetic>Falar no WhatsApp ${ARROW}</a>
+        ${primary ? "" : `<a class="btn btn--light" href="mailto:${CONTACT.email}" data-magnetic>Enviar e-mail ${ARROW}</a>`}
       </div>
     </div>
   </div>
