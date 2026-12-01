@@ -34,7 +34,7 @@ export const PRODUCTS = {
     href: "matematica-estrelar.html",
     play: "https://play.google.com/store/apps/details?id=com.interativamente.matematicaestrelar",
   },
-  bus: { name: "SmartBus", href: "smartbus.html" },
+  bus: { name: "GuardaBus", href: "guardabus.html" },
 };
 
 export const wa =(msg = "Olá! Vim pelo site da InterativaMente e quero saber mais.") =>

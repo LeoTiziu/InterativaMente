@@ -60,7 +60,7 @@ const heroFoot = (ar) => `
       <div class="hero__badges"${ar ? "" : " data-hero-fade"}>
         <span class="chip"><i></i>Trilha do Saber</span>
         <span class="chip"><i></i>Matemática Estrelar</span>
-        <span class="chip"><i></i>SmartBus</span>
+        <span class="chip"><i></i>GuardaBus</span>
         <span class="chip"><i></i>Startup de impacto</span>
       </div>
       <div${ar ? "" : " data-hero-fade"} style="display:grid;gap:14px;justify-items:start">
@@ -108,11 +108,11 @@ const body = `
       <p class="lead" data-reveal>Três soluções, um propósito: uma infância mais segura, curiosa e conectada com o mundo.</p>
     </div>
     <div class="prods">
-      <a class="prod-card" href="smartbus.html" style="--pc:var(--mint);--pfg:var(--navy)" data-reveal data-cursor="Ver">
+      <a class="prod-card" href="guardabus.html" style="--pc:var(--mint);--pfg:var(--navy)" data-reveal data-cursor="Ver">
         <div class="prod-card__top"><span class="prod-card__when">01 · No caminho</span><span class="prod-card__for">Prefeituras e frotas</span></div>
         <div class="prod-card__art">${busArt()}</div>
-        <div><h3>SmartBus</h3><p>Visão computacional e IoT nos ônibus escolares: reconhecimento do motorista, alerta de celular ao volante, embarque georreferenciado e controle de combustível.</p></div>
-        <span class="prod-card__go">Conhecer o SmartBus ${ARROW}</span>
+        <div><h3>GuardaBus</h3><p>Visão computacional e IoT nos ônibus escolares: reconhecimento do motorista, alerta de celular ao volante, embarque georreferenciado e controle de combustível.</p></div>
+        <span class="prod-card__go">Conhecer o GuardaBus ${ARROW}</span>
       </a>
       <a class="prod-card" href="solucao.html" style="--pc:var(--orange)" data-reveal="1" data-cursor="Ver">
         <div class="prod-card__top"><span class="prod-card__when">02 · Na sala</span><span class="prod-card__for">Escolas públicas e privadas</span></div>
@@ -127,6 +127,7 @@ const body = `
         <span class="prod-card__go">Conhecer o app ${ARROW}</span>
       </a>
     </div>
+    <div style="margin-top:40px" data-reveal><a class="btn" href="solucoes.html" data-magnetic>Ver todas as soluções ${ARROW}</a></div>
   </div>
 </section>
 
@@ -203,7 +204,7 @@ const body = `
     </div>
     <ul class="sol-list">
       ${[
-        ["prefeituras", "Prefeituras", "Para redes municipais", "Trilha do Saber em toda a rede, mesmo sem internet, e SmartBus para um transporte escolar mais seguro.", "var(--amber)", "var(--navy)"],
+        ["prefeituras", "Prefeituras", "Para redes municipais", "Trilha do Saber em toda a rede, mesmo sem internet, e GuardaBus para um transporte escolar mais seguro.", "var(--amber)", "var(--navy)"],
         ["escolas", "Escolas", "Para gestão e coordenação", "Uma atividade por bimestre, pronta para aplicar, que também vira avaliação e relatório.", "var(--orange)", "var(--white)"],
         ["professores", "Professores", "Para quem está na sala", "Aula pronta, guiada e gamificada. Você conduz; a trilha cuida do encantamento.", "var(--mint)", "var(--navy)"],
         ["familias", "Famílias", "Para pais e responsáveis", "Matemática Estrelar em casa e a Trilha do Saber na escola do seu filho.", "var(--white)", "var(--navy)"],
@@ -321,7 +322,7 @@ function tabletSVG() {
 export default page({
   file: "index.html",
   title: "Início",
-  description: "InterativaMente: Trilha do Saber (Realidade Aumentada e ODS para escolas públicas e privadas), Matemática Estrelar (app para famílias) e SmartBus (segurança em ônibus escolares com visão computacional e LoRaWAN).",
+  description: "InterativaMente: Trilha do Saber (Realidade Aumentada e ODS para escolas públicas e privadas), Matemática Estrelar (app para famílias) e GuardaBus (segurança em ônibus escolares com visão computacional e LoRaWAN).",
   current: "home",
   withLoader: true,
   solidHeader: true,

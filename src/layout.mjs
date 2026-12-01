@@ -21,27 +21,59 @@ export const wordsHtml = (text) =>
     return `<span class="w">${w}</span>`;
   });
 
-export const NAV = [
-  { href: "solucao.html", label: "Trilha do Saber", key: "solucao" },
-  { href: "matematica-estrelar.html", label: "Matemática Estrelar", key: "mat" },
-  { href: "smartbus.html", label: "SmartBus", key: "bus" },
-  { href: "prefeituras.html", label: "Prefeituras", key: "prefeituras" },
-  { href: "escolas.html", label: "Escolas", key: "escolas" },
-  { href: "sobre.html", label: "Sobre", key: "sobre" },
+/* Navegação: soluções (produtos) e públicos */
+export const SOLUTIONS = [
+  { key: "bus", href: "guardabus.html", name: "GuardaBus", when: "No caminho", desc: "Segurança no transporte escolar", c: "var(--mint)" },
+  { key: "solucao", href: "solucao.html", name: "Trilha do Saber", when: "Na sala de aula", desc: "Realidade Aumentada e ODS para escolas", c: "var(--orange)" },
+  { key: "mat", href: "matematica-estrelar.html", name: "Matemática Estrelar", when: "Em casa", desc: "Jogo de matemática para a família", c: "var(--amber)" },
+];
+export const AUDIENCES = [
+  { key: "prefeituras", href: "prefeituras.html", name: "Prefeituras", desc: "Trilha do Saber e GuardaBus para a rede" },
+  { key: "escolas", href: "escolas.html", name: "Escolas", desc: "Públicas e privadas" },
+  { key: "professores", href: "professores.html", name: "Professores", desc: "Aula pronta e gamificada" },
+  { key: "familias", href: "familias.html", name: "Famílias", desc: "Aprender em casa e na escola" },
 ];
 
-const MENU = [
-  { href: "index.html", label: "Início", c: "var(--amber)" },
-  { href: "solucao.html", label: "Trilha do Saber", c: "var(--orange)" },
-  { href: "matematica-estrelar.html", label: "Matemática Estrelar", c: "var(--amber)" },
-  { href: "smartbus.html", label: "SmartBus", c: "var(--mint)" },
-  { href: "prefeituras.html", label: "Para prefeituras", c: "var(--amber)" },
-  { href: "escolas.html", label: "Para escolas", c: "var(--orange)" },
-  { href: "professores.html", label: "Para professores", c: "var(--mint)" },
-  { href: "familias.html", label: "Para famílias", c: "var(--amber)" },
-  { href: "sobre.html", label: "Sobre nós", c: "var(--mint)" },
-  { href: "contato.html", label: "Contato", c: "var(--orange)" },
-];
+function navHtml(current) {
+  const inSol = current === "solucoes" || SOLUTIONS.some((x) => x.key === current);
+  const inAud = AUDIENCES.some((x) => x.key === current);
+  const caret = `<svg class="dd__caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+  return `
+      <div class="dd">
+        <a class="link-u dd__trigger" href="solucoes.html" aria-haspopup="true"${inSol ? ' aria-current="page"' : ""}>Soluções ${caret}</a>
+        <div class="dd__panel dd__panel--prods">
+          ${SOLUTIONS.map((x, i) => `<a class="dd__prod" href="${x.href}" style="--pc:${x.c}"${x.key === current ? ' aria-current="page"' : ""}><span class="dd__when">0${i + 1} · ${x.when}</span><strong>${x.name}</strong><span>${x.desc}</span></a>`).join("")}
+          <a class="dd__all" href="solucoes.html">Ver todas as soluções ${ARROW}</a>
+        </div>
+      </div>
+      <div class="dd">
+        <a class="link-u dd__trigger" href="index.html#publicos" aria-haspopup="true"${inAud ? ' aria-current="page"' : ""}>Para quem ${caret}</a>
+        <div class="dd__panel dd__panel--list">
+          ${AUDIENCES.map((x) => `<a class="dd__item" href="${x.href}"${x.key === current ? ' aria-current="page"' : ""}><strong>${x.name}</strong><span>${x.desc}</span></a>`).join("")}
+        </div>
+      </div>
+      <a class="link-u" href="sobre.html"${current === "sobre" ? ' aria-current="page"' : ""}>Sobre</a>
+      <a class="link-u" href="contato.html"${current === "contato" ? ' aria-current="page"' : ""}>Contato</a>`;
+}
+
+function menuHtml() {
+  const big = (x, i) => `<li><a href="${x.href}" style="--hc:${x.c}"><small>0${i + 1}</small>${x.name}</a></li>`;
+  const sm = (href, label) => `<li><a href="${href}">${label}</a></li>`;
+  return `
+  <div class="menu__groups">
+    <div class="menu__group">
+      <h4>Soluções</h4>
+      <ul class="menu__list">${SOLUTIONS.map(big).join("")}</ul>
+      <a class="menu__all" href="solucoes.html">Ver todas as soluções →</a>
+    </div>
+    <div class="menu__group">
+      <h4>Para quem</h4>
+      <ul class="menu__list menu__list--sm">${AUDIENCES.map((x) => sm(x.href, x.name)).join("")}</ul>
+      <h4 style="margin-top:28px">InterativaMente</h4>
+      <ul class="menu__list menu__list--sm">${sm("index.html", "Início")}${sm("sobre.html", "Sobre nós")}${sm("contato.html", "Contato")}</ul>
+    </div>
+  </div>`;
+}
 
 export function head({ title, description, file, image = "assets/img/og-image.jpg", theme = "#000086" }) {
   const url = SITE_URL + (file === "index.html" ? "" : file);
@@ -97,8 +129,7 @@ export function header({ current, light = false, solid = false }) {
     <span>interativa<b>Mente</b></span>
   </a>
   <nav class="nav" aria-label="Principal">
-    <div class="nav__links">
-      ${NAV.map((n) => `<a class="link-u" href="${n.href}"${n.key === current ? ' aria-current="page"' : ""}>${n.label}</a>`).join("\n      ")}
+    <div class="nav__links">${navHtml(current)}
     </div>
     <!--LANG-->
     <a href="contato.html" class="btn btn--orange" data-magnetic>Pedir orçamento ${ARROW}</a>
@@ -107,9 +138,7 @@ export function header({ current, light = false, solid = false }) {
 </header>
 
 <div class="menu" id="menu" aria-hidden="true">
-  <ul class="menu__list">
-    ${MENU.map((m, i) => `<li><a href="${m.href}" style="--hc:${m.c}"><small>${String(i + 1).padStart(2, "0")}</small>${m.label}</a></li>`).join("\n    ")}
-  </ul>
+${menuHtml()}
   <div class="menu__side">
     <div><h4>Idioma</h4><!--LANG--></div>
     <div><h4>Fale com a gente</h4><a href="${wa()}" target="_blank" rel="noopener">${CONTACT.phone}</a><br><a href="mailto:${CONTACT.email}">${CONTACT.email}</a></div>
@@ -149,9 +178,10 @@ export function footer() {
     <div>
       <h4>Soluções</h4>
       <ul>
+        <li><a class="link-u" href="solucoes.html">Todas as soluções</a></li>
         <li><a class="link-u" href="solucao.html">Trilha do Saber</a></li>
         <li><a class="link-u" href="matematica-estrelar.html">Matemática Estrelar</a></li>
-        <li><a class="link-u" href="smartbus.html">SmartBus</a></li>
+        <li><a class="link-u" href="guardabus.html">GuardaBus</a></li>
       </ul>
       <h4 style="margin-top:28px">Para quem</h4>
       <ul>

@@ -7,16 +7,16 @@ import { CONTACT, PRODUCTS, wa } from "../config.mjs";
    SMARTBUS — segurança nas frotas de ônibus escolares
    ========================================================= */
 export const smartbus = audiencePage({
-  file: "smartbus.html",
+  file: "guardabus.html",
   key: "bus",
-  crumb: "SmartBus",
-  metaTitle: "SmartBus: segurança no transporte escolar",
-  description: "SmartBus: visão computacional e IoT para frotas de ônibus escolares. Reconhecimento do motorista, alerta de celular ao volante, embarque e desembarque georreferenciados via LoRaWAN e controle de combustível.",
+  crumb: "GuardaBus",
+  metaTitle: "GuardaBus: segurança no transporte escolar",
+  description: "GuardaBus: visão computacional e IoT para frotas de ônibus escolares. Reconhecimento do motorista, alerta de celular ao volante, embarque e desembarque georreferenciados via LoRaWAN e controle de combustível.",
   c: "var(--mint)", fg: "var(--navy)", accent: "var(--orange)", seed: 51,
   art: busArt(),
-  title: ["Smart", "Bus"],
+  title: ["Guarda", "Bus"],
   lead: "Cada criança chega à escola, e volta para casa, com segurança. Visão computacional e IoT monitoram o motorista, o embarque e o trajeto de toda a frota.",
-  heroCta: { href: wa("Olá! Quero conhecer o SmartBus para a frota de ônibus escolares."), label: "Quero o SmartBus na frota" },
+  heroCta: { href: wa("Olá! Quero conhecer o GuardaBus para a frota de ônibus escolares."), label: "Quero o GuardaBus na frota" },
   painTitle: ["O caminho", "também educa"],
   painLead: "O transporte escolar leva milhares de crianças todos os dias. Mas, para quem gere a frota, o trajeto ainda é uma caixa-preta.",
   pains: [
@@ -54,10 +54,10 @@ export const smartbus = audiencePage({
     ["Relatórios", "A gestão recebe os dados para agir rápido e planejar melhor."],
   ],
   faq: [
-    ["O que o SmartBus monitora?", "O reconhecimento do motorista, o uso indevido de celular durante o trajeto, a entrada e a saída de alunos com georreferenciamento e o consumo de combustível."],
+    ["O que o GuardaBus monitora?", "O reconhecimento do motorista, o uso indevido de celular durante o trajeto, a entrada e a saída de alunos com georreferenciamento e o consumo de combustível."],
     ["O que é LoRaWAN?", "É uma tecnologia de rede sem fio de longo alcance e baixo consumo de energia, muito usada em Internet das Coisas. Ela permite enviar dados de sensores a grandes distâncias."],
-    ["Funciona em rotas rurais?", "O SmartBus foi pensado para a realidade do transporte escolar, incluindo rotas longas e rurais. Fale com a gente para avaliar a cobertura das suas rotas."],
-    ["Serve para frotas terceirizadas?", "Sim. O SmartBus pode ser instalado em frotas próprias do município ou de empresas contratadas."],
+    ["Funciona em rotas rurais?", "O GuardaBus foi pensado para a realidade do transporte escolar, incluindo rotas longas e rurais. Fale com a gente para avaliar a cobertura das suas rotas."],
+    ["Serve para frotas terceirizadas?", "Sim. O GuardaBus pode ser instalado em frotas próprias do município ou de empresas contratadas."],
   ],
   cta: { title: ["Vamos deixar", "a sua frota", "mais segura?"], text: "Conte quantos veículos e rotas você tem. Montamos uma proposta sob medida." },
   next: { href: "prefeituras.html", label: "Para prefeituras", c: "var(--amber)", fg: "var(--navy)" },
@@ -145,5 +145,5 @@ export const matematica = audiencePage({
     ["A escola do meu filho pode usar também?", "Sim! Conheça a Trilha do Saber, a nossa solução para escolas públicas e privadas."],
   ],
   cta: { primary: { href: PRODUCTS.mat.play, label: "Baixar no Google Play" }, title: ["Quem é o", "mestre do", "tabuleiro?"], text: "Baixe agora, desafie seu cérebro e descubra quem chega primeiro." },
-  next: { href: "smartbus.html", label: "SmartBus", c: "var(--mint)", fg: "var(--navy)" },
+  next: { href: "guardabus.html", label: "GuardaBus", c: "var(--mint)", fg: "var(--navy)" },
 });

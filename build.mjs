@@ -6,13 +6,15 @@ import home from "./src/pages/home.mjs";
 import { prefeituras, escolas, professores, familias } from "./src/pages/audience.mjs";
 import { solucao, sobre, contato, notFound } from "./src/pages/other.mjs";
 import { smartbus, matematica } from "./src/pages/products.mjs";
+import { solucoes } from "./src/pages/solucoes.mjs";
 import { LANGS, loadDict, translate, localize, extract, sitemap } from "./src/i18n.mjs";
 
 const pages = {
   "index.html": home,
+  "solucoes.html": solucoes,
   "solucao.html": solucao,
   "matematica-estrelar.html": matematica,
-  "smartbus.html": smartbus,
+  "guardabus.html": smartbus,
   "prefeituras.html": prefeituras,
   "escolas.html": escolas,
   "professores.html": professores,
@@ -44,6 +46,12 @@ for (const lang of Object.keys(LANGS)) {
   }
   console.log(`✓ ${LANGS[lang].name}: ${Object.keys(pages).length} páginas${missing.size ? ` — ${missing.size} textos sem tradução (ficaram em PT)` : ""}`);
   if (missing.size && process.argv.includes("--missing")) console.log([...missing].map((m) => "   · " + m).join("\n"));
+}
+
+// Endereço antigo do produto (antes chamado SmartBus) → GuardaBus
+for (const lang of Object.keys(LANGS)) {
+  const dir = LANGS[lang].dir;
+  writeFileSync(dir + "smartbus.html", `<!doctype html><html lang="${LANGS[lang].code}"><head><meta charset="utf-8"><title>GuardaBus</title><meta name="robots" content="noindex"><link rel="canonical" href="guardabus.html"><meta http-equiv="refresh" content="0; url=guardabus.html"></head><body><a href="guardabus.html">GuardaBus</a></body></html>`);
 }
 
 writeFileSync("sitemap.xml", sitemap(Object.keys(pages).filter((f) => f !== "404.html")));

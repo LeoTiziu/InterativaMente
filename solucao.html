@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=f1de224e">
+<link rel="stylesheet" href="assets/css/style.css?v=d5329817">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"InterativaMente","legalName":"Interativamente Educação e Tecnologia","url":"https://leotiziu.github.io/InterativaMente/","logo":"https://leotiziu.github.io/InterativaMente/assets/img/logo-mark.png","email":"contato@interativamente.com","telephone":"+55 (35) 98477-7171","address":{"@type":"PostalAddress","streetAddress":"Av. BPS, 1303 — Campus UNIFEI, Prédio J3, sala 37","addressLocality":"Itajubá","addressRegion":"MG","postalCode":"37500-903","addressCountry":"BR"},"sameAs":["https://www.linkedin.com/company/interativamente-edtech","https://www.instagram.com/interativamente.tecnologia/"]}</script>
 </head>
 <body>
@@ -43,12 +43,21 @@
   </a>
   <nav class="nav" aria-label="Principal">
     <div class="nav__links">
-      <a class="link-u" href="solucao.html" aria-current="page">Trilha do Saber</a>
-      <a class="link-u" href="matematica-estrelar.html">Matemática Estrelar</a>
-      <a class="link-u" href="smartbus.html">SmartBus</a>
-      <a class="link-u" href="prefeituras.html">Prefeituras</a>
-      <a class="link-u" href="escolas.html">Escolas</a>
+      <div class="dd">
+        <a class="link-u dd__trigger" href="solucoes.html" aria-haspopup="true" aria-current="page">Soluções <svg class="dd__caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="dd__panel dd__panel--prods">
+          <a class="dd__prod" href="guardabus.html" style="--pc:var(--mint)"><span class="dd__when">01 · No caminho</span><strong>GuardaBus</strong><span>Segurança no transporte escolar</span></a><a class="dd__prod" href="solucao.html" style="--pc:var(--orange)" aria-current="page"><span class="dd__when">02 · Na sala de aula</span><strong>Trilha do Saber</strong><span>Realidade Aumentada e ODS para escolas</span></a><a class="dd__prod" href="matematica-estrelar.html" style="--pc:var(--amber)"><span class="dd__when">03 · Em casa</span><strong>Matemática Estrelar</strong><span>Jogo de matemática para a família</span></a>
+          <a class="dd__all" href="solucoes.html">Ver todas as soluções <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+      <div class="dd">
+        <a class="link-u dd__trigger" href="index.html#publicos" aria-haspopup="true">Para quem <svg class="dd__caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="dd__panel dd__panel--list">
+          <a class="dd__item" href="prefeituras.html"><strong>Prefeituras</strong><span>Trilha do Saber e GuardaBus para a rede</span></a><a class="dd__item" href="escolas.html"><strong>Escolas</strong><span>Públicas e privadas</span></a><a class="dd__item" href="professores.html"><strong>Professores</strong><span>Aula pronta e gamificada</span></a><a class="dd__item" href="familias.html"><strong>Famílias</strong><span>Aprender em casa e na escola</span></a>
+        </div>
+      </div>
       <a class="link-u" href="sobre.html">Sobre</a>
+      <a class="link-u" href="contato.html">Contato</a>
     </div>
     <div class="lang" role="navigation" aria-label="Idioma / Language"><a href="solucao.html" aria-current="true" lang="pt-BR" title="Português">PT</a><a href="en/solucao.html" hreflang="en" lang="en" title="English" data-lang="en">EN</a><a href="es/solucao.html" hreflang="es" lang="es" title="Español" data-lang="es">ES</a></div>
     <a href="contato.html" class="btn btn--orange" data-magnetic>Pedir orçamento <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -57,18 +66,20 @@
 </header>
 
 <div class="menu" id="menu" aria-hidden="true">
-  <ul class="menu__list">
-    <li><a href="index.html" style="--hc:var(--amber)"><small>01</small>Início</a></li>
-    <li><a href="solucao.html" style="--hc:var(--orange)"><small>02</small>Trilha do Saber</a></li>
-    <li><a href="matematica-estrelar.html" style="--hc:var(--amber)"><small>03</small>Matemática Estrelar</a></li>
-    <li><a href="smartbus.html" style="--hc:var(--mint)"><small>04</small>SmartBus</a></li>
-    <li><a href="prefeituras.html" style="--hc:var(--amber)"><small>05</small>Para prefeituras</a></li>
-    <li><a href="escolas.html" style="--hc:var(--orange)"><small>06</small>Para escolas</a></li>
-    <li><a href="professores.html" style="--hc:var(--mint)"><small>07</small>Para professores</a></li>
-    <li><a href="familias.html" style="--hc:var(--amber)"><small>08</small>Para famílias</a></li>
-    <li><a href="sobre.html" style="--hc:var(--mint)"><small>09</small>Sobre nós</a></li>
-    <li><a href="contato.html" style="--hc:var(--orange)"><small>10</small>Contato</a></li>
-  </ul>
+
+  <div class="menu__groups">
+    <div class="menu__group">
+      <h4>Soluções</h4>
+      <ul class="menu__list"><li><a href="guardabus.html" style="--hc:var(--mint)"><small>01</small>GuardaBus</a></li><li><a href="solucao.html" style="--hc:var(--orange)"><small>02</small>Trilha do Saber</a></li><li><a href="matematica-estrelar.html" style="--hc:var(--amber)"><small>03</small>Matemática Estrelar</a></li></ul>
+      <a class="menu__all" href="solucoes.html">Ver todas as soluções →</a>
+    </div>
+    <div class="menu__group">
+      <h4>Para quem</h4>
+      <ul class="menu__list menu__list--sm"><li><a href="prefeituras.html">Prefeituras</a></li><li><a href="escolas.html">Escolas</a></li><li><a href="professores.html">Professores</a></li><li><a href="familias.html">Famílias</a></li></ul>
+      <h4 style="margin-top:28px">InterativaMente</h4>
+      <ul class="menu__list menu__list--sm"><li><a href="index.html">Início</a></li><li><a href="sobre.html">Sobre nós</a></li><li><a href="contato.html">Contato</a></li></ul>
+    </div>
+  </div>
   <div class="menu__side">
     <div><h4>Idioma</h4><div class="lang" role="navigation" aria-label="Idioma / Language"><a href="solucao.html" aria-current="true" lang="pt-BR" title="Português">PT</a><a href="en/solucao.html" hreflang="en" lang="en" title="English" data-lang="en">EN</a><a href="es/solucao.html" hreflang="es" lang="es" title="Español" data-lang="es">ES</a></div></div>
     <div><h4>Fale com a gente</h4><a href="https://wa.me/5535984777171?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20InterativaMente%20e%20quero%20saber%20mais." target="_blank" rel="noopener">+55 (35) 98477-7171</a><br><a href="mailto:contato@interativamente.com">contato@interativamente.com</a></div>
@@ -231,9 +242,10 @@
     <div>
       <h4>Soluções</h4>
       <ul>
+        <li><a class="link-u" href="solucoes.html">Todas as soluções</a></li>
         <li><a class="link-u" href="solucao.html">Trilha do Saber</a></li>
         <li><a class="link-u" href="matematica-estrelar.html">Matemática Estrelar</a></li>
-        <li><a class="link-u" href="smartbus.html">SmartBus</a></li>
+        <li><a class="link-u" href="guardabus.html">GuardaBus</a></li>
       </ul>
       <h4 style="margin-top:28px">Para quem</h4>
       <ul>

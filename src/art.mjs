@@ -1,8 +1,8 @@
 // Ilustrações SVG dos produtos (no estilo da marca). Troque por fotos quando houver.
 
-/** SmartBus: ônibus escolar com visão computacional, LoRaWAN, GPS e combustível */
+/** GuardaBus: ônibus escolar com visão computacional, LoRaWAN, GPS e combustível */
 export function busArt({ bg = "#000086" } = {}) {
-  return `<svg viewBox="0 0 640 520" role="img" aria-label="Ilustração do SmartBus: ônibus escolar com câmera inteligente, sinal LoRaWAN, localização e medidor de combustível" style="width:100%;height:auto;overflow:visible">
+  return `<svg viewBox="0 0 640 520" role="img" aria-label="Ilustração do GuardaBus: ônibus escolar com câmera inteligente, sinal LoRaWAN, localização e medidor de combustível" style="width:100%;height:auto;overflow:visible">
   <!-- estrada -->
   <rect x="0" y="420" width="640" height="14" rx="7" fill="${bg}" opacity=".18"/>
   <g stroke="${bg}" stroke-width="6" stroke-linecap="round" opacity=".25" stroke-dasharray="26 22"><line x1="20" y1="470" x2="620" y2="470"/></g>

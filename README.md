@@ -11,7 +11,7 @@ Site institucional da **InterativaMente — Educação e Tecnologia**: estático
 | `index.html` | Home: lente de Realidade Aumentada no hero, pilares, kit, soluções por público, diferenciais, playground dos 17 ODS e validação em sala |
 | `solucao.html` | Trilha do Saber (escolas públicas e privadas): kit, como funciona uma aula, ciclo bimestral, pilares da educação e FAQ |
 | `matematica-estrelar.html` | Matemática Estrelar: app para pais e famílias (Google Play) |
-| `smartbus.html` | SmartBus: segurança em frotas de ônibus escolares (visão computacional, LoRaWAN, combustível) |
+| `guardabus.html` | GuardaBus: segurança em frotas de ônibus escolares (visão computacional, LoRaWAN, combustível) |
 | `prefeituras.html` | Solução para redes municipais |
 | `escolas.html` | Solução para gestão e coordenação |
 | `professores.html` | Solução para professores |
@@ -29,7 +29,7 @@ src/layout.mjs          ← cabeçalho, menu, rodapé e CTA comuns
 src/pages/home.mjs      ← home
 src/pages/audience.mjs  ← prefeituras, escolas, professores, famílias
 src/pages/other.mjs     ← a Trilha, sobre, contato, 404
-src/pages/products.mjs  ← Matemática Estrelar e SmartBus
+src/pages/products.mjs  ← Matemática Estrelar e GuardaBus
 src/art.mjs             ← ilustrações SVG dos produtos
 conteudo/               ← depoimentos, vídeos e notícias para atualizar o site
 assets/css/style.css    ← design system (cores, tipografia, componentes)
@@ -59,7 +59,7 @@ O site é gerado em 3 idiomas: português na raiz, inglês em `/en/` e espanhol 
 - As traduções ficam em `i18n/en.json` e `i18n/es.json` (texto em PT → tradução).
 - Ao rodar `node build.mjs`, o build avisa quantos textos ficaram sem tradução. Para ver a lista: `node build.mjs --missing`.
 - Depois de mudar textos em `src/`, rode `node build.mjs --extract` para atualizar `i18n/_textos.json` e acrescente as traduções novas nos dois JSON.
-- Nomes de marca (Trilha do Saber, Matemática Estrelar, SmartBus) ficam iguais em todos os idiomas.
+- Nomes de marca (Trilha do Saber, Matemática Estrelar, GuardaBus) ficam iguais em todos os idiomas.
 - Visitantes com o navegador em inglês ou espanhol veem um aviso discreto sugerindo a versão no idioma deles (sem redirecionamento forçado, para não prejudicar o SEO).
 
 ## Publicar no GitHub Pages
