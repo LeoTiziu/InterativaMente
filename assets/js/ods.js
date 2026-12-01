@@ -30,6 +30,19 @@
     ["Paz, justiça e instituições eficazes", "#00689D"],
     ["Parcerias e meios de implementação", "#19486A"],
   ];
+  // nomes nos outros idiomas (a página define o idioma em <html lang>)
+  const LANG = (document.documentElement.lang || "pt").slice(0, 2);
+  const NAMES = {
+    en: ["No poverty", "Zero hunger", "Good health and well-being", "Quality education", "Gender equality", "Clean water and sanitation", "Affordable and clean energy", "Decent work and economic growth", "Industry, innovation and infrastructure", "Reduced inequalities", "Sustainable cities and communities", "Responsible consumption and production", "Climate action", "Life below water", "Life on land", "Peace, justice and strong institutions", "Partnerships for the goals"],
+    es: ["Fin de la pobreza", "Hambre cero", "Salud y bienestar", "Educación de calidad", "Igualdad de género", "Agua limpia y saneamiento", "Energía asequible y no contaminante", "Trabajo decente y crecimiento económico", "Industria, innovación e infraestructura", "Reducción de las desigualdades", "Ciudades y comunidades sostenibles", "Producción y consumo responsables", "Acción por el clima", "Vida submarina", "Vida de ecosistemas terrestres", "Paz, justicia e instituciones sólidas", "Alianzas para lograr los objetivos"],
+  };
+  if (NAMES[LANG]) NAMES[LANG].forEach((n, i) => (ODS[i][0] = n));
+  const UI = {
+    pt: { on: "ligado", off: "desligado", tag: "ODS" },
+    en: { on: "on", off: "off", tag: "SDG" },
+    es: { on: "activado", off: "desactivado", tag: "ODS" },
+  }[LANG] || { on: "ligado", off: "desligado", tag: "ODS" };
+
   // escala pentatônica de Dó (C4 → E6)
   const SCALE = [261.63, 293.66, 329.63, 392, 440, 523.25, 587.33, 659.25, 783.99, 880, 1046.5, 1174.66, 1318.51, 1567.98, 1760, 2093, 2349.32];
 
@@ -68,7 +81,7 @@
   soundBtn && soundBtn.addEventListener("click", () => {
     soundOn = !soundOn; unlocked = true;
     soundBtn.setAttribute("aria-pressed", String(soundOn));
-    soundBtn.querySelector("b").textContent = soundOn ? "ligado" : "desligado";
+    soundBtn.querySelector("b").textContent = soundOn ? UI.on : UI.off;
     if (soundOn) play(SCALE[7]);
   });
 
@@ -98,7 +111,7 @@
     return null;
   };
   function select(b) {
-    if (now) now.innerHTML = `<small>ODS ${b.i + 1}</small>${b.name}`;
+    if (now) now.innerHTML = `<small>${UI.tag} ${b.i + 1}</small>${b.name}`;
     now && now.style.setProperty("color", b.color);
   }
   function strike(b, vel = 1, show = false) {

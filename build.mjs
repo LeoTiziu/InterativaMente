@@ -1,10 +1,12 @@
-// Gera as páginas HTML a partir de src/ — rode: node build.mjs
-import { writeFileSync, existsSync, rmSync } from "node:fs";
-import { SITE_URL, CUSTOM_DOMAIN } from "./src/config.mjs";
+// Gera as páginas HTML (PT, EN, ES) a partir de src/ — rode: node build.mjs
+//   node build.mjs --extract   → atualiza i18n/_textos.json com todos os textos em PT
+import { writeFileSync, existsSync, rmSync, mkdirSync } from "node:fs";
+import { CUSTOM_DOMAIN } from "./src/config.mjs";
 import home from "./src/pages/home.mjs";
 import { prefeituras, escolas, professores, familias } from "./src/pages/audience.mjs";
 import { solucao, sobre, contato, notFound } from "./src/pages/other.mjs";
 import { smartbus, matematica } from "./src/pages/products.mjs";
+import { LANGS, loadDict, translate, localize, extract, sitemap } from "./src/i18n.mjs";
 
 const pages = {
   "index.html": home,
@@ -20,22 +22,32 @@ const pages = {
   "404.html": notFound,
 };
 
-for (const [file, html] of Object.entries(pages)) {
-  writeFileSync(file, html);
-  console.log("✓", file, (html.length / 1024).toFixed(1) + " KB");
+// Lista de textos para tradução
+if (process.argv.includes("--extract")) {
+  const all = new Set();
+  for (const html of Object.values(pages)) for (const t of extract(html)) all.add(t);
+  mkdirSync("i18n", { recursive: true });
+  writeFileSync("i18n/_textos.json", JSON.stringify([...all], null, 1));
+  console.log(`✓ ${all.size} textos em i18n/_textos.json`);
+  process.exit(0);
 }
 
-const today = new Date().toISOString().slice(0, 10);
-const urls = Object.keys(pages).filter((f) => f !== "404.html");
-writeFileSync(
-  "sitemap.xml",
-  `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map((f) => `  <url><loc>${SITE_URL}${f === "index.html" ? "" : f}</loc><lastmod>${today}</lastmod></url>`).join("\n")}
-</urlset>
-`
-);
-writeFileSync("robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}sitemap.xml\n`);
+for (const lang of Object.keys(LANGS)) {
+  const dict = lang === "pt" ? null : loadDict(lang);
+  const missing = new Set();
+  const dir = LANGS[lang].dir;
+  if (dir) mkdirSync(dir, { recursive: true });
+  for (const [file, html] of Object.entries(pages)) {
+    if (file === "404.html" && dir) continue; // o GitHub Pages usa só o 404 da raiz
+    const out = localize(dict ? translate(html, lang, dict, missing) : html, lang, file);
+    writeFileSync(dir + file, out);
+  }
+  console.log(`✓ ${LANGS[lang].name}: ${Object.keys(pages).length} páginas${missing.size ? ` — ${missing.size} textos sem tradução (ficaram em PT)` : ""}`);
+  if (missing.size && process.argv.includes("--missing")) console.log([...missing].map((m) => "   · " + m).join("\n"));
+}
+
+writeFileSync("sitemap.xml", sitemap(Object.keys(pages).filter((f) => f !== "404.html")));
+writeFileSync("robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${(await import("./src/config.mjs")).SITE_URL}sitemap.xml\n`);
 writeFileSync(".nojekyll", "");
 
 if (CUSTOM_DOMAIN) {
@@ -43,6 +55,5 @@ if (CUSTOM_DOMAIN) {
   console.log("✓ CNAME →", CUSTOM_DOMAIN);
 } else if (existsSync("CNAME")) {
   rmSync("CNAME");
-  console.log("✓ CNAME removido (prévia no github.io)");
 }
-console.log("✓ sitemap.xml, robots.txt");
+console.log("✓ sitemap.xml (com hreflang), robots.txt");

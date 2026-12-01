@@ -71,7 +71,7 @@
       html.classList.toggle("menu-open", open);
       menuBtn.setAttribute("aria-expanded", String(open));
       menu.setAttribute("aria-hidden", String(!open));
-      $(".menu-btn__label", menuBtn).textContent = open ? "Fechar" : "Menu";
+      { const l = $(".menu-btn__label", menuBtn); l.textContent = open ? l.dataset.close : l.dataset.open; }
       if (open) { lenis && lenis.stop(); }
       else { lenis && lenis.start(); }
       if (open && hasGSAP && !reduced) {
@@ -79,7 +79,7 @@
       }
     });
     document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") { closeMenu(); $(".menu-btn__label", menuBtn).textContent = "Menu"; }
+      if (e.key === "Escape") { closeMenu(); const l = $(".menu-btn__label", menuBtn); l.textContent = l.dataset.open; }
     });
   }
 
@@ -306,3 +306,29 @@ document.addEventListener("click", (e) => {
   f.referrerPolicy = "strict-origin-when-cross-origin";
   btn.replaceWith(f);
 });
+
+/* ---------- Idioma: lembra a escolha e sugere o idioma do navegador ---------- */
+(() => {
+  const html = document.documentElement;
+  const cur = (html.lang || "pt").slice(0, 2);
+  const store = { get: () => { try { return localStorage.getItem("ia-lang"); } catch (e) { return null; } }, set: (v) => { try { localStorage.setItem("ia-lang", v); } catch (e) {} } };
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest(".lang a");
+    if (a) store.set(a.dataset.lang || cur);
+  });
+  if (store.get()) return;
+  const pref = (navigator.languages || [navigator.language || ""]).map((l) => l.slice(0, 2).toLowerCase()).find((l) => ["pt", "en", "es"].includes(l));
+  if (!pref || pref === cur) return;
+  const alt = document.querySelector(`link[rel="alternate"][hreflang^="${pref}"]`);
+  if (!alt) return;
+  const msg = { en: ["This page is available in English.", "View in English"], es: ["Esta página está disponible en español.", "Ver en español"], pt: ["Esta página está disponível em português.", "Ver em português"] }[pref];
+  const t = document.createElement("div");
+  t.className = "lang-toast";
+  t.setAttribute("role", "status");
+  t.setAttribute("lang", pref);
+  t.innerHTML = `<span>${msg[0]}</span><a href="${alt.href}">${msg[1]}</a><button type="button" aria-label="OK">×</button>`;
+  t.querySelector("a").addEventListener("click", () => store.set(pref));
+  t.querySelector("button").addEventListener("click", () => { store.set(cur); t.classList.remove("is-on"); });
+  document.body.appendChild(t);
+  setTimeout(() => t.classList.add("is-on"), 2500);
+})();

@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="es" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InterativaMente — Educación y Tecnología</title>
+<meta name="description" content="InterativaMente: Trilha do Saber (Realidad Aumentada y ODS para escuelas públicas y privadas), Matemática Estrelar (app de matemáticas para familias) y SmartBus (seguridad en autobuses escolares con visión artificial y LoRaWAN).">
+<meta name="theme-color" content="#000086">
+<link rel="canonical" href="https://leotiziu.github.io/InterativaMente/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/">
+<link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/">
+<link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/">
+<link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:site_name" content="InterativaMente">
+<meta property="og:title" content="InterativaMente — Educación y Tecnología">
+<meta property="og:description" content="InterativaMente: Trilha do Saber (Realidad Aumentada y ODS para escuelas públicas y privadas), Matemática Estrelar (app de matemáticas para familias) y SmartBus (seguridad en autobuses escolares con visión artificial y LoRaWAN).">
+<meta property="og:url" content="https://leotiziu.github.io/InterativaMente/es/">
+<meta property="og:image" content="https://leotiziu.github.io/InterativaMente/assets/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css?v=5c7697d3">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"InterativaMente","legalName":"Interativamente Educação e Tecnologia","url":"https://leotiziu.github.io/InterativaMente/","logo":"https://leotiziu.github.io/InterativaMente/assets/img/logo-mark.png","email":"contato@interativamente.com","telephone":"+55 (35) 98477-7171","address":{"@type":"PostalAddress","streetAddress":"Av. BPS, 1303 — Campus UNIFEI, Prédio J3, sala 37","addressLocality":"Itajubá","addressRegion":"MG","postalCode":"37500-903","addressCountry":"BR"},"sameAs":["https://www.linkedin.com/company/interativamente-edtech","https://www.instagram.com/interativamente.tecnologia/"]}</script>
+</head>
+<body class="is-loading">
+
+<div class="loader" aria-hidden="true">
+  <div class="loader__inner">
+    <img class="loader__logo" src="../assets/img/logo-mark.png" alt="">
+    <div class="loader__word"><span class="line"><span>Aprender</span></span><span class="line"><span>cobra vida.</span></span></div>
+  </div>
+  <span class="loader__count">000</span>
+  <span class="loader__bar"></span>
+</div>
+
+<a class="skip" href="#conteudo">Saltar al contenido</a>
+<div class="cursor" aria-hidden="true"><span></span></div>
+<div class="curtain" aria-hidden="true"></div>
+
+<header class="header header--solid">
+  <a href="index.html" class="logo" aria-label="InterativaMente — inicio">
+    <img src="../assets/img/logo-mark.png" alt="" width="42" height="42">
+    <span>interativa<b>Mente</b></span>
+  </a>
+  <nav class="nav" aria-label="Principal">
+    <div class="nav__links">
+      <a class="link-u" href="solucao.html">Trilha do Saber</a>
+      <a class="link-u" href="matematica-estrelar.html">Matemática Estrelar</a>
+      <a class="link-u" href="smartbus.html">SmartBus</a>
+      <a class="link-u" href="prefeituras.html">Municipios</a>
+      <a class="link-u" href="escolas.html">Escuelas</a>
+      <a class="link-u" href="sobre.html">Nosotros</a>
+    </div>
+    <div class="lang" role="navigation" aria-label="Idioma / Language"><a href="../index.html" hreflang="pt-BR" lang="pt-BR" title="Português" data-lang="pt">PT</a><a href="../en/index.html" hreflang="en" lang="en" title="English" data-lang="en">EN</a><a href="index.html" aria-current="true" lang="es" title="Español">ES</a></div>
+    <a href="contato.html" class="btn btn--orange" data-magnetic>Pedir presupuesto <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu"><span class="menu-btn__icon"></span><span class="menu-btn__label" data-open="Menú" data-close="Cerrar">Menú</span></button>
+  </nav>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <ul class="menu__list">
+    <li><a href="index.html" style="--hc:var(--amber)"><small>01</small>Inicio</a></li>
+    <li><a href="solucao.html" style="--hc:var(--orange)"><small>02</small>Trilha do Saber</a></li>
+    <li><a href="matematica-estrelar.html" style="--hc:var(--amber)"><small>03</small>Matemática Estrelar</a></li>
+    <li><a href="smartbus.html" style="--hc:var(--mint)"><small>04</small>SmartBus</a></li>
+    <li><a href="prefeituras.html" style="--hc:var(--amber)"><small>05</small>Para municipios</a></li>
+    <li><a href="escolas.html" style="--hc:var(--orange)"><small>06</small>Para escuelas</a></li>
+    <li><a href="professores.html" style="--hc:var(--mint)"><small>07</small>Para docentes</a></li>
+    <li><a href="familias.html" style="--hc:var(--amber)"><small>08</small>Para familias</a></li>
+    <li><a href="sobre.html" style="--hc:var(--mint)"><small>09</small>Sobre nosotros</a></li>
+    <li><a href="contato.html" style="--hc:var(--orange)"><small>10</small>Contacto</a></li>
+  </ul>
+  <div class="menu__side">
+    <div><h4>Idioma</h4><div class="lang" role="navigation" aria-label="Idioma / Language"><a href="../index.html" hreflang="pt-BR" lang="pt-BR" title="Português" data-lang="pt">PT</a><a href="../en/index.html" hreflang="en" lang="en" title="English" data-lang="en">EN</a><a href="index.html" aria-current="true" lang="es" title="Español">ES</a></div></div>
+    <div><h4>Hable con nosotros</h4><a href="https://wa.me/5535984777171?text=%C2%A1Hola!%20Vengo%20del%20sitio%20web%20de%20InterativaMente%20y%20quiero%20saber%20m%C3%A1s." target="_blank" rel="noopener">+55 (35) 98477-7171</a><br><a href="mailto:contato@interativamente.com">contato@interativamente.com</a></div>
+    <div><h4>Dónde estamos</h4>Av. BPS, 1303 — Campus UNIFEI, Edificio J3, sala 37 — Pinheirinho, Itajubá, MG, Brasil — 37500-903</div>
+    <div><h4>Redes</h4><a href="https://www.linkedin.com/company/interativamente-edtech" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.instagram.com/interativamente.tecnologia/" target="_blank" rel="noopener">Instagram</a></div>
+  </div>
+</div>
+<main id="conteudo">
+
+<section class="hero" data-ar-hero aria-label="Presentación">
+  <div class="hero__layer hero__layer--flat">
+    <div class="hero__art"><svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M260,140 C560,20 700,320 980,260 C1260,200 1300,40 1480,200 C1660,360 1360,560 1620,720" fill="none" stroke="#000086" stroke-width="2.5" stroke-dasharray="2 14" stroke-linecap="round" opacity=".45"/><g><circle cx="361.60639999999995" cy="113.59616" r="30" fill="#f7f8f2" stroke="#000086" stroke-width="2.5"/><text x="361.60639999999995" y="120.59616" text-anchor="middle" font-size="20" font-weight="700" fill="#000086" opacity=".55" font-family="Bricolage Grotesque, sans-serif">1</text></g><g><circle cx="549.1496" cy="142.34383999999997" r="30" fill="#f7f8f2" stroke="#000086" stroke-width="2.5"/><text x="549.1496" y="149.34383999999997" text-anchor="middle" font-size="20" font-weight="700" fill="#000086" opacity=".55" font-family="Bricolage Grotesque, sans-serif">2</text></g><g><circle cx="718.0352" cy="221.22368" r="30" fill="#f7f8f2" stroke="#000086" stroke-width="2.5"/><text x="718.0352" y="228.22368" text-anchor="middle" font-size="20" font-weight="700" fill="#000086" opacity=".55" font-family="Bricolage Grotesque, sans-serif">3</text></g><g><circle cx="899.9000000000001" cy="267.98" r="30" fill="#f7f8f2" stroke="#000086" stroke-width="2.5"/><text x="899.9000000000001" y="274.98" text-anchor="middle" font-size="20" font-weight="700" fill="#000086" opacity=".55" font-family="Bricolage Grotesque, sans-serif">4</text></g><g><circle cx="1071.08864" cy="234.80575999999996" r="30" fill="#f7f8f2" stroke="#000086" stroke-width="2.5"/><text x="1071.08864" y="241.80575999999996" text-anchor="middle" font-size="20" font-weight="700" fill="#000086" opacity=".55" font-family="Bricolage Grotesque, sans-serif">5</text></g><g><circle cx="1216.08336" cy="171.32623999999998" r="30" fill="#f7f8f2" stroke="#000086" stroke-width="2.5"/><text x="1216.08336" y="178.32623999999998" text-anchor="middle" font-size="20" font-weight="700" fill="#000086" opacity=".55" font-family="Bricolage Grotesque, sans-serif">6</text></g><g><circle cx="1322.3027200000001" cy="132.02048000000002" r="30" fill="#f7f8f2" stroke="#000086" stroke-width="2.5"/><text x="1322.3027200000001" y="139.02048000000002" text-anchor="middle" font-size="20" font-weight="700" fill="#000086" opacity=".55" font-family="Bricolage Grotesque, sans-serif">7</text></g><g><circle cx="1429.8200000000002" cy="161.18" r="30" fill="#f7f8f2" stroke="#000086" stroke-width="2.5"/><text x="1429.8200000000002" y="168.18" text-anchor="middle" font-size="20" font-weight="700" fill="#000086" opacity=".55" font-family="Bricolage Grotesque, sans-serif">8</text></g><g><circle cx="1525.8611199999998" cy="259.18976" r="30" fill="#f7f8f2" stroke="#000086" stroke-width="2.5"/><text x="1525.8611199999998" y="266.18976" text-anchor="middle" font-size="20" font-weight="700" fill="#000086" opacity=".55" font-family="Bricolage Grotesque, sans-serif">9</text></g><g><circle cx="1534.33088" cy="395.33824" r="30" fill="#f7f8f2" stroke="#000086" stroke-width="2.5"/><text x="1534.33088" y="402.33824" text-anchor="middle" font-size="20" font-weight="700" fill="#000086" opacity=".55" font-family="Bricolage Grotesque, sans-serif">10</text></g><g><circle cx="1508.40576" cy="535.38048" r="30" fill="#f7f8f2" stroke="#000086" stroke-width="2.5"/><text x="1508.40576" y="542.38048" text-anchor="middle" font-size="20" font-weight="700" fill="#000086" opacity=".55" font-family="Bricolage Grotesque, sans-serif">11</text></g><g><circle cx="1557.7600000000002" cy="670.8800000000001" r="30" fill="#f7f8f2" stroke="#000086" stroke-width="2.5"/><text x="1557.7600000000002" y="677.8800000000001" text-anchor="middle" font-size="20" font-weight="700" fill="#000086" opacity=".55" font-family="Bricolage Grotesque, sans-serif">12</text></g><g transform="translate(1180 430) rotate(-8)"><rect x="-58" y="-80" width="116" height="160" rx="14" fill="#fff" stroke="#000086" stroke-width="2.5"/><rect x="-40" y="-62" width="80" height="80" rx="8" fill="none" stroke="#000086" stroke-width="2" stroke-dasharray="5 6" opacity=".5"/><rect x="-40" y="34" width="56" height="8" rx="4" fill="#000086" opacity=".25"/><rect x="-40" y="50" width="36" height="8" rx="4" fill="#000086" opacity=".15"/></g><g transform="translate(760 420) rotate(6)"><rect x="-58" y="-80" width="116" height="160" rx="14" fill="#fff" stroke="#000086" stroke-width="2.5"/><rect x="-40" y="-62" width="80" height="80" rx="8" fill="none" stroke="#000086" stroke-width="2" stroke-dasharray="5 6" opacity=".5"/><rect x="-40" y="34" width="56" height="8" rx="4" fill="#000086" opacity=".25"/><rect x="-40" y="50" width="36" height="8" rx="4" fill="#000086" opacity=".15"/></g><g transform="translate(520 250) rotate(-5)"><rect x="-58" y="-80" width="116" height="160" rx="14" fill="#fff" stroke="#000086" stroke-width="2.5"/><rect x="-40" y="-62" width="80" height="80" rx="8" fill="none" stroke="#000086" stroke-width="2" stroke-dasharray="5 6" opacity=".5"/><rect x="-40" y="34" width="56" height="8" rx="4" fill="#000086" opacity=".25"/><rect x="-40" y="50" width="36" height="8" rx="4" fill="#000086" opacity=".15"/></g><g transform="translate(1430 470) rotate(10)"><rect x="-58" y="-80" width="116" height="160" rx="14" fill="#fff" stroke="#000086" stroke-width="2.5"/><rect x="-40" y="-62" width="80" height="80" rx="8" fill="none" stroke="#000086" stroke-width="2" stroke-dasharray="5 6" opacity=".5"/><rect x="-40" y="34" width="56" height="8" rx="4" fill="#000086" opacity=".25"/><rect x="-40" y="50" width="36" height="8" rx="4" fill="#000086" opacity=".15"/></g><g transform="translate(1330 640) rotate(-4)"><rect x="-58" y="-80" width="116" height="160" rx="14" fill="#fff" stroke="#000086" stroke-width="2.5"/><rect x="-40" y="-62" width="80" height="80" rx="8" fill="none" stroke="#000086" stroke-width="2" stroke-dasharray="5 6" opacity=".5"/><rect x="-40" y="34" width="56" height="8" rx="4" fill="#000086" opacity=".25"/><rect x="-40" y="50" width="36" height="8" rx="4" fill="#000086" opacity=".15"/></g></svg></div>
+    <div class="pixels" aria-hidden="true" style="--cols:7;--px:16px;left:var(--gutter);top:120px;opacity:.9"><i style="background:#f5a40a"></i><i></i><i></i><i></i><i style="background:#DD1367"></i><i></i><i style="background:#66cd8f"></i><i></i><i></i><i style="background:#000086"></i><i></i><i style="background:#DD1367"></i><i></i><i></i><i style="background:#f5a40a"></i><i style="background:#DD1367"></i><i></i><i></i><i style="background:#f5a40a"></i><i></i><i style="background:#26BDE2"></i><i></i><i></i><i style="background:#000086"></i><i style="background:#66cd8f"></i><i style="background:#f25108"></i><i></i><i style="background:#DD1367"></i><i></i><i></i><i style="background:#f5a40a"></i><i></i><i style="background:#000086"></i><i></i><i style="background:#26BDE2"></i></div>
+    
+    <h1 class="display hero__title" data-hero>
+      <span class="line"><span>Aprender</span></span><span class="line"><span><span class="t2">cobra vida.</span></span></span>
+    </h1>
+    
+    <div class="hero__foot">
+      <p class="lead" data-hero-fade>Tecnología para cada momento del día de los niños: autobuses escolares más seguros, Realidad Aumentada en el aula y matemáticas que se vuelven juego en casa.</p>
+      <div class="hero__badges" data-hero-fade>
+        <span class="chip"><i></i>Trilha do Saber</span>
+        <span class="chip"><i></i>Matemática Estrelar</span>
+        <span class="chip"><i></i>SmartBus</span>
+        <span class="chip"><i></i>Startup de impacto</span>
+      </div>
+      <div data-hero-fade style="display:grid;gap:14px;justify-items:start">
+        <a class="btn btn--orange" href="#solucoes" data-magnetic>Conozca las soluciones <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <span class="hero__hint"><b>◎</b><span class="hint-desk">Mueva el mouse · haga clic para activar la RA</span><span class="hint-touch">Toque y arrastre · la lente es su cámara</span></span>
+      </div>
+    </div>
+  </div>
+  <div class="hero__layer hero__layer--ar" aria-hidden="true">
+    <div class="hero__art"><svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M260,140 C560,20 700,320 980,260 C1260,200 1300,40 1480,200 C1660,360 1360,560 1620,720" fill="none" stroke="#f25108" stroke-width="16" stroke-linecap="round" opacity=".95"/><g><circle cx="361.60639999999995" cy="113.59616" r="30" fill="#E5243B"/><text x="361.60639999999995" y="120.59616" text-anchor="middle" font-size="22" font-weight="800" fill="#fff" font-family="Bricolage Grotesque, sans-serif">1</text></g><g><circle cx="549.1496" cy="142.34383999999997" r="30" fill="#DDA63A"/><text x="549.1496" y="149.34383999999997" text-anchor="middle" font-size="22" font-weight="800" fill="#fff" font-family="Bricolage Grotesque, sans-serif">2</text></g><g><circle cx="718.0352" cy="221.22368" r="30" fill="#4C9F38"/><text x="718.0352" y="228.22368" text-anchor="middle" font-size="22" font-weight="800" fill="#fff" font-family="Bricolage Grotesque, sans-serif">3</text></g><g><circle cx="899.9000000000001" cy="267.98" r="30" fill="#C5192D"/><text x="899.9000000000001" y="274.98" text-anchor="middle" font-size="22" font-weight="800" fill="#fff" font-family="Bricolage Grotesque, sans-serif">4</text></g><g><circle cx="1071.08864" cy="234.80575999999996" r="30" fill="#FF3A21"/><text x="1071.08864" y="241.80575999999996" text-anchor="middle" font-size="22" font-weight="800" fill="#fff" font-family="Bricolage Grotesque, sans-serif">5</text></g><g><circle cx="1216.08336" cy="171.32623999999998" r="30" fill="#26BDE2"/><text x="1216.08336" y="178.32623999999998" text-anchor="middle" font-size="22" font-weight="800" fill="#fff" font-family="Bricolage Grotesque, sans-serif">6</text></g><g><circle cx="1322.3027200000001" cy="132.02048000000002" r="30" fill="#FCC30B"/><text x="1322.3027200000001" y="139.02048000000002" text-anchor="middle" font-size="22" font-weight="800" fill="#fff" font-family="Bricolage Grotesque, sans-serif">7</text></g><g><circle cx="1429.8200000000002" cy="161.18" r="30" fill="#A21942"/><text x="1429.8200000000002" y="168.18" text-anchor="middle" font-size="22" font-weight="800" fill="#fff" font-family="Bricolage Grotesque, sans-serif">8</text></g><g><circle cx="1525.8611199999998" cy="259.18976" r="30" fill="#FD6925"/><text x="1525.8611199999998" y="266.18976" text-anchor="middle" font-size="22" font-weight="800" fill="#fff" font-family="Bricolage Grotesque, sans-serif">9</text></g><g><circle cx="1534.33088" cy="395.33824" r="30" fill="#DD1367"/><text x="1534.33088" y="402.33824" text-anchor="middle" font-size="22" font-weight="800" fill="#fff" font-family="Bricolage Grotesque, sans-serif">10</text></g><g><circle cx="1508.40576" cy="535.38048" r="30" fill="#FD9D24"/><text x="1508.40576" y="542.38048" text-anchor="middle" font-size="22" font-weight="800" fill="#fff" font-family="Bricolage Grotesque, sans-serif">11</text></g><g><circle cx="1557.7600000000002" cy="670.8800000000001" r="30" fill="#BF8B2E"/><text x="1557.7600000000002" y="677.8800000000001" text-anchor="middle" font-size="22" font-weight="800" fill="#fff" font-family="Bricolage Grotesque, sans-serif">12</text></g><g transform="translate(1180 430)"><rect x="-55" y="-10" width="110" height="34" rx="10" fill="#000" opacity=".25" transform="skewX(-20)"/><g class="float"><g transform="translate(-85 -110) scale(1.7)"><polygon points="50,10 88,31 50,52 12,31" fill="#66cd8f"/><polygon points="12,31 50,52 50,94 12,73" fill="#fff"/><polygon points="88,31 50,52 50,94 88,73" fill="#f25108"/></g></g></g><g transform="translate(760 420)"><rect x="-55" y="-10" width="110" height="34" rx="10" fill="#000" opacity=".25" transform="skewX(-20)"/><g class="float"><g transform="translate(0 -40)"><ellipse cx="-38" cy="-18" rx="40" ry="30" fill="#f25108" transform="rotate(-25 -38 -18)"/><ellipse cx="38" cy="-18" rx="40" ry="30" fill="#f25108" transform="rotate(25 38 -18)"/><ellipse cx="-26" cy="26" rx="24" ry="20" fill="#f5a40a"/><ellipse cx="26" cy="26" rx="24" ry="20" fill="#f5a40a"/><rect x="-5" y="-40" width="10" height="84" rx="5" fill="#fff"/><path d="M-3-40 L-16-62 M3-40 L16-62" stroke="#fff" stroke-width="4" stroke-linecap="round"/></g></g></g><g transform="translate(520 250)"><rect x="-55" y="-10" width="110" height="34" rx="10" fill="#000" opacity=".25" transform="skewX(-20)"/><g class="float"><g transform="translate(0 -60)"><rect x="-9" y="10" width="18" height="70" rx="6" fill="#f5a40a"/><circle cx="0" cy="-10" r="52" fill="#66cd8f"/><circle cx="-34" cy="18" r="30" fill="#4C9F38"/><circle cx="34" cy="16" r="32" fill="#56C02B"/></g></g></g><g transform="translate(1430 470)"><rect x="-55" y="-10" width="110" height="34" rx="10" fill="#000" opacity=".25" transform="skewX(-20)"/><g class="float"><g transform="translate(0 -50)"><path d="M0-62 C26-26 44 0 44 22 A44 44 0 0 1 -44 22 C-44 0 -26-26 0-62Z" fill="#26BDE2"/><circle cx="-14" cy="18" r="9" fill="#fff" opacity=".7"/></g></g></g><g transform="translate(1330 640)"><rect x="-55" y="-10" width="110" height="34" rx="10" fill="#000" opacity=".25" transform="skewX(-20)"/><g class="float"><g transform="translate(0 -50)"><g stroke="#f5a40a" stroke-width="9" stroke-linecap="round"><line x1="0" y1="-60" x2="0" y2="-78" transform="rotate(0)"/><line x1="0" y1="-60" x2="0" y2="-78" transform="rotate(45)"/><line x1="0" y1="-60" x2="0" y2="-78" transform="rotate(90)"/><line x1="0" y1="-60" x2="0" y2="-78" transform="rotate(135)"/><line x1="0" y1="-60" x2="0" y2="-78" transform="rotate(180)"/><line x1="0" y1="-60" x2="0" y2="-78" transform="rotate(225)"/><line x1="0" y1="-60" x2="0" y2="-78" transform="rotate(270)"/><line x1="0" y1="-60" x2="0" y2="-78" transform="rotate(315)"/></g><circle r="44" fill="#FCC30B"/></g></g></g></svg></div>
+    <div class="pixels" aria-hidden="true" style="--cols:7;--px:16px;left:var(--gutter);top:120px"><i style="background:#f5a40a"></i><i></i><i></i><i></i><i style="background:#DD1367"></i><i></i><i style="background:#66cd8f"></i><i></i><i></i><i style="background:#000086"></i><i></i><i style="background:#DD1367"></i><i></i><i></i><i style="background:#f5a40a"></i><i style="background:#DD1367"></i><i></i><i></i><i style="background:#f5a40a"></i><i></i><i style="background:#26BDE2"></i><i></i><i></i><i style="background:#000086"></i><i style="background:#66cd8f"></i><i style="background:#f25108"></i><i></i><i style="background:#DD1367"></i><i></i><i></i><i style="background:#f5a40a"></i><i></i><i style="background:#000086"></i><i></i><i style="background:#26BDE2"></i></div>
+    
+    <h1 class="display hero__title" aria-hidden="true">
+      <span class="line"><span>Aprender</span></span><span class="line"><span><span class="t2">cobra <span class="ar">vida</span><span class="ar2">.</span></span></span></span>
+    </h1>
+    
+    <div class="hero__foot" aria-hidden="true">
+      <p class="lead">Tecnología para cada momento del día de los niños: autobuses escolares más seguros, Realidad Aumentada en el aula y matemáticas que se vuelven juego en casa.</p>
+      <div class="hero__badges">
+        <span class="chip"><i></i>Trilha do Saber</span>
+        <span class="chip"><i></i>Matemática Estrelar</span>
+        <span class="chip"><i></i>SmartBus</span>
+        <span class="chip"><i></i>Startup de impacto</span>
+      </div>
+      <div style="display:grid;gap:14px;justify-items:start">
+        <a class="btn btn--orange" href="#solucoes" tabindex="-1" data-magnetic>Conozca las soluciones <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <span class="hero__hint"><b>◎</b><span class="hint-desk">Mueva el mouse · haga clic para activar la RA</span><span class="hint-touch">Toque y arrastre · la lente es su cámara</span></span>
+      </div>
+    </div>
+  </div>
+  <div class="lens" aria-hidden="true"><span class="lens__tag">RA</span></div>
+</section>
+
+<!-- Manifesto -->
+<section class="section">
+  <div class="wrap statement-grid">
+    <div>
+      <span class="eyebrow" data-reveal>Por qué existimos</span>
+      <p class="statement" data-words style="margin-top:28px"><span class="w">Nacimos</span> <span class="w">de</span> <span class="w">un</span> <span class="w">problema</span> <span class="w">real</span> <span class="w">de</span> <span class="w">la</span> <span class="w">escuela</span> <span class="w">pública:</span> <span class="w">poca</span> <span class="w">tecnología,</span> <span class="w">poco</span> <span class="w">espacio</span> <span class="w">para</span> <span class="w">jugar</span> <span class="w">y</span> <span class="w">una</span> <span class="w">enseñanza</span> <span class="w">alejada</span> <span class="w">del</span> <span class="w">mundo</span> <span class="w">exterior.</span> <span class="w">Por</span> <span class="w">eso</span> <span class="w">creamos</span> <span class="w">tecnología</span> <span class="w">que</span> <span class="w">acompaña</span> <span class="w">a</span> <span class="w">los</span> <span class="w">niños</span> <span class="w hl-o">en</span> <span class="w hl-o">el</span> <span class="w hl-o">camino,</span> <span class="w hl-o">en</span> <span class="w hl-o">el</span> <span class="w hl-o">aula</span> <span class="w">y</span> <span class="w hl-o">en</span> <span class="w hl-o">casa.</span></p>
+    </div>
+    <figure data-reveal><img src="../assets/img/alunas-tablet.jpg" alt="Dos alumnas usando la tablet para ver contenido en Realidad Aumentada sobre el tablero" loading="lazy"></figure>
+  </div>
+</section>
+
+
+<!-- Produtos -->
+<section class="section" style="padding-top:0" id="solucoes">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="display h2" data-lines><span class="line"><span>De la puerta</span></span><span class="line"><span>de casa al</span></span><span class="line"><span>aula.</span></span></h2>
+      <p class="lead" data-reveal>Tres soluciones, un propósito: una infancia más segura, curiosa y conectada con el mundo.</p>
+    </div>
+    <div class="prods">
+      <a class="prod-card" href="smartbus.html" style="--pc:var(--mint);--pfg:var(--navy)" data-reveal data-cursor="Ver">
+        <div class="prod-card__top"><span class="prod-card__when">01 · En el camino</span><span class="prod-card__for">Municipios y flotas</span></div>
+        <div class="prod-card__art"><svg viewBox="0 0 640 520" role="img" aria-label="Ilustración de SmartBus: autobús escolar con cámara inteligente, señal LoRaWAN, ubicación y medidor de combustible" style="width:100%;height:auto;overflow:visible">
+  <!-- estrada -->
+  <rect x="0" y="420" width="640" height="14" rx="7" fill="#000086" opacity=".18"/>
+  <g stroke="#000086" stroke-width="6" stroke-linecap="round" opacity=".25" stroke-dasharray="26 22"><line x1="20" y1="470" x2="620" y2="470"/></g>
+  <!-- sinal LoRaWAN -->
+  <g fill="none" stroke="#f25108" stroke-width="9" stroke-linecap="round" class="float">
+    <path d="M378 92 a46 46 0 0 1 0 -60" transform="translate(40 40)"/>
+    <path d="M362 112 a78 78 0 0 1 0 -100" transform="translate(40 40)" opacity=".7"/>
+    <path d="M346 132 a110 110 0 0 1 0 -140" transform="translate(40 40)" opacity=".45"/>
+    <path d="M466 32 a46 46 0 0 1 0 60" transform="translate(-40 40)"/>
+    <path d="M482 12 a78 78 0 0 1 0 100" transform="translate(-40 40)" opacity=".7"/>
+    <path d="M498 -8 a110 110 0 0 1 0 140" transform="translate(-40 40)" opacity=".45"/>
+  </g>
+  <rect x="419" y="118" width="6" height="56" fill="#000086"/><circle cx="422" cy="114" r="10" fill="#f25108"/>
+  <!-- ônibus -->
+  <rect x="60" y="170" width="520" height="230" rx="34" fill="#f5a40a"/>
+  <rect x="60" y="300" width="520" height="22" fill="#000086" opacity=".9"/>
+  <rect x="60" y="340" width="520" height="60" rx="0" fill="#e39608"/>
+  <rect x="60" y="370" width="520" height="30" rx="15" fill="#e39608"/>
+  <rect x="92" y="200" width="76" height="80" rx="12" fill="#c9f0d8"/><rect x="184" y="200" width="76" height="80" rx="12" fill="#c9f0d8"/><rect x="276" y="200" width="76" height="80" rx="12" fill="#c9f0d8"/><rect x="368" y="200" width="76" height="80" rx="12" fill="#c9f0d8"/>
+  <!-- porta -->
+  <rect x="460" y="200" width="60" height="140" rx="10" fill="#c9f0d8" stroke="#000086" stroke-width="5"/>
+  <line x1="490" y1="200" x2="490" y2="340" stroke="#000086" stroke-width="5"/>
+  <!-- para-brisa / motorista -->
+  <rect x="532" y="200" width="40" height="100" rx="10" fill="#c9f0d8"/>
+  <circle cx="552" cy="236" r="12" fill="#000086"/><rect x="540" y="250" width="24" height="30" rx="8" fill="#000086"/>
+  <!-- câmera de visão computacional -->
+  <g transform="translate(552 236)">
+    <path d="M-26 -14 v-12 h12 M14 -26 h12 v12 M26 14 v12 h-12 M-14 26 h-12 v-12" fill="none" stroke="#66cd8f" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <text x="90" y="318" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="18" fill="#fff" letter-spacing="2">ESCOLAR</text>
+  <!-- rodas -->
+  <circle cx="160" cy="404" r="46" fill="#000086"/><circle cx="160" cy="404" r="18" fill="#f7f8f2"/><circle cx="470" cy="404" r="46" fill="#000086"/><circle cx="470" cy="404" r="18" fill="#f7f8f2"/>
+  <!-- alunos embarcando -->
+  <g transform="translate(600 296)"><circle r="12" cy="-34" fill="#f25108"/><rect x="-12" y="-20" width="24" height="44" rx="10" fill="#f25108"/></g>
+  <!-- pin de localização -->
+  <g transform="translate(120 70)" class="float">
+    <path d="M0 70 C-34 30 -40 14 -40 0 a40 40 0 0 1 80 0 c0 14 -6 30 -40 70z" fill="#f25108"/>
+    <circle r="15" fill="#fff"/>
+  </g>
+  <!-- medidor de combustível -->
+  <g transform="translate(260 100)" class="float">
+    <circle r="52" fill="#fff" stroke="#000086" stroke-width="6"/>
+    <path d="M-34 14 A36 36 0 0 1 34 14" fill="none" stroke="#66cd8f" stroke-width="10" stroke-linecap="round"/>
+    <line x1="0" y1="10" x2="22" y2="-18" stroke="#000086" stroke-width="6" stroke-linecap="round"/>
+    <circle r="7" cy="10" fill="#000086"/>
+  </g>
+  <!-- celular proibido -->
+  <g transform="translate(40 230)">
+    <circle r="34" fill="#fff" stroke="#E5243B" stroke-width="7"/>
+    <rect x="-12" y="-20" width="24" height="40" rx="5" fill="#000086"/>
+    <line x1="-22" y1="22" x2="22" y2="-22" stroke="#E5243B" stroke-width="7" stroke-linecap="round"/>
+  </g>
+</svg></div>
+        <div><h3>SmartBus</h3><p>Visión artificial e IoT en los autobuses escolares: reconocimiento del conductor, alerta de uso del celular al volante, abordaje georreferenciado y control de combustible.</p></div>
+        <span class="prod-card__go">Conocer SmartBus <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="prod-card" href="solucao.html" style="--pc:var(--orange)" data-reveal="1" data-cursor="Ver">
+        <div class="prod-card__top"><span class="prod-card__when">02 · En el aula</span><span class="prod-card__for">Escuelas públicas y privadas</span></div>
+        <div class="prod-card__art"><img src="../assets/img/tablet-ar-borboleta.jpg" alt="Tablet mostrando una mariposa en Realidad Aumentada" loading="lazy"></div>
+        <div><h3>Trilha do Saber</h3><p>Tablero, cartas y tablet con Realidad Aumentada. Actividades gamificadas vinculadas a los ODS, sin conexión y accesibles, para primaria.</p></div>
+        <span class="prod-card__go">Conocer la Trilha <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="prod-card" href="matematica-estrelar.html" style="--pc:var(--navy)" data-reveal="2" data-cursor="Ver">
+        <div class="prod-card__top"><span class="prod-card__when">03 · En casa</span><span class="prod-card__for">Padres y familias</span></div>
+        <div class="prod-card__art" style="max-width:210px;margin-inline:auto;width:100%;rotate:4deg"><div class="phone" style="--ring:var(--amber)"><img src="../assets/img/mat-inicio-chegada.jpg" alt="Tablero de Matemática Estrelar" loading="lazy"></div></div>
+        <div><h3>Matemática Estrelar</h3><p>Juego de mesa para celular en el que gana quien resuelve los desafíos matemáticos. Duelos, minijuegos y de 2 a 4 jugadores.</p></div>
+        <span class="prod-card__go">Conocer la app <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 3 pilares empilhados -->
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="display h2" data-lines><span class="line"><span>Trilha do Saber:</span></span><span class="line"><span>la enseñanza como</span></span><span class="line"><span>debería ser.</span></span></h2>
+      <p class="lead" data-reveal>Nuestra solución para escuelas públicas y privadas. Tres palabras guían todo, del tablero al informe que llega a la coordinación.</p>
+    </div>
+    <div class="stack">
+      <article class="stack-card" style="--bg:var(--navy)">
+        <div class="stack-card__txt">
+          <span class="stack-card__n">01 / 03</span>
+          <div><h3>Interactivo</h3></div>
+          <p>Un tablero, una baraja de cartas y una tablet. El niño apunta la cámara y el contenido salta del papel en Realidad Aumentada.</p>
+        </div>
+        <figure><img src="../assets/img/tablet-ar-borboleta.jpg" alt="Tablet mostrando una mariposa en Realidad Aumentada sobre una carta" loading="lazy" data-speed="-0.1"></figure>
+      </article>
+      <article class="stack-card" style="--bg:var(--orange)">
+        <div class="stack-card__txt">
+          <span class="stack-card__n">02 / 03</span>
+          <div><h3>Divertido</h3></div>
+          <p>Actividades gamificadas, en grupo, con desafíos y logros. La clase aprende jugando — y pide jugar otra vez.</p>
+        </div>
+        <figure><img src="../assets/img/evento-criancas-ar.jpg" alt="Niños reunidos alrededor de una tablet explorando la actividad" loading="lazy" data-speed="-0.1"></figure>
+      </article>
+      <article class="stack-card" style="--bg:var(--mint);--fg:var(--navy)">
+        <div class="stack-card__txt">
+          <span class="stack-card__n">03 / 03</span>
+          <div><h3>Sostenible</h3></div>
+          <p>Cada actividad se conecta con uno de los 17 Objetivos de Desarrollo Sostenible de la ONU, con datos reales de Brasil. Pensamiento crítico para el futuro del planeta.</p>
+        </div>
+        <figure><img src="../assets/img/alunos-cartas.jpg" alt="Alumnos usando cartas y tablet en la mesa del aula" loading="lazy" data-speed="-0.1"></figure>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Kit -->
+<section class="section section--white">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="display h2" data-lines><span class="line"><span>Tres piezas.</span></span><span class="line"><span>Infinitos</span></span><span class="line"><span>descubrimientos.</span></span></h2>
+      <p class="lead" data-reveal>Trilha do Saber une lo físico y lo digital: la clase juega en el tablero y la tablet agrega una nueva capa a la lección.</p>
+    </div>
+    <div class="kit">
+      <div class="kit-item" style="--k:var(--orange)" data-reveal>
+        <span class="kit-item__n">1</span>
+        <svg viewBox="0 0 300 150" aria-hidden="true"><rect x="10" y="20" width="280" height="120" rx="14" fill="#f7f8f2"/><path d="M40 110 C90 40 140 130 190 70 S260 50 265 45" fill="none" stroke="#f25108" stroke-width="10" stroke-linecap="round"/><circle cx="40" cy="110" r="13" fill="#E5243B"/><circle cx="85" cy="70" r="13" fill="#26BDE2"/><circle cx="130" cy="100" r="13" fill="#FCC30B"/><circle cx="175" cy="85" r="13" fill="#4C9F38"/><circle cx="220" cy="55" r="13" fill="#DD1367"/><circle cx="262" cy="46" r="13" fill="#000086"/></svg>
+        <div><h3>Tablero Trilha do Saber</h3><p>El recorrido del juego. Cada casilla es un desafío conectado con un tema del mundo real.</p></div>
+      </div>
+      <div class="kit-item" style="--k:var(--mint)" data-reveal="1">
+        <span class="kit-item__n">2</span>
+        <svg viewBox="0 0 300 150" aria-hidden="true"><g transform="translate(90 80) rotate(-14)"><rect x="-38" y="-55" width="76" height="110" rx="10" fill="#fff" stroke="#000086" stroke-width="3"/><rect x="-26" y="-42" width="52" height="52" rx="6" fill="#66cd8f"/><rect x="-26" y="20" width="40" height="6" rx="3" fill="#000086" opacity=".3"/></g><g transform="translate(150 80) rotate(0)"><rect x="-38" y="-55" width="76" height="110" rx="10" fill="#fff" stroke="#000086" stroke-width="3"/><rect x="-26" y="-42" width="52" height="52" rx="6" fill="#f5a40a"/><rect x="-26" y="20" width="40" height="6" rx="3" fill="#000086" opacity=".3"/></g><g transform="translate(210 80) rotate(14)"><rect x="-38" y="-55" width="76" height="110" rx="10" fill="#fff" stroke="#000086" stroke-width="3"/><rect x="-26" y="-42" width="52" height="52" rx="6" fill="#f25108"/><rect x="-26" y="20" width="40" height="6" rx="3" fill="#000086" opacity=".3"/></g></svg>
+        <div><h3>Cartas activadoras</h3><p>Cada carta "despierta" un contenido en Realidad Aumentada: animales, plantas, objetos y situaciones para explorar.</p></div>
+      </div>
+      <div class="kit-item" style="--k:var(--navy)" data-reveal="2">
+        <span class="kit-item__n">3</span>
+        <svg viewBox="0 0 300 150" aria-hidden="true"><rect x="60" y="15" width="180" height="120" rx="14" fill="#000086"/><rect x="72" y="27" width="156" height="96" rx="6" fill="#0b0b9e"/><g transform="translate(118 36) scale(.65)"><polygon points="50,10 88,31 50,52 12,31" fill="#66cd8f"/><polygon points="12,31 50,52 50,94 12,73" fill="#fff"/><polygon points="88,31 50,52 50,94 88,73" fill="#f25108"/></g></svg>
+        <div><h3>Tablet + app de RA</h3><p>La aplicación reconoce las cartas con la cámara, funciona sin internet y registra la actividad para generar informes.</p></div>
+      </div>
+    </div>
+    <div style="margin-top:40px" data-reveal><a class="btn" href="solucao.html" data-magnetic>Ver cómo funciona una clase <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</section>
+
+<!-- Soluções por público -->
+<section class="section section--navy" id="publicos">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="display h2" data-lines><span class="line"><span>Para quienes hacen</span></span><span class="line"><span>que la educación</span></span><span class="line"><span>suceda.</span></span></h2>
+      <p class="lead" data-reveal>Elija su camino: le mostramos lo que cada solución de InterativaMente resuelve para usted.</p>
+    </div>
+    <ul class="sol-list">
+      
+      <li class="sol-item" data-key="prefeituras">
+        <a href="prefeituras.html" style="--sc:var(--amber);--sfg:var(--navy)" data-cursor="Ver">
+          <span class="sol-num">01</span>
+          <span class="sol-name"><small>Para redes escolares públicas</small>Municipios</span>
+          <span class="sol-desc">Trilha do Saber en toda la red, incluso sin internet, y SmartBus para un transporte escolar más seguro.</span>
+          <span class="sol-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </li>
+      <li class="sol-item" data-key="escolas">
+        <a href="escolas.html" style="--sc:var(--orange);--sfg:var(--white)" data-cursor="Ver">
+          <span class="sol-num">02</span>
+          <span class="sol-name"><small>Para dirección y coordinación</small>Escuelas</span>
+          <span class="sol-desc">Una actividad por bimestre, lista para aplicar, que también sirve como evaluación e informe.</span>
+          <span class="sol-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </li>
+      <li class="sol-item" data-key="professores">
+        <a href="professores.html" style="--sc:var(--mint);--sfg:var(--navy)" data-cursor="Ver">
+          <span class="sol-num">03</span>
+          <span class="sol-name"><small>Para quienes están en el aula</small>Docentes</span>
+          <span class="sol-desc">Clase lista, guiada y gamificada. Usted conduce; la Trilha se encarga de la magia.</span>
+          <span class="sol-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </li>
+      <li class="sol-item" data-key="familias">
+        <a href="familias.html" style="--sc:var(--white);--sfg:var(--navy)" data-cursor="Ver">
+          <span class="sol-num">04</span>
+          <span class="sol-name"><small>Para padres y tutores</small>Familias</span>
+          <span class="sol-desc">Matemática Estrelar en casa y Trilha do Saber en la escuela de su hijo.</span>
+          <span class="sol-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </li>
+    </ul>
+  </div>
+  <div class="sol-preview" aria-hidden="true">
+    <img data-key="prefeituras" src="../assets/img/escola-turma.jpg" alt="">
+    <img data-key="escolas" src="../assets/img/alunos-cartas.jpg" alt="">
+    <img data-key="professores" src="../assets/img/tablet-ar-borboleta.jpg" alt="">
+    <img data-key="familias" src="../assets/img/alunas-tablet.jpg" alt="">
+  </div>
+</section>
+
+<!-- Diferenciais -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="display h2" data-lines><span class="line"><span>Hecha para</span></span><span class="line"><span>la escuela real.</span></span></h2>
+      <p class="lead" data-reveal>Sin laboratorio costoso, sin depender del Wi-Fi, sin dejar a nadie afuera.</p>
+    </div>
+    <div class="bento">
+      <div class="tile tile--a" data-reveal>
+        <span class="tile__big">sin red</span>
+        <div><h3>Funciona sin internet</h3><p>Funcionamiento 100 % sin conexión, para todas las realidades — de la escuela urbana a la rural.</p></div>
+      </div>
+      <div class="tile tile--b" data-reveal="1">
+        <svg class="ico" viewBox="0 0 56 56" fill="none" stroke="#000086" stroke-width="3"><circle cx="28" cy="12" r="6"/><path d="M10 22h36M28 22v14m0 0-9 14m9-14 9 14"/></svg>
+        <div><h3>Para todos</h3><p>Paletas accesibles para daltónicos, integración para estudiantes con discapacidad auditiva y actividades adaptadas al espectro autista.</p></div>
+      </div>
+      <div class="tile tile--c" data-reveal>
+        <span class="tile__big" style="color:var(--orange)">1.º–5.º</span>
+        <div><h3>Primaria</h3><p>Pensada para niños de 1.º a 5.º grado.</p></div>
+      </div>
+      <div class="tile tile--d" data-reveal="1">
+        <span class="tile__big">4×</span>
+        <div><h3>Una por bimestre</h3><p>Cada actividad también es evaluación, recolección de datos e informe para la escuela.</p></div>
+      </div>
+      <div class="tile tile--e" data-reveal="2">
+        <span class="tile__big" style="color:var(--amber)">17</span>
+        <div><h3>Objetivos de la ONU</h3><p>Contenido conectado con los ODS de la Agenda 2030, con datos de Brasil.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Playground ODS -->
+<section class="section" style="padding-top:0" aria-label="Juegue con los 17 ODS">
+  <div class="ods" data-ods>
+    <canvas aria-hidden="true"></canvas>
+    <div class="ods__ui">
+      <div class="ods__top">
+        <div>
+          <span class="eyebrow">Pruebe: cada bolita es un ODS y una nota musical</span>
+          <h2 class="display ods__title" style="margin-top:14px">17 objetivos. Infinitas formas de jugar.</h2>
+        </div>
+        <div style="display:grid;gap:14px;justify-items:end">
+          <button class="sound-btn" data-sound aria-pressed="true">♪ Sonido <b>activado</b></button>
+          <p class="ods__now" data-ods-now aria-live="polite" style="text-align:right"><small>Toque una bolita</small>Arrastre, lance, descubra.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Por onde passamos -->
+<section aria-label="Por dónde pasamos" class="section--navy">
+  <div class="marquee">
+    <div class="marquee__inner" style="color:var(--white)">
+      <span>Startup graduada de InovAtiva de Impacto</span><i></i><span>Incit</span><i></i><span>Nexus Hub de Innovación</span><i></i><span>Hardtech Innovation</span><i></i><span>Nacida en la UNIFEI</span><i></i>
+    </div>
+  </div>
+</section>
+
+<!-- Validação -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="display h2" data-lines><span class="line"><span>Probada en</span></span><span class="line"><span>aulas</span></span><span class="line"><span>de verdad.</span></span></h2>
+      <p class="lead" data-reveal>Validamos la Trilha con alumnos y docentes de la Escuela Eduardo Amaral, en Estiva (Brasil). Las sonrisas hablan por sí solas.</p>
+    </div>
+    <div class="gallery">
+      <figure class="g1" data-reveal><img src="../assets/img/escola-turma.jpg" alt="Clase de la Escuela Eduardo Amaral junto al equipo de InterativaMente" loading="lazy"><figcaption>Escuela Eduardo Amaral · Estiva, Brasil</figcaption></figure>
+      <figure class="g2" data-reveal="1"><img src="../assets/img/evento-criancas-ar.jpg" alt="Niños explorando la Realidad Aumentada en la tablet" loading="lazy"><figcaption>Niños explorando la RA</figcaption></figure>
+      <figure class="g3" data-reveal><img src="../assets/img/alunas-tablet.jpg" alt="Alumnas apuntando la tablet al tablero" loading="lazy"><figcaption>Aprender en grupo</figcaption></figure>
+      <figure class="g4" data-reveal="1"><img src="../assets/img/tablet-ar-borboleta.jpg" alt="Mariposa en Realidad Aumentada en la pantalla de la tablet" loading="lazy"><figcaption>La carta cobra vida</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--mint);color:var(--navy)">
+  <div class="wrap split testimonial">
+    <div>
+      <span class="eyebrow" data-reveal>Testimonio · Trilha do Saber</span>
+      <h2 class="display h2" style="margin-top:18px" data-lines><span class="line"><span>Quien lo vio,</span></span><span class="line"><span>lo cuenta.</span></span></h2>
+      <p class="lead" style="margin-top:26px" data-reveal>La directora Camila Borges, de Estiva (Brasil), cuenta en video cómo fue la experiencia de llevar Trilha do Saber a su escuela (en portugués).</p>
+      <p class="testimonial__who" data-reveal><strong>Camila Borges</strong><span>Directora escolar · Estiva, Brasil</span></p>
+    </div>
+    <div class="yt" data-reveal="1" style="--yring:var(--orange)">
+      <a class="yt__btn" href="https://www.youtube.com/shorts/fFuIW4oagok" target="_blank" rel="noopener" data-yt="fFuIW4oagok" data-yt-title="Testimonio de Camila Borges" aria-label="Ver el testimonio de Camila Borges" data-cursor="Play">
+        <img src="../assets/img/depoimento-camila.jpg" alt="Camila Borges" loading="lazy">
+        <span class="yt__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg></span>
+        <span class="yt__label">Ver el testimonio</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<section class="section cta" id="contato">
+  <div class="cta__lens" aria-hidden="true" data-spin><svg viewBox="0 0 100 100"  aria-hidden="true"><polygon points="50,10 88,31 50,52 12,31" fill="#66cd8f"/><polygon points="12,31 50,52 50,94 12,73" fill="#ffffff"/><polygon points="88,31 50,52 50,94 88,73" fill="#f25108"/></svg></div>
+  <div class="wrap">
+    <span class="eyebrow">Próximo paso</span>
+    <h2 class="display cta__title" data-lines><span class="line"><span>¿Llevamos</span></span><span class="line"><span>la Trilha a</span></span><span class="line"><span>su escuela?</span></span></h2>
+    <div class="cta__grid">
+      <p class="lead" data-reveal>Presupuesto gratuito y sin compromiso. Atendemos municipios, redes educativas, escuelas y flotas de transporte escolar.</p>
+      <div class="cta__actions" data-reveal="1">
+        <a class="btn btn--light" href="https://docs.google.com/forms/d/e/1FAIpQLScNHTngjDZCaRWuL8fNk-1Z-q2YDic3bZKX0__02C7u1oVZ7g/viewform" target="_blank" rel="noopener" data-magnetic>Pedir presupuesto <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn--wa" href="https://wa.me/5535984777171?text=%C2%A1Hola!%20Vengo%20del%20sitio%20web%20de%20InterativaMente%20y%20quiero%20saber%20m%C3%A1s." target="_blank" rel="noopener" data-magnetic>Escribir por WhatsApp <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer__top">
+    <div>
+      <a href="index.html" class="logo"><img src="../assets/img/logo-mark.png" alt="" width="42" height="42"><span>interativa<b>Mente</b></span></a>
+      <p style="max-width:38ch;color:#d6d7ff;margin-top:18px">Tecnología para cada momento del día de los niños: en el camino a la escuela, en el aula y en casa.</p>
+    </div>
+    <div>
+      <h4>Soluciones</h4>
+      <ul>
+        <li><a class="link-u" href="solucao.html">Trilha do Saber</a></li>
+        <li><a class="link-u" href="matematica-estrelar.html">Matemática Estrelar</a></li>
+        <li><a class="link-u" href="smartbus.html">SmartBus</a></li>
+      </ul>
+      <h4 style="margin-top:28px">Para quién</h4>
+      <ul>
+        <li><a class="link-u" href="prefeituras.html">Para municipios</a></li>
+        <li><a class="link-u" href="escolas.html">Para escuelas</a></li>
+        <li><a class="link-u" href="professores.html">Para docentes</a></li>
+        <li><a class="link-u" href="familias.html">Para familias</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Institucional</h4>
+      <ul>
+        <li><a class="link-u" href="sobre.html">Sobre nosotros</a></li>
+        <li><a class="link-u" href="sobre.html#equipe">Equipo</a></li>
+        <li><a class="link-u" href="contato.html">Contacto</a></li>
+        <li><a class="link-u" href="https://www.linkedin.com/company/interativamente-edtech" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a class="link-u" href="https://www.instagram.com/interativamente.tecnologia/" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contacto</h4>
+      <ul>
+        <li><a class="link-u" href="https://wa.me/5535984777171?text=%C2%A1Hola!%20Vengo%20del%20sitio%20web%20de%20InterativaMente%20y%20quiero%20saber%20m%C3%A1s." target="_blank" rel="noopener">+55 (35) 98477-7171</a></li>
+        <li><a class="link-u" href="mailto:contato@interativamente.com">contato@interativamente.com</a></li>
+        <li>Soporte: <a class="link-u" href="mailto:ti@interativamente.com">ti@interativamente.com</a></li>
+        <li><address>Av. BPS, 1303 — Campus UNIFEI, Edificio J3, sala 37 — Pinheirinho, Itajubá, MG, Brasil — 37500-903</address></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__big" aria-hidden="true">interativa<b>Mente</b></div>
+  <div class="footer__bottom">
+    <span>© <span data-year>2025</span> Interativamente Educação e Tecnologia®</span>
+    <span>Hecho con propósito en Itajubá, Brasil</span>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/5535984777171?text=%C2%A1Hola!%20Vengo%20del%20sitio%20web%20de%20InterativaMente%20y%20quiero%20saber%20m%C3%A1s." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C9.4 3 4 8.36 4 14.97c0 2.11.56 4.17 1.62 5.99L4 29l8.25-1.6a12.1 12.1 0 0 0 3.79.6C22.68 28 28 22.64 28 16.03 28 9.42 22.68 3 16.04 3Zm0 22.9c-1.2 0-2.4-.2-3.53-.6l-.25-.09-4.9.95.97-4.77-.16-.26a9.86 9.86 0 0 1-1.52-5.2c0-5.46 4.45-9.9 9.4-9.9 5.47 0 9.9 4.44 9.9 9.9 0 5.47-4.43 9.97-9.9 9.97Zm5.42-7.4c-.3-.15-1.76-.86-2.03-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.57-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.48.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg></a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="../assets/js/main.js?v=26891ffa" defer></script>
+<script src="../assets/js/hero.js?v=3146d8a3" defer></script>
+<script src="../assets/js/ods.js?v=cfb824bc" defer></script>
+</body>
+</html>

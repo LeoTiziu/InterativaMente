@@ -51,6 +51,17 @@ Para ver no computador:
 python -m http.server 8000   # depois abra http://localhost:8000
 ```
 
+## Idiomas (PT · EN · ES)
+
+O site é gerado em 3 idiomas: português na raiz, inglês em `/en/` e espanhol em `/es/`. Cada versão tem URLs próprias, `hreflang` e sitemap com alternativas de idioma, para o Google indexar cada idioma separadamente.
+
+- O conteúdo é escrito **em português** em `src/`.
+- As traduções ficam em `i18n/en.json` e `i18n/es.json` (texto em PT → tradução).
+- Ao rodar `node build.mjs`, o build avisa quantos textos ficaram sem tradução. Para ver a lista: `node build.mjs --missing`.
+- Depois de mudar textos em `src/`, rode `node build.mjs --extract` para atualizar `i18n/_textos.json` e acrescente as traduções novas nos dois JSON.
+- Nomes de marca (Trilha do Saber, Matemática Estrelar, SmartBus) ficam iguais em todos os idiomas.
+- Visitantes com o navegador em inglês ou espanhol veem um aviso discreto sugerindo a versão no idioma deles (sem redirecionamento forçado, para não prejudicar o SEO).
+
 ## Publicar no GitHub Pages
 
 O Pages publica direto da branch `main` (**Settings → Pages → Deploy from a branch → main / root**, já configurado). Os `.html` gerados ficam no repositório, então:

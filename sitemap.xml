@@ -1,13 +1,213 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://leotiziu.github.io/InterativaMente/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://leotiziu.github.io/InterativaMente/solucao.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://leotiziu.github.io/InterativaMente/matematica-estrelar.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://leotiziu.github.io/InterativaMente/smartbus.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://leotiziu.github.io/InterativaMente/prefeituras.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://leotiziu.github.io/InterativaMente/escolas.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://leotiziu.github.io/InterativaMente/professores.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://leotiziu.github.io/InterativaMente/familias.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://leotiziu.github.io/InterativaMente/sobre.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://leotiziu.github.io/InterativaMente/contato.html</loc><lastmod>2026-12-01</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/en/</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/es/</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/solucao.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/solucao.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/solucao.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/solucao.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/solucao.html"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/en/solucao.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/solucao.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/solucao.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/solucao.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/solucao.html"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/es/solucao.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/solucao.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/solucao.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/solucao.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/solucao.html"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/matematica-estrelar.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/matematica-estrelar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/matematica-estrelar.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/matematica-estrelar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/matematica-estrelar.html"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/en/matematica-estrelar.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/matematica-estrelar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/matematica-estrelar.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/matematica-estrelar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/matematica-estrelar.html"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/es/matematica-estrelar.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/matematica-estrelar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/matematica-estrelar.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/matematica-estrelar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/matematica-estrelar.html"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/smartbus.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/smartbus.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/smartbus.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/smartbus.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/smartbus.html"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/en/smartbus.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/smartbus.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/smartbus.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/smartbus.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/smartbus.html"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/es/smartbus.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/smartbus.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/smartbus.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/smartbus.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/smartbus.html"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/prefeituras.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/prefeituras.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/prefeituras.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/prefeituras.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/prefeituras.html"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/en/prefeituras.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/prefeituras.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/prefeituras.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/prefeituras.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/prefeituras.html"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/es/prefeituras.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/prefeituras.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/prefeituras.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/prefeituras.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/prefeituras.html"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/escolas.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/escolas.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/escolas.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/escolas.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/escolas.html"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/en/escolas.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/escolas.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/escolas.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/escolas.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/escolas.html"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/es/escolas.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/escolas.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/escolas.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/escolas.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/escolas.html"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/professores.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/professores.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/professores.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/professores.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/professores.html"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/en/professores.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/professores.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/professores.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/professores.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/professores.html"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/es/professores.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/professores.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/professores.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/professores.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/professores.html"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/familias.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/familias.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/familias.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/familias.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/familias.html"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/en/familias.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/familias.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/familias.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/familias.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/familias.html"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/es/familias.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/familias.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/familias.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/familias.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/familias.html"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/sobre.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/sobre.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/sobre.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/sobre.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/sobre.html"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/en/sobre.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/sobre.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/sobre.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/sobre.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/sobre.html"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/es/sobre.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/sobre.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/sobre.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/sobre.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/sobre.html"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/contato.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/contato.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/contato.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/contato.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/contato.html"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/en/contato.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/contato.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/contato.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/contato.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/contato.html"/>
+  </url>
+  <url>
+    <loc>https://leotiziu.github.io/InterativaMente/es/contato.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://leotiziu.github.io/InterativaMente/contato.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leotiziu.github.io/InterativaMente/en/contato.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leotiziu.github.io/InterativaMente/es/contato.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leotiziu.github.io/InterativaMente/contato.html"/>
+  </url>
 </urlset>

@@ -13,7 +13,9 @@ export const WA_ICON = `<svg viewBox="0 0 32 32" fill="currentColor" aria-hidden
 export const lines = (arr) => arr.map((l) => `<span class="line"><span>${l}</span></span>`).join("");
 
 /** Divide um texto em palavras (para o efeito de leitura no scroll). Aceita *destaque* com classe. */
-export const words = (text) =>
+export const WORDS_REGISTRY = new Set();
+export const words = (text) => (WORDS_REGISTRY.add(text), wordsHtml(text));
+export const wordsHtml = (text) =>
   text.replace(/\{(\w[\w-]*)\|([^}]+)\}|(\S+)/g, (m, cls, inner, w) => {
     if (cls) return inner.split(" ").map((x) => `<span class="w ${cls}">${x}</span>`).join(" ");
     return `<span class="w">${w}</span>`;
@@ -53,6 +55,7 @@ export function head({ title, description, file, image = "assets/img/og-image.jp
 <meta name="description" content="${description}">
 <meta name="theme-color" content="${theme}">
 <link rel="canonical" href="${url}">
+<!--HREFLANG-->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="${BRAND}">
@@ -97,8 +100,9 @@ export function header({ current, light = false, solid = false }) {
     <div class="nav__links">
       ${NAV.map((n) => `<a class="link-u" href="${n.href}"${n.key === current ? ' aria-current="page"' : ""}>${n.label}</a>`).join("\n      ")}
     </div>
+    <!--LANG-->
     <a href="contato.html" class="btn btn--orange" data-magnetic>Pedir orçamento ${ARROW}</a>
-    <button class="menu-btn" aria-expanded="false" aria-controls="menu"><span class="menu-btn__icon"></span><span class="menu-btn__label">Menu</span></button>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu"><span class="menu-btn__icon"></span><span class="menu-btn__label" data-open="Menu" data-close="Fechar">Menu</span></button>
   </nav>
 </header>
 
@@ -107,6 +111,7 @@ export function header({ current, light = false, solid = false }) {
     ${MENU.map((m, i) => `<li><a href="${m.href}" style="--hc:${m.c}"><small>${String(i + 1).padStart(2, "0")}</small>${m.label}</a></li>`).join("\n    ")}
   </ul>
   <div class="menu__side">
+    <div><h4>Idioma</h4><!--LANG--></div>
     <div><h4>Fale com a gente</h4><a href="${wa()}" target="_blank" rel="noopener">${CONTACT.phone}</a><br><a href="mailto:${CONTACT.email}">${CONTACT.email}</a></div>
     <div><h4>Onde estamos</h4>${CONTACT.address}</div>
     <div><h4>Redes</h4><a href="${CONTACT.linkedin}" target="_blank" rel="noopener">LinkedIn</a> · <a href="${CONTACT.instagram}" target="_blank" rel="noopener">Instagram</a></div>
