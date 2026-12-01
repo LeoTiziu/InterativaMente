@@ -35,7 +35,7 @@ export const guardabus = audiencePage({
     ["Dados para a gestão", "As informações da frota viram base para decisões sobre rotas, motoristas e manutenção."],
   ],
   split: {
-    art: `<div style="background:var(--navy);border-radius:var(--radius);padding:clamp(24px,4vw,56px)" class="art-float">${busArt({ bg: "#ffffff" }).replace('fill="#ffffff" opacity=".18"', 'fill="#ffffff" opacity=".25"')}</div>`,
+    art: `<div style="background:var(--mint-2);border-radius:var(--radius);padding:clamp(24px,4vw,56px)" class="art-float">${busArt()}</div>`,
     eyebrow: "Para quem",
     title: ["Prefeituras,", "secretarias e", "transportadoras."],
     checks: [
