@@ -1,4 +1,4 @@
-import { page, lines, ARROW, pixels } from "../layout.mjs";
+import { page, lines, ARROW, pixels, videoTestimonial } from "../layout.mjs";
 import { CONTACT, PRODUCTS, wa } from "../config.mjs";
 import { busArt, mathArt } from "../art.mjs";
 
@@ -200,6 +200,7 @@ export const escolas = audiencePage({
     title: ["Na Escola", "Eduardo Amaral,", "em Estiva/MG."],
     text: "Levamos a Trilha para a sala de aula e testamos com alunos e professores. O resultado: turma envolvida do começo ao fim — e muita vontade de jogar de novo.",
   },
+  extra: videoTestimonial("camila", { title: ["Palavra de", "diretora."] }),
   stepsTitle: ["Da caixa", "à sala de aula"],
   stepsLead: "Em quatro passos, a Trilha entra no calendário da sua escola.",
   steps: [

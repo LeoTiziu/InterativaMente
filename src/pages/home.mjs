@@ -1,4 +1,4 @@
-import { page, lines, words, ARROW, cubeSVG, pixels } from "../layout.mjs";
+import { page, lines, words, ARROW, cubeSVG, pixels, videoTestimonial } from "../layout.mjs";
 import { CONTACT, PRODUCTS } from "../config.mjs";
 import { busArt, mathArt } from "../art.mjs";
 
@@ -305,6 +305,7 @@ const body = `
     </div>
   </div>
 </section>
+${videoTestimonial("camila")}
 `;
 
 function boardSVG() {

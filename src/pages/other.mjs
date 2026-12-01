@@ -1,4 +1,4 @@
-import { page, lines, words, ARROW, WA_ICON, pixels, cubeSVG } from "../layout.mjs";
+import { page, lines, words, ARROW, WA_ICON, pixels, cubeSVG, videoTestimonial } from "../layout.mjs";
 import { CONTACT, wa } from "../config.mjs";
 
 /* =========================================================
@@ -101,6 +101,8 @@ export const solucao = page({
     </div>
   </div>
 </section>
+
+${videoTestimonial("camila", { bg: "var(--orange)", fg: "var(--white)", title: ["Quem levou", "a Trilha", "para a escola."] })}
 
 <section class="section section--white">
   <div class="wrap faq-grid">

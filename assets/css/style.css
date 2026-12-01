@@ -581,3 +581,19 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 .team-quote { margin: clamp(48px, 6vw, 90px) auto 0; max-width: 30ch; text-align: center; font-family: var(--f-display); font-weight: 700; letter-spacing: -.03em; font-size: clamp(26px, 3vw, 48px); line-height: 1.1; }
 .team-quote footer { font-family: var(--f-body); font-weight: 700; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: var(--orange); margin-top: 22px; }
+
+/* Depoimento em vídeo */
+.testimonial__who { margin-top: 28px; display: grid; gap: 2px; }
+.testimonial__who strong { font-family: var(--f-display); font-size: clamp(26px, 2.4vw, 38px); letter-spacing: -.03em; }
+.testimonial__who span { font-weight: 600; opacity: .8; }
+.yt { justify-self: center; width: min(100%, 420px); }
+.yt__btn, .yt iframe { display: block; width: 100%; border: 0; border-radius: 26px; overflow: hidden; box-shadow: 16px 16px 0 var(--yring, var(--orange)); background: #0d0d2b; }
+.yt__btn { position: relative; aspect-ratio: 1; cursor: pointer; }
+.yt__btn img { width: 100%; height: 100%; object-fit: cover; transition: transform 1s var(--ease); }
+.yt__btn:hover img { transform: scale(1.04); }
+.yt__play { position: absolute; left: 50%; top: 50%; width: 96px; height: 96px; margin: -48px 0 0 -48px; border-radius: 50%; background: var(--orange); color: var(--white); display: grid; place-items: center; box-shadow: 0 0 0 0 rgba(242,81,8,.5); animation: pulse 2.2s infinite; transition: transform .5s var(--ease); }
+.yt__btn:hover .yt__play { transform: scale(1.1); }
+.yt__play svg { width: 40px; height: 40px; margin-left: 4px; }
+.yt__label { position: absolute; left: 16px; bottom: 16px; background: var(--white); color: var(--navy); font-weight: 700; font-size: 14px; padding: 8px 14px; border-radius: 99px; }
+.yt iframe { aspect-ratio: 9 / 16; max-height: 82vh; margin-inline: auto; width: auto; height: min(82vh, 740px); }
+@keyframes pulse { 70% { box-shadow: 0 0 0 22px rgba(242,81,8,0); } 100% { box-shadow: 0 0 0 0 rgba(242,81,8,0); } }

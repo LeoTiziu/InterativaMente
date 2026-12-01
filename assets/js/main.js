@@ -292,3 +292,17 @@
     loop();
   }
 })();
+
+/* ---------- Vídeos do YouTube: carregam só no clique ---------- */
+document.addEventListener("click", (e) => {
+  const btn = e.target.closest("[data-yt]");
+  if (!btn) return;
+  e.preventDefault();
+  const f = document.createElement("iframe");
+  f.src = `https://www.youtube-nocookie.com/embed/${btn.dataset.yt}?autoplay=1&playsinline=1&rel=0`;
+  f.title = btn.dataset.ytTitle || "Vídeo";
+  f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+  f.allowFullscreen = true;
+  f.referrerPolicy = "strict-origin-when-cross-origin";
+  btn.replaceWith(f);
+});

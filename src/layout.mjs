@@ -240,3 +240,37 @@ export function pixels({ cols = 6, rows = 5, px = 14, style = "", seed = 1, dens
   for (let i = 0; i < cols * rows; i++) cells += rnd() < density ? `<i style="background:${C[Math.floor(rnd() * C.length)]}"></i>` : "<i></i>";
   return `<div class="pixels" aria-hidden="true" style="--cols:${cols};--px:${px}px;${style}">${cells}</div>`;
 }
+
+/* ---------- Depoimentos em vídeo (YouTube, carregado só no clique) ---------- */
+export const TESTIMONIALS = {
+  camila: {
+    id: "fFuIW4oagok",
+    poster: "depoimento-camila.jpg",
+    name: "Camila Borges",
+    role: "Diretora escolar · Estiva/MG",
+    about: "Trilha do Saber",
+    text: "A diretora Camila Borges, de Estiva/MG, conta em vídeo como foi a experiência de levar a Trilha do Saber para a escola.",
+  },
+};
+
+export function videoTestimonial(key = "camila", { bg = "var(--mint)", fg = "var(--navy)", title = ["Quem viu,", "conta."] } = {}) {
+  const t = TESTIMONIALS[key];
+  return `
+<section class="section" style="background:${bg};color:${fg}">
+  <div class="wrap split testimonial">
+    <div>
+      <span class="eyebrow" data-reveal>Depoimento · ${t.about}</span>
+      <h2 class="display h2" style="margin-top:18px" data-lines>${lines(title)}</h2>
+      <p class="lead" style="margin-top:26px" data-reveal>${t.text}</p>
+      <p class="testimonial__who" data-reveal><strong>${t.name}</strong><span>${t.role}</span></p>
+    </div>
+    <div class="yt" data-reveal="1" style="--yring:${bg.includes("orange") ? "var(--navy)" : "var(--orange)"}">
+      <button class="yt__btn" type="button" data-yt="${t.id}" data-yt-title="Depoimento de ${t.name}" aria-label="Assistir ao depoimento de ${t.name}" data-cursor="Play">
+        <img src="assets/img/${t.poster}" alt="${t.name}" loading="lazy">
+        <span class="yt__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg></span>
+        <span class="yt__label">Assistir ao depoimento</span>
+      </button>
+    </div>
+  </div>
+</section>`;
+}
